@@ -1,50 +1,18 @@
 {
- "date": "20261127",
- "generated": "2026-11-27 17:31:34",
+ "date": "20261130",
+ "generated": "2026-11-30 17:31:31",
  "divergence": [
-  {
-   "sym": "HC0",
-   "name": "热卷",
-   "family": {
-    "net": -15962,
-    "date": "20261127",
-    "contract": "hc2701+hc2705"
-   },
-   "institution": {
-    "net": 38950,
-    "date": "20261127",
-    "contract": "hc2701+hc2705"
-   },
-   "foreign": {
-    "net": -97607,
-    "date": "20261127",
-    "contract": "hc2701+hc2705"
-   },
-   "div_institution": {
-    "opposite": true,
-    "family_adding": true,
-    "institution_adding": true,
-    "converging": true
-   },
-   "div_foreign": {
-    "opposite": false,
-    "family_adding": true,
-    "foreign_adding": false,
-    "converging": false
-   },
-   "level": "中等收割"
-  },
   {
    "sym": "JM0",
    "name": "焦煤",
    "family": {
-    "net": -4612,
-    "date": "20261127",
+    "net": -7212,
+    "date": "20261130",
     "contract": "JM2701+JM2705"
    },
    "institution": {
-    "net": 30035,
-    "date": "20261127",
+    "net": 28701,
+    "date": "20261130",
     "contract": "JM2701+JM2705"
    },
    "foreign": null,
@@ -58,21 +26,53 @@
    "level": "中等收割"
   },
   {
+   "sym": "MA0",
+   "name": "甲醇",
+   "family": {
+    "net": -35262,
+    "date": "20261130",
+    "contract": "MA701+MA703"
+   },
+   "institution": {
+    "net": 140820,
+    "date": "20261130",
+    "contract": "MA701+MA703"
+   },
+   "foreign": {
+    "net": 48855,
+    "date": "20261130",
+    "contract": "MA701+MA703"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": false,
+    "institution_adding": false,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": false,
+    "foreign_adding": false,
+    "converging": false
+   },
+   "level": "方向背离"
+  },
+  {
    "sym": "SA0",
    "name": "纯碱",
    "family": {
-    "net": 41494,
-    "date": "20261127",
+    "net": 25737,
+    "date": "20261130",
     "contract": "SA701+SA703"
    },
    "institution": {
-    "net": -124240,
-    "date": "20261127",
+    "net": -112075,
+    "date": "20261130",
     "contract": "SA701+SA703"
    },
    "foreign": {
-    "net": -61262,
-    "date": "20261127",
+    "net": -46833,
+    "date": "20261130",
     "contract": "SA701+SA703"
    },
    "div_institution": {
@@ -93,20 +93,20 @@
    "sym": "LH0",
    "name": "生猪",
    "family": {
-    "net": 17354,
-    "date": "20261127",
+    "net": 15955,
+    "date": "20261130",
     "contract": "LH2703+LH2701"
    },
    "institution": {
-    "net": -24666,
-    "date": "20261127",
+    "net": -23913,
+    "date": "20261130",
     "contract": "LH2703+LH2701"
    },
    "foreign": null,
    "div_institution": {
     "opposite": true,
-    "family_adding": true,
-    "institution_adding": false,
+    "family_adding": false,
+    "institution_adding": true,
     "converging": false
    },
    "div_foreign": null,
@@ -116,18 +116,18 @@
    "sym": "M0",
    "name": "豆粕",
    "family": {
-    "net": -17182,
-    "date": "20261127",
+    "net": -15223,
+    "date": "20261130",
     "contract": "M2701+M2705"
    },
    "institution": {
-    "net": 94771,
-    "date": "20261127",
+    "net": 107953,
+    "date": "20261130",
     "contract": "M2701+M2705"
    },
    "foreign": {
-    "net": -4306,
-    "date": "20261127",
+    "net": -13562,
+    "date": "20261130",
     "contract": "M2701+M2705"
    },
    "div_institution": {
@@ -148,18 +148,18 @@
    "sym": "FG0",
    "name": "玻璃",
    "family": {
-    "net": 14903,
-    "date": "20261127",
+    "net": 15079,
+    "date": "20261130",
     "contract": "FG701+FG703"
    },
    "institution": {
-    "net": -107604,
-    "date": "20261127",
+    "net": -105399,
+    "date": "20261130",
     "contract": "FG701+FG703"
    },
    "foreign": {
-    "net": -95874,
-    "date": "20261127",
+    "net": -90169,
+    "date": "20261130",
     "contract": "FG701+FG703"
    },
    "div_institution": {
@@ -180,18 +180,18 @@
    "sym": "CF0",
    "name": "棉花",
    "family": {
-    "net": 14603,
-    "date": "20261127",
+    "net": 13396,
+    "date": "20261130",
     "contract": "CF701+CF705"
    },
    "institution": {
-    "net": -18929,
-    "date": "20261127",
+    "net": -16587,
+    "date": "20261130",
     "contract": "CF701+CF705"
    },
    "foreign": {
-    "net": 19340,
-    "date": "20261127",
+    "net": 20272,
+    "date": "20261130",
     "contract": "CF701+CF705"
    },
    "div_institution": {
@@ -209,54 +209,22 @@
    "level": "方向背离"
   },
   {
-   "sym": "SR0",
-   "name": "白糖",
+   "sym": "RB0",
+   "name": "螺纹钢",
    "family": {
-    "net": 5694,
-    "date": "20261127",
-    "contract": "SR701+SR703"
+    "net": -11595,
+    "date": "20261130",
+    "contract": "rb2701+rb2705"
    },
    "institution": {
-    "net": -45786,
-    "date": "20261127",
-    "contract": "SR701+SR703"
+    "net": 184556,
+    "date": "20261130",
+    "contract": "rb2701+rb2705"
    },
    "foreign": {
-    "net": -103500,
-    "date": "20261127",
-    "contract": "SR701+SR703"
-   },
-   "div_institution": {
-    "opposite": true,
-    "family_adding": true,
-    "institution_adding": false,
-    "converging": false
-   },
-   "div_foreign": {
-    "opposite": true,
-    "family_adding": true,
-    "foreign_adding": false,
-    "converging": false
-   },
-   "level": "方向背离"
-  },
-  {
-   "sym": "I0",
-   "name": "铁矿石",
-   "family": {
-    "net": 5629,
-    "date": "20261127",
-    "contract": "I2701+I2705"
-   },
-   "institution": {
-    "net": -47580,
-    "date": "20261127",
-    "contract": "I2701+I2705"
-   },
-   "foreign": {
-    "net": -29750,
-    "date": "20261127",
-    "contract": "I2701+I2705"
+    "net": -18577,
+    "date": "20261130",
+    "contract": "rb2701+rb2705"
    },
    "div_institution": {
     "opposite": true,
@@ -265,7 +233,7 @@
     "converging": false
    },
    "div_foreign": {
-    "opposite": true,
+    "opposite": false,
     "family_adding": false,
     "foreign_adding": false,
     "converging": false
@@ -276,13 +244,13 @@
    "sym": "AG0",
    "name": "白银",
    "family": {
-    "net": 5264,
-    "date": "20261127",
+    "net": 6707,
+    "date": "20261130",
     "contract": "ag2702+ag2704"
    },
    "institution": {
-    "net": -1698,
-    "date": "20261127",
+    "net": -13926,
+    "date": "20261130",
     "contract": "ag2702+ag2704"
    },
    "foreign": null,
@@ -296,64 +264,64 @@
    "level": "方向背离"
   },
   {
-   "sym": "P0",
-   "name": "棕榈油",
+   "sym": "SR0",
+   "name": "白糖",
    "family": {
-    "net": 5157,
-    "date": "20261127",
-    "contract": "P2705+P2701"
+    "net": 5870,
+    "date": "20261130",
+    "contract": "SR701+SR703"
    },
    "institution": {
-    "net": -29966,
-    "date": "20261127",
-    "contract": "P2705+P2701"
+    "net": -39220,
+    "date": "20261130",
+    "contract": "SR701+SR703"
    },
    "foreign": {
-    "net": -74352,
-    "date": "20261127",
-    "contract": "P2705+P2701"
+    "net": -89211,
+    "date": "20261130",
+    "contract": "SR701+SR703"
    },
    "div_institution": {
     "opposite": true,
-    "family_adding": true,
+    "family_adding": false,
     "institution_adding": false,
     "converging": false
    },
    "div_foreign": {
     "opposite": true,
-    "family_adding": true,
+    "family_adding": false,
     "foreign_adding": false,
     "converging": false
    },
    "level": "方向背离"
   },
   {
-   "sym": "AO0",
-   "name": "氧化铝",
+   "sym": "I0",
+   "name": "铁矿石",
    "family": {
-    "net": 3415,
-    "date": "20261127",
-    "contract": "ao2701+ao2702"
+    "net": 5066,
+    "date": "20261130",
+    "contract": "I2701+I2705"
    },
    "institution": {
-    "net": -29516,
-    "date": "20261127",
-    "contract": "ao2701+ao2702"
+    "net": -42582,
+    "date": "20261130",
+    "contract": "I2701+I2705"
    },
    "foreign": {
-    "net": -5803,
-    "date": "20261127",
-    "contract": "ao2701+ao2702"
+    "net": -29395,
+    "date": "20261130",
+    "contract": "I2701+I2705"
    },
    "div_institution": {
     "opposite": true,
-    "family_adding": true,
+    "family_adding": false,
     "institution_adding": false,
     "converging": false
    },
    "div_foreign": {
     "opposite": true,
-    "family_adding": true,
+    "family_adding": false,
     "foreign_adding": false,
     "converging": false
    },
@@ -363,22 +331,182 @@
    "sym": "AU0",
    "name": "黄金",
    "family": {
-    "net": 3198,
-    "date": "20261127",
+    "net": 3841,
+    "date": "20261130",
     "contract": "au2702+au2612"
    },
    "institution": {
-    "net": 28072,
-    "date": "20261127",
+    "net": 29498,
+    "date": "20261130",
     "contract": "au2702+au2612"
    },
    "foreign": {
-    "net": -1303,
-    "date": "20261127",
+    "net": -2295,
+    "date": "20261130",
     "contract": "au2702+au2612"
    },
    "div_institution": {
     "opposite": false,
+    "family_adding": false,
+    "institution_adding": false,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": false,
+    "foreign_adding": false,
+    "converging": false
+   },
+   "level": "方向背离"
+  },
+  {
+   "sym": "Y0",
+   "name": "豆油",
+   "family": {
+    "net": -3198,
+    "date": "20261130",
+    "contract": "Y2705+Y2701"
+   },
+   "institution": {
+    "net": -11546,
+    "date": "20261130",
+    "contract": "Y2705+Y2701"
+   },
+   "foreign": {
+    "net": 5784,
+    "date": "20261130",
+    "contract": "Y2705+Y2701"
+   },
+   "div_institution": {
+    "opposite": false,
+    "family_adding": false,
+    "institution_adding": false,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": false,
+    "foreign_adding": false,
+    "converging": false
+   },
+   "level": "方向背离"
+  },
+  {
+   "sym": "SI0",
+   "name": "工业硅",
+   "family": {
+    "net": 2249,
+    "date": "20261130",
+    "contract": "si2701+si2702"
+   },
+   "institution": {
+    "net": -2938,
+    "date": "20261130",
+    "contract": "si2701+si2702"
+   },
+   "foreign": {
+    "net": -11934,
+    "date": "20261130",
+    "contract": "si2701+si2702"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": false,
+    "institution_adding": true,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": false,
+    "foreign_adding": false,
+    "converging": false
+   },
+   "level": "方向背离"
+  },
+  {
+   "sym": "HC0",
+   "name": "热卷",
+   "family": {
+    "net": -2053,
+    "date": "20261130",
+    "contract": "hc2701+hc2705"
+   },
+   "institution": {
+    "net": 17535,
+    "date": "20261130",
+    "contract": "hc2701+hc2705"
+   },
+   "foreign": {
+    "net": -95160,
+    "date": "20261130",
+    "contract": "hc2701+hc2705"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": false,
+    "institution_adding": true,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": false,
+    "family_adding": false,
+    "foreign_adding": false,
+    "converging": false
+   },
+   "level": "方向背离"
+  },
+  {
+   "sym": "AO0",
+   "name": "氧化铝",
+   "family": {
+    "net": 606,
+    "date": "20261130",
+    "contract": "ao2701+ao2702"
+   },
+   "institution": {
+    "net": -26426,
+    "date": "20261130",
+    "contract": "ao2701+ao2702"
+   },
+   "foreign": {
+    "net": -5508,
+    "date": "20261130",
+    "contract": "ao2701+ao2702"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": false,
+    "institution_adding": false,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": false,
+    "foreign_adding": false,
+    "converging": false
+   },
+   "level": "方向背离"
+  },
+  {
+   "sym": "TA0",
+   "name": "PTA",
+   "family": {
+    "net": -488,
+    "date": "20261130",
+    "contract": "TA701+TA703"
+   },
+   "institution": {
+    "net": 36405,
+    "date": "20261130",
+    "contract": "TA701+TA703"
+   },
+   "foreign": {
+    "net": 81044,
+    "date": "20261130",
+    "contract": "TA701+TA703"
+   },
+   "div_institution": {
+    "opposite": true,
     "family_adding": false,
     "institution_adding": false,
     "converging": false
@@ -395,18 +523,18 @@
    "sym": "SN0",
    "name": "锡",
    "family": {
-    "net": -538,
-    "date": "20261127",
+    "net": -117,
+    "date": "20261130",
     "contract": "sn2701+sn2702"
    },
    "institution": {
-    "net": -345,
-    "date": "20261127",
+    "net": -413,
+    "date": "20261130",
     "contract": "sn2701+sn2702"
    },
    "foreign": {
-    "net": 1939,
-    "date": "20261127",
+    "net": 1652,
+    "date": "20261130",
     "contract": "sn2701+sn2702"
    },
    "div_institution": {
@@ -424,48 +552,16 @@
    "level": "方向背离"
   },
   {
-   "sym": "TA0",
-   "name": "PTA",
-   "family": {
-    "net": -449,
-    "date": "20261127",
-    "contract": "TA701+TA703"
-   },
-   "institution": {
-    "net": 81917,
-    "date": "20261127",
-    "contract": "TA701+TA703"
-   },
-   "foreign": {
-    "net": 67728,
-    "date": "20261127",
-    "contract": "TA701+TA703"
-   },
-   "div_institution": {
-    "opposite": true,
-    "family_adding": false,
-    "institution_adding": false,
-    "converging": false
-   },
-   "div_foreign": {
-    "opposite": true,
-    "family_adding": false,
-    "foreign_adding": false,
-    "converging": false
-   },
-   "level": "方向背离"
-  },
-  {
    "sym": "J0",
    "name": "焦炭",
    "family": {
-    "net": -107,
-    "date": "20261127",
+    "net": -110,
+    "date": "20261130",
     "contract": "J2701+J2705"
    },
    "institution": {
-    "net": 1675,
-    "date": "20261127",
+    "net": 1963,
+    "date": "20261130",
     "contract": "J2701+J2705"
    },
    "foreign": null,
@@ -482,13 +578,13 @@
    "sym": "C0",
    "name": "玉米",
    "family": {
-    "net": -13296,
-    "date": "20261127",
+    "net": -14857,
+    "date": "20261130",
     "contract": "C2701+C2703"
    },
    "institution": {
-    "net": -36818,
-    "date": "20261127",
+    "net": -27506,
+    "date": "20261130",
     "contract": "C2701+C2703"
    },
    "foreign": null,
@@ -502,65 +598,33 @@
    "level": "none"
   },
   {
-   "sym": "MA0",
-   "name": "甲醇",
+   "sym": "LC0",
+   "name": "碳酸锂",
    "family": {
-    "net": 805,
-    "date": "20261127",
-    "contract": "MA701+MA703"
+    "net": 5669,
+    "date": "20261130",
+    "contract": "lc2701+lc2705"
    },
    "institution": {
-    "net": 96036,
-    "date": "20261127",
-    "contract": "MA701+MA703"
+    "net": 57701,
+    "date": "20261130",
+    "contract": "lc2701+lc2705"
    },
    "foreign": {
-    "net": 54580,
-    "date": "20261127",
-    "contract": "MA701+MA703"
+    "net": 2215,
+    "date": "20261130",
+    "contract": "lc2701+lc2705"
    },
    "div_institution": {
     "opposite": false,
-    "family_adding": false,
+    "family_adding": true,
     "institution_adding": false,
     "converging": false
    },
    "div_foreign": {
     "opposite": false,
-    "family_adding": false,
+    "family_adding": true,
     "foreign_adding": false,
-    "converging": false
-   },
-   "level": "none"
-  },
-  {
-   "sym": "SI0",
-   "name": "工业硅",
-   "family": {
-    "net": -663,
-    "date": "20261127",
-    "contract": "si2701+si2702"
-   },
-   "institution": {
-    "net": -3484,
-    "date": "20261127",
-    "contract": "si2701+si2702"
-   },
-   "foreign": {
-    "net": -12174,
-    "date": "20261127",
-    "contract": "si2701+si2702"
-   },
-   "div_institution": {
-    "opposite": false,
-    "family_adding": false,
-    "institution_adding": false,
-    "converging": false
-   },
-   "div_foreign": {
-    "opposite": false,
-    "family_adding": false,
-    "foreign_adding": true,
     "converging": false
    },
    "level": "none"
