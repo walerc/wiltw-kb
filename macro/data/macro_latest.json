@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "indicators": {
   "us_ism_pmi": {
    "value": 55.4,
@@ -27,7 +27,8 @@
    "region": "CN",
    "driver": "growth",
    "freq": "monthly",
-   "lag": "同步"
+   "lag": "同步",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_yield_curve": {
    "value": 0.22,
@@ -90,11 +91,12 @@
    "region": "CN",
    "driver": "liquidity",
    "freq": "monthly",
-   "lag": "领先"
+   "lag": "领先",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_10y": {
-   "value": 5.08,
-   "date": "2026-12-03",
+   "value": 5.01,
+   "date": "2026-12-04",
    "name": "美国10Y国债收益率",
    "region": "US",
    "driver": "liquidity",
@@ -200,7 +202,8 @@
    "driver": "asset",
    "freq": "monthly",
    "lag": "同步",
-   "note": "原RJ/CRB(Thomson Reuters)停更，改用世界银行所有商品价格指数(2016=100)，趋势一致数值基线不同"
+   "note": "原RJ/CRB(Thomson Reuters)停更，改用世界银行所有商品价格指数(2016=100)，趋势一致数值基线不同",
+   "error": "本次拉取失败，沿用上次值"
   },
   "gold": {
    "value": 3794.92,
@@ -228,7 +231,8 @@
    "region": "CN",
    "driver": "asset",
    "freq": "daily",
-   "lag": "同步"
+   "lag": "同步",
+   "error": "本次拉取失败，沿用上次值"
   },
   "cn_inventory": {
    "value": 12.0,
@@ -237,7 +241,8 @@
    "region": "CN",
    "driver": "cycle",
    "freq": "monthly",
-   "lag": "滞后"
+   "lag": "滞后",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_sofr": {
    "value": 3.93,
@@ -333,7 +338,7 @@
   },
   "us_ffr_cap": {
    "value": 4.0,
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "name": "美国联邦基金目标利率上限",
    "region": "US",
    "driver": "liquidity_stress",
