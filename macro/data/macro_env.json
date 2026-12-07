@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "drivers": {
   "growth": {
    "us_ism": 55.4,
@@ -32,7 +32,7 @@
   "liquidity": {
    "cn_m2": 7.1,
    "us_10y": 5.01,
-   "cn_10y": 1.558,
+   "cn_10y": 1.5484,
    "signals": [
     "中国M2(0)",
     "美10Y(-1)"
@@ -43,35 +43,35 @@
    "direction": "利空",
    "trajectory": "M2 7.1 →",
    "trend": "稳定",
-   "cn_us_spread": 3.45,
-   "spread_note": "利差倒挂3.45%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲"
+   "cn_us_spread": 3.46,
+   "spread_note": "利差倒挂3.46%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲"
   },
   "risk_appetite": {
-   "vix": 18.46,
-   "us_hy_oas": 3.48,
+   "vix": 21.67,
+   "us_hy_oas": 3.55,
    "signals": [
     "VIX(0)",
-    "信用利差(0)"
+    "信用利差(-1)"
    ],
-   "state": "中性(边际观察)",
-   "score": 0,
-   "radar": 50,
-   "direction": "中性",
-   "trajectory": "VIX 18.46 ↓ 利差 3.48 →",
-   "trend": "稳定"
+   "state": "risk-off 前兆(边际恶化)",
+   "score": -1,
+   "radar": 25,
+   "direction": "利空",
+   "trajectory": "VIX 21.67 ↓ 利差 3.55 ↑",
+   "trend": "恶化"
   }
  },
  "fx": {
-  "usdcny": 6.705,
-  "dxy": 123.9881,
-  "cn_us_spread": 3.45,
+  "usdcny": 6.7073,
+  "dxy": 124.5892,
+  "cn_us_spread": 3.46,
   "cny_direction": "升值",
-  "cny_trend": "USDCNY 6.705 ↓",
+  "cny_trend": "USDCNY 6.7073 ↓",
   "dxy_direction": "走强",
-  "divergence": "利差倒挂3.45%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲",
+  "divergence": "利差倒挂3.46%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲",
   "signals": [
-   "人民币升值(USDCNY 6.705)",
-   "美元走强(DXY 123.9881)",
+   "人民币升值(USDCNY 6.7073)",
+   "美元走强(DXY 124.5892)",
    "⚠️背离：利差倒挂但人民币升值"
   ]
  },
@@ -88,16 +88,22 @@
   "alerts": [
    {
     "type": "risk",
-    "signal": "高收益债利差3月走阔 0.78pp",
+    "signal": "高收益债利差3月走阔 0.90pp",
     "level": "风险偏好恶化"
+   },
+   {
+    "type": "risk",
+    "signal": "VIX 3月上行 5.8 点",
+    "level": "恐慌升温前兆"
    }
   ],
   "lead_signals": [
-   "信用利差走阔"
+   "信用利差走阔",
+   "VIX上行"
   ],
-  "n_lead": 1,
-  "phase_warning": false,
-  "phase_level": "单信号提示"
+  "n_lead": 2,
+  "phase_warning": true,
+  "phase_level": "相变预警"
  },
  "regime": {
   "quadrant": "过热",
@@ -114,7 +120,7 @@
     "萧条期=商品价格底部区域，回升期开启商品长牛",
     "财富机会时点：2008(第一次)→2019(第二次)→2030附近(第三次)"
    ],
-   "evidence": "中PPI转正5.7%+CRB走强224.909948+产成品库存回补12.0%+黄金3794高位(避险+去美元化)",
+   "evidence": "中PPI转正5.7%+CRB走强224.909948+产成品库存回补12.0%+黄金3780高位(避险+去美元化)",
    "direction": "利多商品",
    "asset": "商品(实物资产)长周期占优",
    "lag_note": "康波是慢变量(60y)，定方向不定节奏，不作为短期择时"
@@ -135,15 +141,15 @@
  "liquidity_stress": {
   "stress": true,
   "signals": [
-   "回购融资溢价：SOFR-ON RRP 343bp"
+   "回购融资溢价：SOFR-ON RRP 322bp"
   ],
-  "sofr": 3.93,
+  "sofr": 3.91,
   "effr": 3.89,
-  "on_rrp": 0.504,
+  "on_rrp": 0.686,
   "ffr_cap": 4.0,
-  "sofr_effr_bp": 4.0,
-  "sofr_onrrp_bp": 342.6,
-  "gap_to_cap_bp": -7.0,
+  "sofr_effr_bp": 2.0,
+  "sofr_onrrp_bp": 322.4,
+  "gap_to_cap_bp": -9.0,
   "note": "美元融资压力三件套(日度实时)：SOFR相对目标上限+SOFR-EFFR+SOFR-ON RRP。OIS滞后3年已弃用。"
  },
  "regions": {
@@ -172,8 +178,8 @@
   },
   "global": {
    "pattern": "美日欧收紧、中国宽松",
-   "note": "利差倒挂3.45%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲。美元强(美加息)+欧日通胀回升→全球流动性边际收紧；中国独自宽松，中美利差倒挂。核心风险：日元套息逆转(日本继续加息+美降息预期收窄利差)。"
+   "note": "利差倒挂3.46%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲。美元强(美加息)+欧日通胀回升→全球流动性边际收紧；中国独自宽松，中美利差倒挂。核心风险：日元套息逆转(日本继续加息+美降息预期收窄利差)。"
   }
  },
- "summary": "growth[扩张(偏顺风)]；inflation[再通胀升温(利多商品)]；liquidity[偏紧]；risk_appetite[中性(边际观察)]"
+ "summary": "growth[扩张(偏顺风)]；inflation[再通胀升温(利多商品)]；liquidity[偏紧]；risk_appetite[risk-off 前兆(边际恶化)]；⚠️ 相变预警触发"
 }
