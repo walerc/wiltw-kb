@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "drivers": {
   "growth": {
    "us_ism": 55.4,
@@ -32,7 +32,7 @@
   "liquidity": {
    "cn_m2": 7.1,
    "us_10y": 5.01,
-   "cn_10y": 1.5484,
+   "cn_10y": 1.5461,
    "signals": [
     "中国M2(0)",
     "美10Y(-1)"
@@ -47,38 +47,38 @@
    "spread_note": "利差倒挂3.46%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲"
   },
   "risk_appetite": {
-   "vix": 21.67,
-   "us_hy_oas": 3.55,
+   "vix": 23.26,
+   "us_hy_oas": 3.63,
    "signals": [
-    "VIX(0)",
+    "VIX(-2)",
     "信用利差(-1)"
    ],
-   "state": "risk-off 前兆(边际恶化)",
-   "score": -1,
-   "radar": 25,
+   "state": "risk-off(风险偏好崩塌)",
+   "score": -3,
+   "radar": 0,
    "direction": "利空",
-   "trajectory": "VIX 21.67 ↓ 利差 3.55 ↑",
+   "trajectory": "VIX 23.26 ↑ 利差 3.63 ↑",
    "trend": "恶化"
   }
  },
  "fx": {
-  "usdcny": 6.7073,
+  "usdcny": 6.7062,
   "dxy": 124.5892,
   "cn_us_spread": 3.46,
   "cny_direction": "升值",
-  "cny_trend": "USDCNY 6.7073 ↓",
+  "cny_trend": "USDCNY 6.7062 ↓",
   "dxy_direction": "走强",
   "divergence": "利差倒挂3.46%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲",
   "signals": [
-   "人民币升值(USDCNY 6.7073)",
+   "人民币升值(USDCNY 6.7062)",
    "美元走强(DXY 124.5892)",
    "⚠️背离：利差倒挂但人民币升值"
   ]
  },
  "trade": {
-  "trade_balance": 7127.755684,
+  "trade_balance": 7910.310288,
   "cn_pmi": 49.4,
-  "divergence": "衰退式顺差：贸易顺差7128亿元但PMI 49.4收缩 = 内需疲弱(进口萎缩)主导的被动顺差，外需链商品正向、内需链商品负向",
+  "divergence": "衰退式顺差：贸易顺差7910亿元但PMI 49.4收缩 = 内需疲弱(进口萎缩)主导的被动顺差，外需链商品正向、内需链商品负向",
   "structure": "外需强内需弱",
   "signals": [
    "⚠️衰退式顺差(顺差大+PMI弱)"
@@ -88,12 +88,12 @@
   "alerts": [
    {
     "type": "risk",
-    "signal": "高收益债利差3月走阔 0.90pp",
+    "signal": "高收益债利差3月走阔 0.92pp",
     "level": "风险偏好恶化"
    },
    {
     "type": "risk",
-    "signal": "VIX 3月上行 5.8 点",
+    "signal": "VIX 3月上行 6.2 点",
     "level": "恐慌升温前兆"
    }
   ],
@@ -120,7 +120,7 @@
     "萧条期=商品价格底部区域，回升期开启商品长牛",
     "财富机会时点：2008(第一次)→2019(第二次)→2030附近(第三次)"
    ],
-   "evidence": "中PPI转正5.7%+CRB走强224.909948+产成品库存回补12.0%+黄金3780高位(避险+去美元化)",
+   "evidence": "中PPI转正5.7%+CRB走强224.909948+产成品库存回补12.0%+黄金3758高位(避险+去美元化)",
    "direction": "利多商品",
    "asset": "商品(实物资产)长周期占优",
    "lag_note": "康波是慢变量(60y)，定方向不定节奏，不作为短期择时"
@@ -141,14 +141,14 @@
  "liquidity_stress": {
   "stress": true,
   "signals": [
-   "回购融资溢价：SOFR-ON RRP 322bp"
+   "回购融资溢价：SOFR-ON RRP 343bp"
   ],
   "sofr": 3.91,
   "effr": 3.89,
-  "on_rrp": 0.686,
+  "on_rrp": 0.481,
   "ffr_cap": 4.0,
   "sofr_effr_bp": 2.0,
-  "sofr_onrrp_bp": 322.4,
+  "sofr_onrrp_bp": 342.9,
   "gap_to_cap_bp": -9.0,
   "note": "美元融资压力三件套(日度实时)：SOFR相对目标上限+SOFR-EFFR+SOFR-ON RRP。OIS滞后3年已弃用。"
  },
@@ -160,7 +160,7 @@
    ],
    "hicp": 4.01,
    "pmi": 50.6,
-   "eur_usd": 1.0894,
+   "eur_usd": 1.0841,
    "de_10y": 3.4159090909
   },
   "japan": {
@@ -168,10 +168,10 @@
    "signals": [
     "央行加息至 1.25%",
     "美日利差 3.76% 套息持续",
-    "日元弱(USDJPY 159.28)"
+    "日元弱(USDJPY 160.55)"
    ],
    "rate": 1.25,
-   "usd_jpy": 159.28,
+   "usd_jpy": 160.55,
    "us_jp_spread": 3.76,
    "jp_10y": 2.755,
    "carry_risk": "套息持续(利差大+日元极弱)，但日本已加息→逆转风险累积"
@@ -181,5 +181,5 @@
    "note": "利差倒挂3.46%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲。美元强(美加息)+欧日通胀回升→全球流动性边际收紧；中国独自宽松，中美利差倒挂。核心风险：日元套息逆转(日本继续加息+美降息预期收窄利差)。"
   }
  },
- "summary": "growth[扩张(偏顺风)]；inflation[再通胀升温(利多商品)]；liquidity[偏紧]；risk_appetite[risk-off 前兆(边际恶化)]；⚠️ 相变预警触发"
+ "summary": "growth[扩张(偏顺风)]；inflation[再通胀升温(利多商品)]；liquidity[偏紧]；risk_appetite[risk-off(风险偏好崩塌)]；⚠️ 相变预警触发"
 }
