@@ -1,35 +1,35 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "total": 40,
- "ok": 40,
+ "ok": 11,
  "commodities": [
   {
    "sym": "AU0",
    "name": "黄金",
    "sector": "贵金属",
-   "latest": 796.96,
-   "date": "2026-12-16",
-   "n_days": 4613,
-   "pctile_3y": 42.3,
-   "pctile_5y": 48.9,
-   "pctile_all": 58.9,
-   "ma20": 789.8019999999999,
-   "ma60": 854.091,
-   "ma5": 799.892,
-   "ma10": 800.7339999999999,
+   "latest": 797.5,
+   "date": "2026-12-17",
+   "n_days": 4614,
+   "pctile_3y": 42.4,
+   "pctile_5y": 49.0,
+   "pctile_all": 59.0,
+   "ma20": 789.461,
+   "ma60": 851.7073333333334,
+   "ma5": 796.492,
+   "ma10": 801.3219999999999,
    "recent_high_20": 814.68,
    "recent_low_20": 757.4,
    "above_ma20": true,
    "above_ma60": false,
-   "mom_10d": 2.8,
-   "mom_20d": -2.1,
-   "mom_60d": -14.5,
-   "mom_250d": -16.4,
-   "ytd": -19.9,
-   "vol20": 30.2,
+   "mom_10d": 0.7,
+   "mom_20d": -0.8,
+   "mom_60d": -15.2,
+   "mom_250d": -17.0,
+   "ytd": -19.8,
+   "vol20": 29.9,
    "vol_ratio": 0.95,
    "vol_state": "正常",
-   "vol_pctile": 94.6,
+   "vol_pctile": 94.0,
    "rv_hist": [
     {
      "date": "2026-02-26",
@@ -192,19 +192,19 @@
      "rv": 31.1
     }
    ],
-   "volume_ratio": 0.8,
-   "vol_5_20": 0.97,
-   "hold_chg_5": 7.0,
-   "hold_chg_20": 22.1,
+   "volume_ratio": 0.83,
+   "vol_5_20": 0.93,
+   "hold_chg_5": 4.4,
+   "hold_chg_20": 19.1,
    "flow_quad": "空头进攻",
    "last_rollover": "2024-11-22",
    "rollover_recent": false,
-   "ar1": 0.971,
-   "ar1_pct": 89.7,
+   "ar1": 0.97,
+   "ar1_pct": 88.6,
    "ar1_trend": "持平",
    "ar1_delta": 0.019,
    "slow_phase": "临界逼近",
-   "skew": -0.04,
+   "skew": -0.02,
    "skew_label": "对称",
    "ar1_hist": [
     0.917,
@@ -228,16 +228,17 @@
     0.971,
     0.972
    ],
-   "term_spread_pct": -0.22,
+   "term_spread_pct": -0.23,
    "term_structure": "平坦",
    "main_contract": "AU2702",
    "second_contract": "AU2704",
    "intraday_vol_state": "缩量",
-   "intraday_price_state": "走弱",
-   "iv_atm": 30.05,
-   "iv_prev": 37.58,
-   "iv_delta": -7.53,
+   "intraday_price_state": "企稳",
+   "iv_atm": 29.9,
+   "iv_prev": 34.12,
+   "iv_delta": -4.22,
    "iv_series": [
+    29.9,
     30.05,
     32.15,
     34.18,
@@ -251,10 +252,13 @@
     32.64,
     34.07,
     35.18,
-    34.12,
-    37.58
+    34.12
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 29.9
+    },
     {
      "date": "2026-12-16",
      "iv": 30.05
@@ -310,10 +314,6 @@
     {
      "date": "2026-11-27",
      "iv": 34.12
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 37.58
     }
    ],
    "iv_source": "交易所官方"
@@ -322,34 +322,30 @@
    "sym": "AG0",
    "name": "白银",
    "sector": "贵金属",
-   "latest": 10130.0,
-   "date": "2026-12-16",
-   "n_days": 3554,
-   "pctile_3y": 17.5,
-   "pctile_5y": 22.7,
-   "pctile_all": 25.7,
-   "ma20": 10355.75,
-   "ma60": 12560.566666666668,
-   "ma5": 10305.4,
-   "ma10": 10526.7,
+   "latest": 10348.0,
+   "date": "2026-12-17",
+   "n_days": 3555,
+   "pctile_3y": 18.3,
+   "pctile_5y": 23.5,
+   "pctile_all": 26.5,
+   "ma20": 10332.9,
+   "ma60": 12469.166666666666,
+   "ma5": 10205.6,
+   "ma10": 10464.8,
    "recent_high_20": 10967.0,
    "recent_low_20": 9438.0,
-   "above_ma20": false,
+   "above_ma20": true,
    "above_ma60": false,
-   "mom_10d": -1.4,
-   "mom_20d": -8.2,
-   "mom_60d": -34.4,
-   "mom_250d": -24.5,
-   "ytd": -44.5,
-   "vol20": 67.2,
+   "mom_10d": -5.6,
+   "mom_20d": -4.2,
+   "mom_60d": -34.6,
+   "mom_250d": -24.4,
+   "ytd": -43.3,
+   "vol20": 67.4,
    "vol_ratio": 1.04,
    "vol_state": "正常",
-   "vol_pctile": 97.6,
+   "vol_pctile": 97.5,
    "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 129.2
-    },
     {
      "date": "2026-03-04",
      "rv": 129.8
@@ -505,12 +501,16 @@
     {
      "date": "2026-12-10",
      "rv": 68.2
+    },
+    {
+     "date": "2026-12-17",
+     "rv": 67.4
     }
    ],
-   "volume_ratio": 0.73,
-   "vol_5_20": 0.78,
-   "hold_chg_5": 1.2,
-   "hold_chg_20": -10.8,
+   "volume_ratio": 0.69,
+   "vol_5_20": 0.77,
+   "hold_chg_5": 2.3,
+   "hold_chg_20": -5.5,
    "flow_quad": "空头进攻",
    "last_rollover": "2024-05-15",
    "rollover_recent": false,
@@ -543,16 +543,17 @@
     0.983,
     0.981
    ],
-   "term_spread_pct": -0.17,
+   "term_spread_pct": -0.14,
    "term_structure": "平坦",
    "main_contract": "AG2702",
    "second_contract": "AG2704",
    "intraday_vol_state": "缩量",
-   "intraday_price_state": "走弱",
-   "iv_atm": 60.28,
-   "iv_prev": 67.73,
-   "iv_delta": -7.45,
+   "intraday_price_state": "企稳",
+   "iv_atm": 59.77,
+   "iv_prev": 64.04,
+   "iv_delta": -4.27,
    "iv_series": [
+    59.77,
     60.28,
     63.62,
     67.28,
@@ -566,10 +567,13 @@
     62.52,
     65.8,
     68.14,
-    64.04,
-    67.73
+    64.04
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 59.77
+    },
     {
      "date": "2026-12-16",
      "iv": 60.28
@@ -625,10 +629,6 @@
     {
      "date": "2026-11-27",
      "iv": 64.04
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 67.73
     }
    ],
    "iv_source": "交易所官方"
@@ -637,29 +637,29 @@
    "sym": "CU0",
    "name": "铜",
    "sector": "有色金属",
-   "latest": 91500.0,
-   "date": "2026-12-16",
-   "n_days": 5340,
-   "pctile_3y": 53.7,
-   "pctile_5y": 64.7,
-   "pctile_all": 77.0,
-   "ma20": 92395.0,
-   "ma60": 102757.0,
-   "ma5": 91730.0,
-   "ma10": 92643.0,
-   "recent_high_20": 94720.0,
+   "latest": 93100.0,
+   "date": "2026-12-17",
+   "n_days": 5341,
+   "pctile_3y": 57.3,
+   "pctile_5y": 67.5,
+   "pctile_all": 78.7,
+   "ma20": 92314.0,
+   "ma60": 102513.0,
+   "ma5": 91560.0,
+   "ma10": 92484.0,
+   "recent_high_20": 94690.0,
    "recent_low_20": 87950.0,
-   "above_ma20": false,
+   "above_ma20": true,
    "above_ma60": false,
-   "mom_10d": -2.1,
-   "mom_20d": -6.6,
-   "mom_60d": -14.5,
-   "mom_250d": 0.6,
-   "ytd": -9.7,
-   "vol20": 35.3,
-   "vol_ratio": 1.55,
-   "vol_state": "放大",
-   "vol_pctile": 90.0,
+   "mom_10d": -1.7,
+   "mom_20d": -1.7,
+   "mom_60d": -13.6,
+   "mom_250d": 0.3,
+   "ytd": -8.1,
+   "vol20": 34.2,
+   "vol_ratio": 1.5,
+   "vol_state": "正常",
+   "vol_pctile": 89.2,
    "rv_hist": [
     {
      "date": "2026-03-03",
@@ -822,10 +822,10 @@
      "rv": 35.3
     }
    ],
-   "volume_ratio": 0.72,
-   "vol_5_20": 0.61,
-   "hold_chg_5": 8.7,
-   "hold_chg_20": 32.8,
+   "volume_ratio": 0.5,
+   "vol_5_20": 0.62,
+   "hold_chg_5": 4.1,
+   "hold_chg_20": 19.2,
    "flow_quad": "空头进攻",
    "last_rollover": "2025-09-25",
    "rollover_recent": false,
@@ -833,8 +833,8 @@
    "ar1_pct": 94.9,
    "ar1_trend": "持平",
    "ar1_delta": -0.023,
-   "slow_phase": "相变进行中",
-   "skew": -0.63,
+   "slow_phase": "临界逼近",
+   "skew": -0.62,
    "skew_label": "左偏(偏空动能)",
    "ar1_hist": [
     0.885,
@@ -858,16 +858,17 @@
     0.974,
     0.981
    ],
-   "term_spread_pct": 3.06,
+   "term_spread_pct": 2.06,
    "term_structure": "Backwardation",
    "main_contract": "CU2701",
    "second_contract": "CU2702",
    "intraday_vol_state": "量平",
    "intraday_price_state": "企稳",
-   "iv_atm": 33.39,
-   "iv_prev": 36.22,
-   "iv_delta": -2.83,
+   "iv_atm": 30.74,
+   "iv_prev": 32.85,
+   "iv_delta": -2.11,
    "iv_series": [
+    30.74,
     33.39,
     34.26,
     35.12,
@@ -881,10 +882,13 @@
     30.68,
     34.43,
     35.31,
-    32.85,
-    36.22
+    32.85
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 30.74
+    },
     {
      "date": "2026-12-16",
      "iv": 33.39
@@ -940,10 +944,6 @@
     {
      "date": "2026-11-27",
      "iv": 32.85
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 36.22
     }
    ],
    "iv_source": "交易所官方"
@@ -952,29 +952,29 @@
    "sym": "AL0",
    "name": "铝",
    "sector": "有色金属",
-   "latest": 18915.0,
-   "date": "2026-12-16",
-   "n_days": 5340,
-   "pctile_3y": 8.1,
-   "pctile_5y": 20.7,
-   "pctile_all": 57.8,
-   "ma20": 20522.25,
-   "ma60": 22357.0,
-   "ma5": 19143.0,
-   "ma10": 19752.0,
+   "latest": 19235.0,
+   "date": "2026-12-17",
+   "n_days": 5341,
+   "pctile_3y": 12.4,
+   "pctile_5y": 24.5,
+   "pctile_all": 59.8,
+   "ma20": 20417.5,
+   "ma60": 22274.5,
+   "ma5": 19048.0,
+   "ma10": 19558.0,
    "recent_high_20": 21600.0,
    "recent_low_20": 18860.0,
    "above_ma20": false,
    "above_ma60": false,
-   "mom_10d": -12.0,
-   "mom_20d": -12.2,
-   "mom_60d": -21.5,
-   "mom_250d": -14.3,
-   "ytd": -20.0,
-   "vol20": 26.5,
-   "vol_ratio": 1.33,
+   "mom_10d": -9.2,
+   "mom_20d": -9.8,
+   "mom_60d": -20.5,
+   "mom_250d": -14.1,
+   "ytd": -18.7,
+   "vol20": 27.7,
+   "vol_ratio": 1.38,
    "vol_state": "正常",
-   "vol_pctile": 90.5,
+   "vol_pctile": 91.6,
    "rv_hist": [
     {
      "date": "2026-03-03",
@@ -1137,11 +1137,11 @@
      "rv": 26.5
     }
    ],
-   "volume_ratio": 1.33,
-   "vol_5_20": 1.22,
-   "hold_chg_5": 9.3,
-   "hold_chg_20": 26.8,
-   "flow_quad": "空头进攻",
+   "volume_ratio": 1.04,
+   "vol_5_20": 1.21,
+   "hold_chg_5": -0.6,
+   "hold_chg_20": 23.3,
+   "flow_quad": "多头离场",
    "last_rollover": "2026-04-16",
    "rollover_recent": false,
    "ar1": 0.985,
@@ -1149,7 +1149,7 @@
    "ar1_trend": "持平",
    "ar1_delta": 0.028,
    "slow_phase": "临界逼近",
-   "skew": -0.57,
+   "skew": -0.51,
    "skew_label": "左偏(偏空动能)",
    "ar1_hist": [
     0.911,
@@ -1173,16 +1173,17 @@
     0.975,
     0.985
    ],
-   "term_spread_pct": 0.4,
+   "term_spread_pct": 0.31,
    "term_structure": "平坦",
    "main_contract": "AL2702",
    "second_contract": "AL2703",
-   "intraday_vol_state": "缩量",
+   "intraday_vol_state": "量平",
    "intraday_price_state": "企稳",
-   "iv_atm": 22.83,
-   "iv_prev": 22.79,
-   "iv_delta": 0.04,
+   "iv_atm": 21.7,
+   "iv_prev": 19.08,
+   "iv_delta": 2.62,
    "iv_series": [
+    21.7,
     22.83,
     24.27,
     25.47,
@@ -1196,10 +1197,13 @@
     16.95,
     19.07,
     20.26,
-    19.08,
-    22.79
+    19.08
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 21.7
+    },
     {
      "date": "2026-12-16",
      "iv": 22.83
@@ -1255,10 +1259,6 @@
     {
      "date": "2026-11-27",
      "iv": 19.08
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 22.79
     }
    ],
    "iv_source": "交易所官方"
@@ -1267,29 +1267,29 @@
    "sym": "ZN0",
    "name": "锌",
    "sector": "有色金属",
-   "latest": 23090.0,
-   "date": "2026-12-16",
-   "n_days": 4803,
-   "pctile_3y": 37.9,
-   "pctile_5y": 42.1,
-   "pctile_all": 55.4,
-   "ma20": 23709.0,
-   "ma60": 25074.416666666668,
-   "ma5": 23286.0,
-   "ma10": 23547.5,
+   "latest": 23665.0,
+   "date": "2026-12-17",
+   "n_days": 4804,
+   "pctile_3y": 45.6,
+   "pctile_5y": 48.1,
+   "pctile_all": 57.6,
+   "ma20": 23693.0,
+   "ma60": 25030.5,
+   "ma5": 23276.0,
+   "ma10": 23508.0,
    "recent_high_20": 24230.0,
    "recent_low_20": 23080.0,
    "above_ma20": false,
    "above_ma60": false,
-   "mom_10d": -4.7,
-   "mom_20d": -6.3,
-   "mom_60d": -11.7,
-   "mom_250d": 1.0,
-   "ytd": -3.1,
-   "vol20": 20.7,
-   "vol_ratio": 1.23,
+   "mom_10d": -1.6,
+   "mom_20d": -1.3,
+   "mom_60d": -10.0,
+   "mom_250d": 1.5,
+   "ytd": -0.7,
+   "vol20": 21.1,
+   "vol_ratio": 1.24,
    "vol_state": "正常",
-   "vol_pctile": 56.2,
+   "vol_pctile": 58.3,
    "rv_hist": [
     {
      "date": "2026-02-26",
@@ -1452,19 +1452,19 @@
      "rv": 20.4
     }
    ],
-   "volume_ratio": 0.66,
-   "vol_5_20": 0.81,
-   "hold_chg_5": 7.2,
-   "hold_chg_20": -7.6,
+   "volume_ratio": 0.69,
+   "vol_5_20": 0.84,
+   "hold_chg_5": 4.3,
+   "hold_chg_20": -8.3,
    "flow_quad": "空头进攻",
    "last_rollover": "2026-04-20",
    "rollover_recent": false,
-   "ar1": 0.973,
-   "ar1_pct": 92.0,
+   "ar1": 0.971,
+   "ar1_pct": 90.5,
    "ar1_trend": "持平",
    "ar1_delta": -0.013,
    "slow_phase": "临界逼近",
-   "skew": 0.02,
+   "skew": 0.2,
    "skew_label": "对称",
    "ar1_hist": [
     0.924,
@@ -1488,16 +1488,17 @@
     0.957,
     0.968
    ],
-   "term_spread_pct": -0.43,
+   "term_spread_pct": -0.27,
    "term_structure": "平坦",
    "main_contract": "ZN2702",
    "second_contract": "ZN2701",
    "intraday_vol_state": "量平",
    "intraday_price_state": "企稳",
-   "iv_atm": 20.76,
-   "iv_prev": 23.17,
-   "iv_delta": -2.41,
+   "iv_atm": 21.01,
+   "iv_prev": 20.24,
+   "iv_delta": 0.77,
    "iv_series": [
+    21.01,
     20.76,
     25.17,
     22.15,
@@ -1511,10 +1512,13 @@
     17.98,
     18.36,
     20.22,
-    20.24,
-    23.17
+    20.24
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 21.01
+    },
     {
      "date": "2026-12-16",
      "iv": 20.76
@@ -1570,10 +1574,6 @@
     {
      "date": "2026-11-27",
      "iv": 20.24
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 23.17
     }
    ],
    "iv_source": "交易所官方"
@@ -1582,29 +1582,29 @@
    "sym": "NI0",
    "name": "镍",
    "sector": "有色金属",
-   "latest": 115000.0,
-   "date": "2026-12-16",
-   "n_days": 2852,
-   "pctile_3y": 6.0,
-   "pctile_5y": 1.7,
-   "pctile_all": 24.7,
-   "ma20": 117340.0,
-   "ma60": 119488.5,
-   "ma5": 115702.0,
-   "ma10": 116525.0,
+   "latest": 116870.0,
+   "date": "2026-12-17",
+   "n_days": 2853,
+   "pctile_3y": 10.1,
+   "pctile_5y": 2.9,
+   "pctile_all": 25.6,
+   "ma20": 117236.0,
+   "ma60": 119402.33333333333,
+   "ma5": 115698.0,
+   "ma10": 116200.0,
    "recent_high_20": 121500.0,
    "recent_low_20": 114350.0,
    "above_ma20": false,
    "above_ma60": false,
-   "mom_10d": -5.3,
-   "mom_20d": -5.9,
-   "mom_60d": -7.2,
-   "mom_250d": -2.3,
-   "ytd": -14.2,
-   "vol20": 21.2,
-   "vol_ratio": 0.75,
+   "mom_10d": -2.7,
+   "mom_20d": -1.7,
+   "mom_60d": -4.2,
+   "mom_250d": -0.8,
+   "ytd": -12.8,
+   "vol20": 20.3,
+   "vol_ratio": 0.72,
    "vol_state": "正常",
-   "vol_pctile": 32.3,
+   "vol_pctile": 27.0,
    "rv_hist": [
     {
      "date": "2026-02-27",
@@ -1767,10 +1767,10 @@
      "rv": 22.3
     }
    ],
-   "volume_ratio": 0.62,
+   "volume_ratio": 0.75,
    "vol_5_20": 0.7,
-   "hold_chg_5": 10.0,
-   "hold_chg_20": 16.6,
+   "hold_chg_5": 6.9,
+   "hold_chg_20": 17.5,
    "flow_quad": "空头进攻",
    "last_rollover": "2025-06-24",
    "rollover_recent": false,
@@ -1779,7 +1779,7 @@
    "ar1_trend": "上升(惯性增强)",
    "ar1_delta": 0.079,
    "slow_phase": "稳定",
-   "skew": 1.06,
+   "skew": 0.98,
    "skew_label": "右偏(偏多动能)",
    "ar1_hist": [
     0.935,
@@ -1803,16 +1803,17 @@
     0.914,
     0.853
    ],
-   "term_spread_pct": 0.12,
+   "term_spread_pct": 0.11,
    "term_structure": "平坦",
    "main_contract": "NI2702",
    "second_contract": "NI2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "走弱",
-   "iv_atm": 29.7,
-   "iv_prev": 31.76,
-   "iv_delta": -2.06,
+   "intraday_vol_state": "放量",
+   "intraday_price_state": "企稳",
+   "iv_atm": 30.19,
+   "iv_prev": 30.76,
+   "iv_delta": -0.57,
    "iv_series": [
+    30.19,
     29.7,
     29.46,
     30.93,
@@ -1826,10 +1827,13 @@
     32.07,
     30.51,
     31.2,
-    30.76,
-    31.76
+    30.76
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 30.19
+    },
     {
      "date": "2026-12-16",
      "iv": 29.7
@@ -1885,10 +1889,6 @@
     {
      "date": "2026-11-27",
      "iv": 30.76
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 31.76
     }
    ],
    "iv_source": "交易所官方"
@@ -1897,29 +1897,29 @@
    "sym": "SN0",
    "name": "锡",
    "sector": "有色金属",
-   "latest": 318640.0,
-   "date": "2026-12-16",
-   "n_days": 2852,
-   "pctile_3y": 47.8,
-   "pctile_5y": 54.6,
-   "pctile_all": 69.2,
-   "ma20": 312693.5,
-   "ma60": 356562.1666666667,
-   "ma5": 314352.0,
-   "ma10": 315787.0,
+   "latest": 324820.0,
+   "date": "2026-12-17",
+   "n_days": 2853,
+   "pctile_3y": 50.2,
+   "pctile_5y": 56.7,
+   "pctile_all": 70.6,
+   "ma20": 313182.0,
+   "ma60": 355335.3333333333,
+   "ma5": 315276.0,
+   "ma10": 315745.0,
    "recent_high_20": 325240.0,
    "recent_low_20": 288990.0,
    "above_ma20": true,
    "above_ma60": false,
-   "mom_10d": -1.7,
-   "mom_20d": -5.1,
-   "mom_60d": -18.9,
-   "mom_250d": 0.8,
-   "ytd": -4.7,
-   "vol20": 57.8,
-   "vol_ratio": 1.29,
+   "mom_10d": -0.1,
+   "mom_20d": 3.1,
+   "mom_60d": -18.5,
+   "mom_250d": 2.3,
+   "ytd": -2.9,
+   "vol20": 53.7,
+   "vol_ratio": 1.2,
    "vol_state": "正常",
-   "vol_pctile": 96.6,
+   "vol_pctile": 95.4,
    "rv_hist": [
     {
      "date": "2026-02-27",
@@ -2082,15 +2082,15 @@
      "rv": 58.8
     }
    ],
-   "volume_ratio": 1.03,
-   "vol_5_20": 1.01,
-   "hold_chg_5": 3.7,
-   "hold_chg_20": -18.6,
+   "volume_ratio": 0.87,
+   "vol_5_20": 0.96,
+   "hold_chg_5": 3.3,
+   "hold_chg_20": -15.8,
    "flow_quad": "多头进攻",
    "last_rollover": "2026-05-22",
    "rollover_recent": false,
-   "ar1": 0.972,
-   "ar1_pct": 90.7,
+   "ar1": 0.971,
+   "ar1_pct": 90.0,
    "ar1_trend": "上升(惯性增强)",
    "ar1_delta": 0.108,
    "slow_phase": "临界逼近",
@@ -2118,16 +2118,17 @@
     0.973,
     0.971
    ],
-   "term_spread_pct": 2.36,
-   "term_structure": "Backwardation",
-   "main_contract": "SN2701",
-   "second_contract": "SN2702",
-   "intraday_vol_state": "缩量",
+   "term_spread_pct": -1.54,
+   "term_structure": "Contango",
+   "main_contract": "SN2702",
+   "second_contract": "SN2701",
+   "intraday_vol_state": "量平",
    "intraday_price_state": "企稳",
-   "iv_atm": 47.21,
-   "iv_prev": 53.57,
-   "iv_delta": -6.36,
+   "iv_atm": 45.98,
+   "iv_prev": 50.46,
+   "iv_delta": -4.48,
    "iv_series": [
+    45.98,
     47.21,
     52.28,
     54.28,
@@ -2141,10 +2142,13 @@
     47.07,
     50.88,
     50.04,
-    50.46,
-    53.57
+    50.46
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 45.98
+    },
     {
      "date": "2026-12-16",
      "iv": 47.21
@@ -2200,10 +2204,6 @@
     {
      "date": "2026-11-27",
      "iv": 50.46
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 53.57
     }
    ],
    "iv_source": "交易所官方"
@@ -2212,29 +2212,29 @@
    "sym": "AO0",
    "name": "氧化铝",
    "sector": "有色金属",
-   "latest": 2643.0,
-   "date": "2026-12-16",
-   "n_days": 848,
-   "pctile_3y": 5.7,
-   "pctile_5y": 5.7,
-   "pctile_all": 5.7,
-   "ma20": 2599.9,
-   "ma60": 2628.0666666666666,
-   "ma5": 2625.2,
-   "ma10": 2612.4,
-   "recent_high_20": 2643.0,
+   "latest": 2672.0,
+   "date": "2026-12-17",
+   "n_days": 849,
+   "pctile_3y": 6.7,
+   "pctile_5y": 6.7,
+   "pctile_all": 6.7,
+   "ma20": 2604.0,
+   "ma60": 2627.8,
+   "ma5": 2638.2,
+   "ma10": 2617.2,
+   "recent_high_20": 2672.0,
    "recent_low_20": 2550.0,
    "above_ma20": true,
    "above_ma60": true,
-   "mom_10d": 0.5,
-   "mom_20d": 2.0,
-   "mom_60d": -1.4,
-   "mom_250d": 1.1,
-   "ytd": -4.6,
-   "vol20": 17.1,
-   "vol_ratio": 0.8,
+   "mom_10d": 1.8,
+   "mom_20d": 3.2,
+   "mom_60d": -0.6,
+   "mom_250d": 4.6,
+   "ytd": -3.5,
+   "vol20": 17.4,
+   "vol_ratio": 0.82,
    "vol_state": "正常",
-   "vol_pctile": 27.1,
+   "vol_pctile": 28.3,
    "rv_hist": [
     {
      "date": "2026-02-26",
@@ -2397,19 +2397,19 @@
      "rv": 17.1
     }
    ],
-   "volume_ratio": 1.93,
-   "vol_5_20": 1.13,
-   "hold_chg_5": 0.7,
-   "hold_chg_20": -0.6,
+   "volume_ratio": 0.89,
+   "vol_5_20": 1.19,
+   "hold_chg_5": 3.3,
+   "hold_chg_20": 4.3,
    "flow_quad": "多头进攻",
    "last_rollover": "2024-12-11",
    "rollover_recent": false,
-   "ar1": 0.828,
-   "ar1_pct": 3.8,
+   "ar1": 0.821,
+   "ar1_pct": 2.5,
    "ar1_trend": "持平",
    "ar1_delta": -0.003,
    "slow_phase": "稳定",
-   "skew": 0.07,
+   "skew": 0.05,
    "skew_label": "对称",
    "ar1_hist": [
     0.934,
@@ -2433,16 +2433,17 @@
     0.889,
     0.899
    ],
-   "term_spread_pct": -0.53,
-   "term_structure": "Contango",
+   "term_spread_pct": -0.41,
+   "term_structure": "平坦",
    "main_contract": "AO2702",
    "second_contract": "AO2703",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": 18.41,
-   "iv_prev": 18.32,
-   "iv_delta": 0.09,
+   "intraday_vol_state": "量平",
+   "intraday_price_state": "走强",
+   "iv_atm": 18.97,
+   "iv_prev": 20.01,
+   "iv_delta": -1.04,
    "iv_series": [
+    18.97,
     18.41,
     19.12,
     18.79,
@@ -2456,10 +2457,13 @@
     19.64,
     21.25,
     22.21,
-    20.01,
-    18.32
+    20.01
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 18.97
+    },
     {
      "date": "2026-12-16",
      "iv": 18.41
@@ -2515,10 +2519,6 @@
     {
      "date": "2026-11-27",
      "iv": 20.01
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 18.32
     }
    ],
    "iv_source": "交易所官方"
@@ -2527,34 +2527,30 @@
    "sym": "RB0",
    "name": "螺纹钢",
    "sector": "黑色系",
-   "latest": 2961.0,
-   "date": "2026-12-16",
-   "n_days": 4304,
-   "pctile_3y": 2.9,
-   "pctile_5y": 1.5,
-   "pctile_all": 29.4,
-   "ma20": 3018.05,
-   "ma60": 3046.3,
-   "ma5": 2962.4,
-   "ma10": 2998.7,
+   "latest": 2967.0,
+   "date": "2026-12-17",
+   "n_days": 4305,
+   "pctile_3y": 3.4,
+   "pctile_5y": 1.7,
+   "pctile_all": 29.5,
+   "ma20": 3017.25,
+   "ma60": 3043.65,
+   "ma5": 2956.8,
+   "ma10": 2990.2,
    "recent_high_20": 3077.0,
    "recent_low_20": 2938.0,
    "above_ma20": false,
    "above_ma60": false,
-   "mom_10d": -3.0,
+   "mom_10d": -2.8,
    "mom_20d": -0.5,
-   "mom_60d": -4.8,
-   "mom_250d": -6.7,
-   "ytd": -4.6,
+   "mom_60d": -5.1,
+   "mom_250d": -6.0,
+   "ytd": -4.4,
    "vol20": 9.7,
    "vol_ratio": 0.96,
    "vol_state": "正常",
    "vol_pctile": 8.6,
    "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 10.5
-    },
     {
      "date": "2026-03-04",
      "rv": 10.1
@@ -2710,11 +2706,15 @@
     {
      "date": "2026-12-10",
      "rv": 10.5
+    },
+    {
+     "date": "2026-12-17",
+     "rv": 9.7
     }
    ],
-   "volume_ratio": 1.27,
-   "vol_5_20": 1.12,
-   "hold_chg_5": 5.3,
+   "volume_ratio": 0.81,
+   "vol_5_20": 1.09,
+   "hold_chg_5": 3.1,
    "hold_chg_20": -11.5,
    "flow_quad": "空头进攻",
    "last_rollover": "2026-11-30",
@@ -2748,16 +2748,17 @@
     0.92,
     0.904
    ],
-   "term_spread_pct": 0.89,
+   "term_spread_pct": 0.99,
    "term_structure": "Backwardation",
    "main_contract": "RB2705",
    "second_contract": "RB2703",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "企稳",
-   "iv_atm": 9.95,
-   "iv_prev": 12.44,
-   "iv_delta": -2.49,
+   "intraday_vol_state": "缩量",
+   "intraday_price_state": "走强",
+   "iv_atm": 9.71,
+   "iv_prev": 12.46,
+   "iv_delta": -2.75,
    "iv_series": [
+    9.71,
     9.95,
     10.84,
     10.75,
@@ -2771,10 +2772,13 @@
     11.02,
     11.95,
     12.85,
-    12.46,
-    12.44
+    12.46
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 9.71
+    },
     {
      "date": "2026-12-16",
      "iv": 9.95
@@ -2830,10 +2834,6 @@
     {
      "date": "2026-11-27",
      "iv": 12.46
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 12.44
     }
    ],
    "iv_source": "交易所官方"
@@ -2842,25 +2842,25 @@
    "sym": "HC0",
    "name": "热卷",
    "sector": "黑色系",
-   "latest": 3129.0,
-   "date": "2026-12-16",
-   "n_days": 3102,
-   "pctile_3y": 6.9,
-   "pctile_5y": 3.3,
+   "latest": 3130.0,
+   "date": "2026-12-17",
+   "n_days": 3103,
+   "pctile_3y": 7.0,
+   "pctile_5y": 3.4,
    "pctile_all": 28.8,
-   "ma20": 3151.4,
-   "ma60": 3198.766666666667,
-   "ma5": 3111.6,
-   "ma10": 3145.2,
+   "ma20": 3152.2,
+   "ma60": 3195.55,
+   "ma5": 3109.8,
+   "ma10": 3138.4,
    "recent_high_20": 3198.0,
    "recent_low_20": 3088.0,
    "above_ma20": false,
    "above_ma60": false,
    "mom_10d": -2.1,
    "mom_20d": 0.5,
-   "mom_60d": -5.4,
-   "mom_250d": -6.1,
-   "ytd": -3.7,
+   "mom_60d": -5.8,
+   "mom_250d": -5.7,
+   "ytd": -3.6,
    "vol20": 8.8,
    "vol_ratio": 1.0,
    "vol_state": "正常",
@@ -3027,19 +3027,19 @@
      "rv": 9.0
     }
    ],
-   "volume_ratio": 1.47,
-   "vol_5_20": 1.1,
-   "hold_chg_5": 4.1,
-   "hold_chg_20": -9.1,
-   "flow_quad": "空头进攻",
+   "volume_ratio": 1.09,
+   "vol_5_20": 1.15,
+   "hold_chg_5": -0.3,
+   "hold_chg_20": -12.0,
+   "flow_quad": "多头离场",
    "last_rollover": "2026-08-31",
    "rollover_recent": false,
-   "ar1": 0.963,
-   "ar1_pct": 72.5,
+   "ar1": 0.961,
+   "ar1_pct": 71.8,
    "ar1_trend": "上升(惯性增强)",
    "ar1_delta": 0.032,
    "slow_phase": "临界逼近",
-   "skew": 0.04,
+   "skew": 0.07,
    "skew_label": "对称",
    "ar1_hist": [
     0.852,
@@ -3063,16 +3063,17 @@
     0.981,
     0.967
    ],
-   "term_spread_pct": -0.03,
+   "term_spread_pct": -0.13,
    "term_structure": "平坦",
    "main_contract": "HC2705",
    "second_contract": "HC2703",
    "intraday_vol_state": "缩量",
    "intraday_price_state": "企稳",
-   "iv_atm": 12.11,
-   "iv_prev": 15.45,
-   "iv_delta": -3.34,
+   "iv_atm": 13.89,
+   "iv_prev": 13.21,
+   "iv_delta": 0.68,
    "iv_series": [
+    13.89,
     12.11,
     12.55,
     13.27,
@@ -3086,10 +3087,13 @@
     11.99,
     13.06,
     16.03,
-    13.21,
-    15.45
+    13.21
    ],
    "iv_hist": [
+    {
+     "date": "2026-12-17",
+     "iv": 13.89
+    },
     {
      "date": "2026-12-16",
      "iv": 12.11
@@ -3145,10 +3149,6 @@
     {
      "date": "2026-11-27",
      "iv": 13.21
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 15.45
     }
    ],
    "iv_source": "交易所官方"
@@ -3157,27 +3157,27 @@
    "sym": "I0",
    "name": "铁矿石",
    "sector": "黑色系",
-   "latest": 624.0,
-   "date": "2026-12-16",
-   "n_days": 3201,
-   "pctile_3y": 1.3,
-   "pctile_5y": 22.2,
-   "pctile_all": 32.3,
-   "ma20": 648.475,
-   "ma60": 671.4916666666667,
-   "ma5": 628.2,
-   "ma10": 639.35,
+   "latest": 627.0,
+   "date": "2026-12-17",
+   "n_days": 3202,
+   "pctile_3y": 2.0,
+   "pctile_5y": 22.8,
+   "pctile_all": 32.6,
+   "ma20": 647.425,
+   "ma60": 670.125,
+   "ma5": 625.2,
+   "ma10": 636.55,
    "recent_high_20": 665.5,
    "recent_low_20": 619.0,
    "above_ma20": false,
    "above_ma60": false,
-   "mom_10d": -4.5,
-   "mom_20d": -3.4,
-   "mom_60d": -11.8,
-   "mom_250d": -19.7,
-   "ytd": -21.7,
-   "vol20": 15.3,
-   "vol_ratio": 0.89,
+   "mom_10d": -4.3,
+   "mom_20d": -3.2,
+   "mom_60d": -11.6,
+   "mom_250d": -18.5,
+   "ytd": -21.3,
+   "vol20": 15.4,
+   "vol_ratio": 0.9,
    "vol_state": "正常",
    "vol_pctile": 4.6,
    "rv_hist": [
@@ -3342,10 +3342,10 @@
      "rv": 15.7
     }
    ],
-   "volume_ratio": 1.31,
-   "vol_5_20": 1.07,
-   "hold_chg_5": 9.8,
-   "hold_chg_20": -2.2,
+   "volume_ratio": 1.06,
+   "vol_5_20": 1.12,
+   "hold_chg_5": 15.9,
+   "hold_chg_20": 77.8,
    "flow_quad": "空头进攻",
    "last_rollover": "2024-12-12",
    "rollover_recent": false,
@@ -3354,7 +3354,7 @@
    "ar1_trend": "上升(惯性增强)",
    "ar1_delta": 0.036,
    "slow_phase": "临界逼近",
-   "skew": -0.63,
+   "skew": -0.64,
    "skew_label": "左偏(偏空动能)",
    "ar1_hist": [
     0.922,
@@ -3378,7694 +3378,192 @@
     0.959,
     0.952
    ],
-   "term_spread_pct": -5.1,
-   "term_structure": "Contango",
-   "main_contract": "I2705",
-   "second_contract": "I2701",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "走弱",
-   "iv_atm": 17.74,
+   "term_spread_pct": null,
+   "term_structure": null,
+   "main_contract": null,
+   "second_contract": null,
+   "intraday_vol_state": null,
+   "intraday_price_state": null,
+   "iv_atm": null,
    "iv_prev": null,
    "iv_delta": null,
    "iv_series": [],
    "iv_hist": [],
-   "iv_source": "新浪反推"
+   "iv_source": null
   },
   {
    "sym": "JM0",
    "name": "焦煤",
    "sector": "黑色系",
-   "latest": 1384.0,
-   "date": "2026-12-16",
-   "n_days": 3333,
-   "pctile_3y": 45.8,
-   "pctile_5y": 26.3,
-   "pctile_all": 26.5,
-   "ma20": 1468.65,
-   "ma60": 1457.125,
-   "ma5": 1439.7,
-   "ma10": 1470.15,
-   "recent_high_20": 1532.5,
-   "recent_low_20": 1357.5,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -9.3,
-   "mom_20d": 1.5,
-   "mom_60d": -12.8,
-   "mom_250d": 26.8,
-   "ytd": 28.1,
-   "vol20": 39.2,
-   "vol_ratio": 0.94,
-   "vol_state": "正常",
-   "vol_pctile": 68.5,
-   "rv_hist": [
-    {
-     "date": "2026-02-26",
-     "rv": 34.7
-    },
-    {
-     "date": "2026-03-05",
-     "rv": 33.8
-    },
-    {
-     "date": "2026-03-12",
-     "rv": 36.0
-    },
-    {
-     "date": "2026-03-19",
-     "rv": 32.9
-    },
-    {
-     "date": "2026-03-26",
-     "rv": 47.4
-    },
-    {
-     "date": "2026-04-02",
-     "rv": 51.7
-    },
-    {
-     "date": "2026-04-10",
-     "rv": 49.3
-    },
-    {
-     "date": "2026-04-17",
-     "rv": 74.2
-    },
-    {
-     "date": "2026-04-24",
-     "rv": 64.5
-    },
-    {
-     "date": "2026-05-06",
-     "rv": 59.7
-    },
-    {
-     "date": "2026-05-13",
-     "rv": 60.5
-    },
-    {
-     "date": "2026-05-20",
-     "rv": 27.7
-    },
-    {
-     "date": "2026-05-27",
-     "rv": 42.8
-    },
-    {
-     "date": "2026-06-03",
-     "rv": 49.3
-    },
-    {
-     "date": "2026-06-10",
-     "rv": 50.5
-    },
-    {
-     "date": "2026-06-17",
-     "rv": 50.2
-    },
-    {
-     "date": "2026-06-25",
-     "rv": 42.6
-    },
-    {
-     "date": "2026-07-02",
-     "rv": 35.6
-    },
-    {
-     "date": "2026-07-09",
-     "rv": 27.6
-    },
-    {
-     "date": "2026-07-16",
-     "rv": 29.9
-    },
-    {
-     "date": "2026-07-23",
-     "rv": 22.8
-    },
-    {
-     "date": "2026-07-30",
-     "rv": 20.3
-    },
-    {
-     "date": "2026-08-06",
-     "rv": 26.0
-    },
-    {
-     "date": "2026-08-13",
-     "rv": 46.0
-    },
-    {
-     "date": "2026-08-20",
-     "rv": 46.5
-    },
-    {
-     "date": "2026-08-27",
-     "rv": 43.8
-    },
-    {
-     "date": "2026-09-03",
-     "rv": 46.3
-    },
-    {
-     "date": "2026-09-10",
-     "rv": 34.5
-    },
-    {
-     "date": "2026-09-17",
-     "rv": 36.7
-    },
-    {
-     "date": "2026-09-24",
-     "rv": 42.5
-    },
-    {
-     "date": "2026-10-09",
-     "rv": 40.3
-    },
-    {
-     "date": "2026-10-16",
-     "rv": 37.5
-    },
-    {
-     "date": "2026-10-23",
-     "rv": 40.7
-    },
-    {
-     "date": "2026-10-30",
-     "rv": 34.6
-    },
-    {
-     "date": "2026-11-06",
-     "rv": 30.1
-    },
-    {
-     "date": "2026-11-13",
-     "rv": 32.7
-    },
-    {
-     "date": "2026-11-20",
-     "rv": 27.8
-    },
-    {
-     "date": "2026-11-27",
-     "rv": 32.9
-    },
-    {
-     "date": "2026-12-04",
-     "rv": 31.6
-    },
-    {
-     "date": "2026-12-11",
-     "rv": 27.7
-    }
-   ],
-   "volume_ratio": 1.02,
-   "vol_5_20": 0.69,
-   "hold_chg_5": -4.7,
-   "hold_chg_20": -1.0,
-   "flow_quad": "多头离场",
-   "last_rollover": "2025-12-05",
-   "rollover_recent": false,
-   "ar1": 0.845,
-   "ar1_pct": 13.4,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.042,
-   "slow_phase": "稳定",
-   "skew": -0.83,
-   "skew_label": "左偏(偏空动能)",
-   "ar1_hist": [
-    0.799,
-    0.732,
-    0.756,
-    0.727,
-    0.863,
-    0.889,
-    0.873,
-    0.913,
-    0.916,
-    0.87,
-    0.872,
-    0.867,
-    0.969,
-    0.983,
-    0.979,
-    0.973,
-    0.958,
-    0.942,
-    0.939,
-    0.898
-   ],
-   "term_spread_pct": -9.04,
-   "term_structure": "Contango",
-   "main_contract": "JM2705",
-   "second_contract": "JM2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "J0",
    "name": "焦炭",
    "sector": "黑色系",
-   "latest": 2201.5,
-   "date": "2026-12-16",
-   "n_days": 3805,
-   "pctile_3y": 62.7,
-   "pctile_5y": 30.7,
-   "pctile_all": 42.0,
-   "ma20": 2098.175,
-   "ma60": 1998.125,
-   "ma5": 2180.7,
-   "ma10": 2168.95,
-   "recent_high_20": 2201.5,
-   "recent_low_20": 1894.0,
-   "above_ma20": true,
-   "above_ma60": true,
-   "mom_10d": 4.0,
-   "mom_20d": 16.1,
-   "mom_60d": 7.3,
-   "mom_250d": 33.3,
-   "ytd": 33.5,
-   "vol20": 16.2,
-   "vol_ratio": 0.51,
-   "vol_state": "压缩",
-   "vol_pctile": 10.7,
-   "rv_hist": [
-    {
-     "date": "2026-03-03",
-     "rv": 31.5
-    },
-    {
-     "date": "2026-03-10",
-     "rv": 31.7
-    },
-    {
-     "date": "2026-03-17",
-     "rv": 28.0
-    },
-    {
-     "date": "2026-03-24",
-     "rv": 33.8
-    },
-    {
-     "date": "2026-03-31",
-     "rv": 33.7
-    },
-    {
-     "date": "2026-04-08",
-     "rv": 30.8
-    },
-    {
-     "date": "2026-04-15",
-     "rv": 32.0
-    },
-    {
-     "date": "2026-04-22",
-     "rv": 35.0
-    },
-    {
-     "date": "2026-04-29",
-     "rv": 33.1
-    },
-    {
-     "date": "2026-05-11",
-     "rv": 33.7
-    },
-    {
-     "date": "2026-05-18",
-     "rv": 35.7
-    },
-    {
-     "date": "2026-05-25",
-     "rv": 38.7
-    },
-    {
-     "date": "2026-06-01",
-     "rv": 42.0
-    },
-    {
-     "date": "2026-06-08",
-     "rv": 41.0
-    },
-    {
-     "date": "2026-06-15",
-     "rv": 40.2
-    },
-    {
-     "date": "2026-06-23",
-     "rv": 33.8
-    },
-    {
-     "date": "2026-06-30",
-     "rv": 29.6
-    },
-    {
-     "date": "2026-07-07",
-     "rv": 30.1
-    },
-    {
-     "date": "2026-07-14",
-     "rv": 25.7
-    },
-    {
-     "date": "2026-07-21",
-     "rv": 20.0
-    },
-    {
-     "date": "2026-07-28",
-     "rv": 18.7
-    },
-    {
-     "date": "2026-08-04",
-     "rv": 18.7
-    },
-    {
-     "date": "2026-08-11",
-     "rv": 22.4
-    },
-    {
-     "date": "2026-08-18",
-     "rv": 28.3
-    },
-    {
-     "date": "2026-08-25",
-     "rv": 28.2
-    },
-    {
-     "date": "2026-09-01",
-     "rv": 28.2
-    },
-    {
-     "date": "2026-09-08",
-     "rv": 31.9
-    },
-    {
-     "date": "2026-09-15",
-     "rv": 31.0
-    },
-    {
-     "date": "2026-09-22",
-     "rv": 32.5
-    },
-    {
-     "date": "2026-09-30",
-     "rv": 26.8
-    },
-    {
-     "date": "2026-10-14",
-     "rv": 26.8
-    },
-    {
-     "date": "2026-10-21",
-     "rv": 27.2
-    },
-    {
-     "date": "2026-10-28",
-     "rv": 24.8
-    },
-    {
-     "date": "2026-11-04",
-     "rv": 25.5
-    },
-    {
-     "date": "2026-11-11",
-     "rv": 25.6
-    },
-    {
-     "date": "2026-11-18",
-     "rv": 25.8
-    },
-    {
-     "date": "2026-11-25",
-     "rv": 27.3
-    },
-    {
-     "date": "2026-12-02",
-     "rv": 24.8
-    },
-    {
-     "date": "2026-12-09",
-     "rv": 22.3
-    },
-    {
-     "date": "2026-12-16",
-     "rv": 16.2
-    }
-   ],
-   "volume_ratio": 1.12,
-   "vol_5_20": 1.09,
-   "hold_chg_5": 2.3,
-   "hold_chg_20": 46.0,
-   "flow_quad": "多头进攻",
-   "last_rollover": "2026-06-12",
-   "rollover_recent": false,
-   "ar1": 0.95,
-   "ar1_pct": 65.1,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.022,
-   "slow_phase": "蓄势",
-   "skew": -0.27,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.866,
-    0.771,
-    0.662,
-    0.729,
-    0.839,
-    0.893,
-    0.866,
-    0.939,
-    0.951,
-    0.908,
-    0.91,
-    0.916,
-    0.942,
-    0.963,
-    0.966,
-    0.964,
-    0.952,
-    0.935,
-    0.932,
-    0.928
-   ],
-   "term_spread_pct": 9.88,
-   "term_structure": "Backwardation",
-   "main_contract": "J2701",
-   "second_contract": "J2705",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "SC0",
    "name": "原油",
    "sector": "能源化工",
-   "latest": 538.8,
-   "date": "2026-12-16",
-   "n_days": 2118,
-   "pctile_3y": 25.1,
-   "pctile_5y": 25.1,
-   "pctile_all": 47.6,
-   "ma20": 584.48,
-   "ma60": 660.5266666666666,
-   "ma5": 554.08,
-   "ma10": 575.7,
-   "recent_high_20": 625.8,
-   "recent_low_20": 538.8,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -13.9,
-   "mom_20d": -6.5,
-   "mom_60d": -35.8,
-   "mom_250d": 19.0,
-   "ytd": 27.8,
-   "vol20": 32.3,
-   "vol_ratio": 0.53,
-   "vol_state": "压缩",
-   "vol_pctile": 46.4,
-   "rv_hist": [
-    {
-     "date": "2026-02-26",
-     "rv": 42.2
-    },
-    {
-     "date": "2026-03-05",
-     "rv": 66.2
-    },
-    {
-     "date": "2026-03-12",
-     "rv": 101.5
-    },
-    {
-     "date": "2026-03-19",
-     "rv": 107.4
-    },
-    {
-     "date": "2026-03-26",
-     "rv": 120.2
-    },
-    {
-     "date": "2026-04-02",
-     "rv": 124.1
-    },
-    {
-     "date": "2026-04-10",
-     "rv": 103.5
-    },
-    {
-     "date": "2026-04-17",
-     "rv": 93.4
-    },
-    {
-     "date": "2026-04-24",
-     "rv": 79.0
-    },
-    {
-     "date": "2026-05-06",
-     "rv": 56.3
-    },
-    {
-     "date": "2026-05-13",
-     "rv": 39.1
-    },
-    {
-     "date": "2026-05-20",
-     "rv": 43.9
-    },
-    {
-     "date": "2026-05-27",
-     "rv": 46.5
-    },
-    {
-     "date": "2026-06-03",
-     "rv": 45.4
-    },
-    {
-     "date": "2026-06-10",
-     "rv": 45.2
-    },
-    {
-     "date": "2026-06-17",
-     "rv": 40.6
-    },
-    {
-     "date": "2026-06-25",
-     "rv": 40.3
-    },
-    {
-     "date": "2026-07-02",
-     "rv": 35.5
-    },
-    {
-     "date": "2026-07-09",
-     "rv": 40.8
-    },
-    {
-     "date": "2026-07-16",
-     "rv": 45.0
-    },
-    {
-     "date": "2026-07-23",
-     "rv": 51.0
-    },
-    {
-     "date": "2026-07-30",
-     "rv": 58.8
-    },
-    {
-     "date": "2026-08-06",
-     "rv": 65.8
-    },
-    {
-     "date": "2026-08-13",
-     "rv": 64.3
-    },
-    {
-     "date": "2026-08-20",
-     "rv": 55.6
-    },
-    {
-     "date": "2026-08-27",
-     "rv": 47.9
-    },
-    {
-     "date": "2026-09-03",
-     "rv": 51.2
-    },
-    {
-     "date": "2026-09-10",
-     "rv": 47.3
-    },
-    {
-     "date": "2026-09-17",
-     "rv": 72.7
-    },
-    {
-     "date": "2026-09-24",
-     "rv": 82.5
-    },
-    {
-     "date": "2026-10-09",
-     "rv": 79.7
-    },
-    {
-     "date": "2026-10-16",
-     "rv": 79.1
-    },
-    {
-     "date": "2026-10-23",
-     "rv": 56.2
-    },
-    {
-     "date": "2026-10-30",
-     "rv": 36.5
-    },
-    {
-     "date": "2026-11-06",
-     "rv": 42.6
-    },
-    {
-     "date": "2026-11-13",
-     "rv": 49.8
-    },
-    {
-     "date": "2026-11-20",
-     "rv": 53.1
-    },
-    {
-     "date": "2026-11-27",
-     "rv": 55.2
-    },
-    {
-     "date": "2026-12-04",
-     "rv": 46.4
-    },
-    {
-     "date": "2026-12-11",
-     "rv": 38.3
-    }
-   ],
-   "volume_ratio": 1.02,
-   "vol_5_20": 0.7,
-   "hold_chg_5": 24.8,
-   "hold_chg_20": 8.6,
-   "flow_quad": "空头进攻",
-   "last_rollover": "2026-06-15",
-   "rollover_recent": false,
-   "ar1": 0.957,
-   "ar1_pct": 74.8,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.012,
-   "slow_phase": "蓄势",
-   "skew": 0.02,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.87,
-    0.95,
-    0.969,
-    0.961,
-    0.95,
-    0.922,
-    0.807,
-    0.874,
-    0.923,
-    0.98,
-    0.975,
-    0.962,
-    0.938,
-    0.941,
-    0.974,
-    0.963,
-    0.96,
-    0.945,
-    0.926,
-    0.937
-   ],
-   "term_spread_pct": 0.69,
-   "term_structure": "Backwardation",
-   "main_contract": "SC2702",
-   "second_contract": "SC2703",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "企稳",
-   "iv_atm": 46.22,
-   "iv_prev": 62.7,
-   "iv_delta": -16.48,
-   "iv_series": [
-    46.22,
-    36.44,
-    65.13,
-    45.63,
-    47.11,
-    50.61,
-    55.56,
-    60.54,
-    55.55,
-    57.35,
-    60.26,
-    61.86,
-    65.08,
-    62.46,
-    62.7
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 46.22
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 36.44
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 65.13
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 45.63
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 47.11
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 50.61
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 55.56
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 60.54
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 55.55
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 57.35
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 60.26
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 61.86
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 65.08
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 62.46
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 62.7
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "TA0",
    "name": "PTA",
    "sector": "能源化工",
-   "latest": 5702.0,
-   "date": "2026-12-16",
-   "n_days": 4858,
-   "pctile_3y": 52.6,
-   "pctile_5y": 46.4,
-   "pctile_all": 28.4,
-   "ma20": 5971.7,
-   "ma60": 6228.933333333333,
-   "ma5": 5818.8,
-   "ma10": 5947.6,
-   "recent_high_20": 6170.0,
-   "recent_low_20": 5660.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -7.6,
-   "mom_20d": -1.3,
-   "mom_60d": -11.7,
-   "mom_250d": 20.7,
-   "ytd": 13.0,
-   "vol20": 28.0,
-   "vol_ratio": 0.8,
-   "vol_state": "正常",
-   "vol_pctile": 77.2,
-   "rv_hist": [
-    {
-     "date": "2026-02-26",
-     "rv": 28.4
-    },
-    {
-     "date": "2026-03-05",
-     "rv": 30.0
-    },
-    {
-     "date": "2026-03-12",
-     "rv": 41.3
-    },
-    {
-     "date": "2026-03-19",
-     "rv": 43.1
-    },
-    {
-     "date": "2026-03-26",
-     "rv": 56.3
-    },
-    {
-     "date": "2026-04-02",
-     "rv": 63.7
-    },
-    {
-     "date": "2026-04-10",
-     "rv": 60.3
-    },
-    {
-     "date": "2026-04-17",
-     "rv": 60.3
-    },
-    {
-     "date": "2026-04-24",
-     "rv": 48.6
-    },
-    {
-     "date": "2026-05-06",
-     "rv": 37.5
-    },
-    {
-     "date": "2026-05-13",
-     "rv": 29.0
-    },
-    {
-     "date": "2026-05-20",
-     "rv": 30.3
-    },
-    {
-     "date": "2026-05-27",
-     "rv": 32.0
-    },
-    {
-     "date": "2026-06-03",
-     "rv": 31.2
-    },
-    {
-     "date": "2026-06-10",
-     "rv": 30.8
-    },
-    {
-     "date": "2026-06-17",
-     "rv": 37.7
-    },
-    {
-     "date": "2026-06-25",
-     "rv": 37.7
-    },
-    {
-     "date": "2026-07-02",
-     "rv": 36.3
-    },
-    {
-     "date": "2026-07-09",
-     "rv": 33.9
-    },
-    {
-     "date": "2026-07-16",
-     "rv": 29.5
-    },
-    {
-     "date": "2026-07-23",
-     "rv": 28.1
-    },
-    {
-     "date": "2026-07-30",
-     "rv": 31.0
-    },
-    {
-     "date": "2026-08-06",
-     "rv": 32.9
-    },
-    {
-     "date": "2026-08-13",
-     "rv": 30.3
-    },
-    {
-     "date": "2026-08-20",
-     "rv": 29.6
-    },
-    {
-     "date": "2026-08-27",
-     "rv": 27.8
-    },
-    {
-     "date": "2026-09-03",
-     "rv": 30.2
-    },
-    {
-     "date": "2026-09-10",
-     "rv": 32.7
-    },
-    {
-     "date": "2026-09-17",
-     "rv": 31.6
-    },
-    {
-     "date": "2026-09-24",
-     "rv": 31.8
-    },
-    {
-     "date": "2026-10-09",
-     "rv": 42.6
-    },
-    {
-     "date": "2026-10-16",
-     "rv": 40.4
-    },
-    {
-     "date": "2026-10-23",
-     "rv": 39.3
-    },
-    {
-     "date": "2026-10-30",
-     "rv": 35.0
-    },
-    {
-     "date": "2026-11-06",
-     "rv": 26.6
-    },
-    {
-     "date": "2026-11-13",
-     "rv": 29.1
-    },
-    {
-     "date": "2026-11-20",
-     "rv": 30.7
-    },
-    {
-     "date": "2026-11-27",
-     "rv": 33.0
-    },
-    {
-     "date": "2026-12-04",
-     "rv": 25.1
-    },
-    {
-     "date": "2026-12-11",
-     "rv": 25.2
-    }
-   ],
-   "volume_ratio": 0.77,
-   "vol_5_20": 0.78,
-   "hold_chg_5": -3.9,
-   "hold_chg_20": 15.3,
-   "flow_quad": "多头离场",
-   "last_rollover": "2024-12-17",
-   "rollover_recent": false,
-   "ar1": 0.899,
-   "ar1_pct": 26.7,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.041,
-   "slow_phase": "稳定",
-   "skew": 0.86,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.952,
-    0.969,
-    0.975,
-    0.969,
-    0.962,
-    0.948,
-    0.858,
-    0.789,
-    0.859,
-    0.949,
-    0.948,
-    0.924,
-    0.897,
-    0.789,
-    0.907,
-    0.897,
-    0.931,
-    0.931,
-    0.914,
-    0.879
-   ],
-   "term_spread_pct": -2.6,
-   "term_structure": "Contango",
-   "main_contract": "TA2703",
-   "second_contract": "TA2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": 26.49,
-   "iv_prev": 27.93,
-   "iv_delta": -1.44,
-   "iv_series": [
-    26.49,
-    26.38,
-    26.49,
-    26.71,
-    27.64,
-    28.07,
-    29.16,
-    27.32,
-    27.74,
-    28.29,
-    30.84,
-    31.73,
-    29.57,
-    30.4,
-    27.93
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 26.49
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 26.38
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 26.49
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 26.71
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 27.64
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 28.07
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 29.16
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 27.32
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 27.74
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 28.29
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 30.84
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 31.73
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 29.57
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 30.4
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 27.93
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "MA0",
    "name": "甲醇",
    "sector": "能源化工",
-   "latest": 3056.0,
-   "date": "2026-12-16",
-   "n_days": 2904,
-   "pctile_3y": 67.7,
-   "pctile_5y": 68.5,
-   "pctile_all": 60.1,
-   "ma20": 3183.15,
-   "ma60": 3183.616666666667,
-   "ma5": 3078.0,
-   "ma10": 3215.9,
-   "recent_high_20": 3385.0,
-   "recent_low_20": 3002.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -8.5,
-   "mom_20d": -0.7,
-   "mom_60d": 1.3,
-   "mom_250d": 44.6,
-   "ytd": 38.0,
-   "vol20": 35.2,
-   "vol_ratio": 0.74,
-   "vol_state": "正常",
-   "vol_pctile": 81.6,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 29.2
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 49.7
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 71.9
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 71.0
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 82.6
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 80.3
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 82.3
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 92.7
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 79.4
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 74.0
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 49.9
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 29.7
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 30.2
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 30.1
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 30.3
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 41.5
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 41.8
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 40.8
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 38.4
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 30.9
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 37.4
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 40.1
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 40.2
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 39.5
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 32.1
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 32.5
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 35.3
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 34.8
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 58.4
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 57.0
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 60.1
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 61.3
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 43.7
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 43.2
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 45.0
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 45.7
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 47.6
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 44.9
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 37.7
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 34.3
-    }
-   ],
-   "volume_ratio": 0.99,
-   "vol_5_20": 0.84,
-   "hold_chg_5": -2.0,
-   "hold_chg_20": 15.4,
-   "flow_quad": "多头离场",
-   "last_rollover": "2023-12-12",
-   "rollover_recent": false,
-   "ar1": 0.872,
-   "ar1_pct": 27.4,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.067,
-   "slow_phase": "稳定",
-   "skew": 0.13,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.873,
-    0.937,
-    0.965,
-    0.954,
-    0.946,
-    0.918,
-    0.799,
-    0.768,
-    0.903,
-    0.962,
-    0.948,
-    0.945,
-    0.934,
-    0.97,
-    0.948,
-    0.932,
-    0.944,
-    0.899,
-    0.84,
-    0.832
-   ],
-   "term_spread_pct": 8.79,
-   "term_structure": "Backwardation",
-   "main_contract": "MA2703",
-   "second_contract": "MA2705",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "企稳",
-   "iv_atm": 31.85,
-   "iv_prev": 39.7,
-   "iv_delta": -7.85,
-   "iv_series": [
-    31.85,
-    34.02,
-    31.91,
-    32.83,
-    30.25,
-    32.86,
-    32.86,
-    33.94,
-    35.83,
-    37.49,
-    41.24,
-    33.94,
-    37.76,
-    35.83,
-    39.7
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 31.85
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 34.02
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 31.91
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 32.83
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 30.25
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 32.86
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 32.86
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 33.94
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 35.83
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 37.49
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 41.24
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 33.94
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 37.76
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 35.83
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 39.7
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "FG0",
    "name": "玻璃",
    "sector": "能源化工",
-   "latest": 873.0,
-   "date": "2026-12-16",
-   "n_days": 3400,
-   "pctile_3y": 4.0,
-   "pctile_5y": 2.9,
-   "pctile_all": 2.9,
-   "ma20": 874.75,
-   "ma60": 877.5333333333333,
-   "ma5": 863.6,
-   "ma10": 867.3,
-   "recent_high_20": 904.0,
-   "recent_low_20": 850.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -0.3,
-   "mom_20d": -2.9,
-   "mom_60d": -4.0,
-   "mom_250d": -13.6,
-   "ytd": -19.2,
-   "vol20": 20.5,
-   "vol_ratio": 0.74,
-   "vol_state": "正常",
-   "vol_pctile": 34.3,
-   "rv_hist": [
-    {
-     "date": "2026-03-03",
-     "rv": 25.4
-    },
-    {
-     "date": "2026-03-10",
-     "rv": 27.3
-    },
-    {
-     "date": "2026-03-17",
-     "rv": 28.3
-    },
-    {
-     "date": "2026-03-24",
-     "rv": 30.7
-    },
-    {
-     "date": "2026-03-31",
-     "rv": 31.1
-    },
-    {
-     "date": "2026-04-08",
-     "rv": 27.7
-    },
-    {
-     "date": "2026-04-15",
-     "rv": 21.1
-    },
-    {
-     "date": "2026-04-22",
-     "rv": 39.4
-    },
-    {
-     "date": "2026-04-29",
-     "rv": 39.5
-    },
-    {
-     "date": "2026-05-11",
-     "rv": 38.9
-    },
-    {
-     "date": "2026-05-18",
-     "rv": 39.9
-    },
-    {
-     "date": "2026-05-25",
-     "rv": 22.8
-    },
-    {
-     "date": "2026-06-01",
-     "rv": 22.9
-    },
-    {
-     "date": "2026-06-08",
-     "rv": 21.4
-    },
-    {
-     "date": "2026-06-15",
-     "rv": 22.7
-    },
-    {
-     "date": "2026-06-23",
-     "rv": 20.1
-    },
-    {
-     "date": "2026-06-30",
-     "rv": 17.5
-    },
-    {
-     "date": "2026-07-07",
-     "rv": 16.8
-    },
-    {
-     "date": "2026-07-14",
-     "rv": 14.4
-    },
-    {
-     "date": "2026-07-21",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-07-28",
-     "rv": 20.0
-    },
-    {
-     "date": "2026-08-04",
-     "rv": 21.1
-    },
-    {
-     "date": "2026-08-11",
-     "rv": 21.2
-    },
-    {
-     "date": "2026-08-18",
-     "rv": 29.7
-    },
-    {
-     "date": "2026-08-25",
-     "rv": 30.4
-    },
-    {
-     "date": "2026-09-01",
-     "rv": 32.1
-    },
-    {
-     "date": "2026-09-08",
-     "rv": 32.4
-    },
-    {
-     "date": "2026-09-15",
-     "rv": 28.4
-    },
-    {
-     "date": "2026-09-22",
-     "rv": 27.0
-    },
-    {
-     "date": "2026-09-30",
-     "rv": 23.2
-    },
-    {
-     "date": "2026-10-14",
-     "rv": 24.2
-    },
-    {
-     "date": "2026-10-21",
-     "rv": 18.2
-    },
-    {
-     "date": "2026-10-28",
-     "rv": 18.3
-    },
-    {
-     "date": "2026-11-04",
-     "rv": 19.0
-    },
-    {
-     "date": "2026-11-11",
-     "rv": 16.9
-    },
-    {
-     "date": "2026-11-18",
-     "rv": 20.9
-    },
-    {
-     "date": "2026-11-25",
-     "rv": 22.6
-    },
-    {
-     "date": "2026-12-02",
-     "rv": 21.7
-    },
-    {
-     "date": "2026-12-09",
-     "rv": 22.3
-    },
-    {
-     "date": "2026-12-16",
-     "rv": 20.5
-    }
-   ],
-   "volume_ratio": 0.51,
-   "vol_5_20": 0.5,
-   "hold_chg_5": -1.6,
-   "hold_chg_20": -4.4,
-   "flow_quad": "观望",
-   "last_rollover": "2026-04-16",
-   "rollover_recent": false,
-   "ar1": 0.882,
-   "ar1_pct": 26.3,
-   "ar1_trend": "持平",
-   "ar1_delta": 0.013,
-   "slow_phase": "稳定",
-   "skew": -0.27,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.871,
-    0.765,
-    0.862,
-    0.873,
-    0.878,
-    0.88,
-    0.887,
-    0.883,
-    0.911,
-    0.961,
-    0.976,
-    0.971,
-    0.942,
-    0.915,
-    0.887,
-    0.915,
-    0.935,
-    0.946,
-    0.949,
-    0.882
-   ],
-   "term_spread_pct": -2.78,
-   "term_structure": "Contango",
-   "main_contract": "FG2703",
-   "second_contract": "FG2705",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": 21.13,
-   "iv_prev": 21.6,
-   "iv_delta": -0.47,
-   "iv_series": [
-    21.13,
-    19.8,
-    22.66,
-    22.91,
-    22.11,
-    22.83,
-    22.83,
-    22.94,
-    23.13,
-    23.74,
-    22.98,
-    24.45,
-    23.45,
-    21.6,
-    21.6
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 21.13
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 19.8
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 22.66
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 22.91
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 22.11
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 22.83
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 22.83
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 22.94
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 23.13
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 23.74
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 22.98
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 24.45
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 23.45
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 21.6
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 21.6
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "SA0",
    "name": "纯碱",
    "sector": "能源化工",
-   "latest": 987.0,
-   "date": "2026-12-16",
-   "n_days": 1704,
-   "pctile_3y": 4.0,
-   "pctile_5y": 2.9,
-   "pctile_all": 2.6,
-   "ma20": 972.45,
-   "ma60": 976.1333333333333,
-   "ma5": 968.6,
-   "ma10": 976.2,
-   "recent_high_20": 1011.0,
-   "recent_low_20": 942.0,
-   "above_ma20": true,
-   "above_ma60": true,
-   "mom_10d": -2.2,
-   "mom_20d": 2.9,
-   "mom_60d": -2.2,
-   "mom_250d": -15.1,
-   "ytd": -16.1,
-   "vol20": 20.5,
-   "vol_ratio": 0.81,
-   "vol_state": "正常",
-   "vol_pctile": 16.9,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 21.9
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 22.2
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 26.8
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 27.3
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 30.4
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 31.5
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 25.5
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 34.2
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 30.2
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 27.9
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 29.9
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 18.5
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 21.9
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 21.6
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 18.3
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 18.5
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 14.8
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 14.6
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 17.8
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 17.5
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 18.6
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 18.6
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 17.4
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 24.2
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 31.1
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 30.5
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 32.2
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 32.0
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 29.5
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 27.9
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 23.4
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 24.1
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 22.4
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 25.8
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 25.8
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 23.9
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 23.8
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 22.5
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 23.1
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 19.7
-    }
-   ],
-   "volume_ratio": 0.49,
-   "vol_5_20": 0.55,
-   "hold_chg_5": -4.5,
-   "hold_chg_20": -9.3,
-   "flow_quad": "空头回补",
-   "last_rollover": "2026-12-15",
-   "rollover_recent": true,
-   "ar1": 0.824,
-   "ar1_pct": 7.9,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.036,
-   "slow_phase": "稳定",
-   "skew": 0.18,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.8,
-    0.755,
-    0.714,
-    0.813,
-    0.848,
-    0.852,
-    0.839,
-    0.878,
-    0.941,
-    0.976,
-    0.986,
-    0.989,
-    0.98,
-    0.96,
-    0.937,
-    0.918,
-    0.931,
-    0.915,
-    0.934,
-    0.869
-   ],
-   "term_spread_pct": 1.02,
-   "term_structure": "Backwardation",
-   "main_contract": "SA2705",
-   "second_contract": "SA2703",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "走弱",
-   "iv_atm": 18.15,
-   "iv_prev": 22.14,
-   "iv_delta": -3.99,
-   "iv_series": [
-    18.15,
-    18.3,
-    18.62,
-    19.12,
-    18.62,
-    18.25,
-    23.58,
-    22.44,
-    22.58,
-    23.44,
-    23.58,
-    22.97,
-    22.65,
-    22.22,
-    22.14
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 18.15
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 18.3
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 18.62
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 19.12
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 18.62
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 18.25
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 23.58
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 22.44
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 22.58
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 23.44
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 23.58
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 22.97
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 22.65
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 22.22
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 22.14
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "RU0",
    "name": "橡胶",
    "sector": "能源化工",
-   "latest": 20175.0,
-   "date": "2026-12-16",
-   "n_days": 5338,
-   "pctile_3y": 93.7,
-   "pctile_5y": 94.8,
-   "pctile_all": 33.2,
-   "ma20": 19339.5,
-   "ma60": 19397.75,
-   "ma5": 20121.0,
-   "ma10": 19913.5,
-   "recent_high_20": 20225.0,
-   "recent_low_20": 18230.0,
-   "above_ma20": true,
-   "above_ma60": true,
-   "mom_10d": 3.2,
-   "mom_20d": 6.2,
-   "mom_60d": 7.8,
-   "mom_250d": 34.1,
-   "ytd": 27.8,
-   "vol20": 24.5,
-   "vol_ratio": 1.15,
-   "vol_state": "正常",
-   "vol_pctile": 43.0,
-   "rv_hist": [
-    {
-     "date": "2026-02-26",
-     "rv": 26.0
-    },
-    {
-     "date": "2026-03-05",
-     "rv": 26.2
-    },
-    {
-     "date": "2026-03-12",
-     "rv": 22.9
-    },
-    {
-     "date": "2026-03-19",
-     "rv": 25.2
-    },
-    {
-     "date": "2026-03-26",
-     "rv": 19.3
-    },
-    {
-     "date": "2026-04-02",
-     "rv": 18.3
-    },
-    {
-     "date": "2026-04-10",
-     "rv": 18.3
-    },
-    {
-     "date": "2026-04-17",
-     "rv": 13.2
-    },
-    {
-     "date": "2026-04-24",
-     "rv": 15.7
-    },
-    {
-     "date": "2026-05-06",
-     "rv": 15.6
-    },
-    {
-     "date": "2026-05-13",
-     "rv": 17.6
-    },
-    {
-     "date": "2026-05-20",
-     "rv": 22.0
-    },
-    {
-     "date": "2026-05-27",
-     "rv": 20.2
-    },
-    {
-     "date": "2026-06-03",
-     "rv": 21.4
-    },
-    {
-     "date": "2026-06-10",
-     "rv": 19.2
-    },
-    {
-     "date": "2026-06-17",
-     "rv": 18.4
-    },
-    {
-     "date": "2026-06-25",
-     "rv": 26.3
-    },
-    {
-     "date": "2026-07-02",
-     "rv": 23.7
-    },
-    {
-     "date": "2026-07-09",
-     "rv": 23.5
-    },
-    {
-     "date": "2026-07-16",
-     "rv": 21.9
-    },
-    {
-     "date": "2026-07-23",
-     "rv": 12.6
-    },
-    {
-     "date": "2026-07-30",
-     "rv": 14.8
-    },
-    {
-     "date": "2026-08-06",
-     "rv": 28.1
-    },
-    {
-     "date": "2026-08-13",
-     "rv": 27.2
-    },
-    {
-     "date": "2026-08-20",
-     "rv": 27.1
-    },
-    {
-     "date": "2026-08-27",
-     "rv": 24.4
-    },
-    {
-     "date": "2026-09-03",
-     "rv": 10.7
-    },
-    {
-     "date": "2026-09-10",
-     "rv": 16.6
-    },
-    {
-     "date": "2026-09-17",
-     "rv": 18.5
-    },
-    {
-     "date": "2026-09-24",
-     "rv": 20.5
-    },
-    {
-     "date": "2026-10-09",
-     "rv": 30.1
-    },
-    {
-     "date": "2026-10-16",
-     "rv": 29.5
-    },
-    {
-     "date": "2026-10-23",
-     "rv": 28.6
-    },
-    {
-     "date": "2026-10-30",
-     "rv": 28.4
-    },
-    {
-     "date": "2026-11-06",
-     "rv": 16.2
-    },
-    {
-     "date": "2026-11-13",
-     "rv": 20.7
-    },
-    {
-     "date": "2026-11-20",
-     "rv": 21.8
-    },
-    {
-     "date": "2026-11-27",
-     "rv": 24.0
-    },
-    {
-     "date": "2026-12-04",
-     "rv": 24.1
-    },
-    {
-     "date": "2026-12-11",
-     "rv": 25.9
-    }
-   ],
-   "volume_ratio": 1.5,
-   "vol_5_20": 1.35,
-   "hold_chg_5": 8.0,
-   "hold_chg_20": 27.1,
-   "flow_quad": "多头进攻",
-   "last_rollover": "2024-11-28",
-   "rollover_recent": false,
-   "ar1": 0.862,
-   "ar1_pct": 14.2,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.053,
-   "slow_phase": "稳定",
-   "skew": 1.07,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.94,
-    0.946,
-    0.9,
-    0.878,
-    0.83,
-    0.912,
-    0.923,
-    0.941,
-    0.88,
-    0.885,
-    0.887,
-    0.887,
-    0.915,
-    0.953,
-    0.976,
-    0.968,
-    0.968,
-    0.93,
-    0.859,
-    0.841
-   ],
-   "term_spread_pct": 0.65,
-   "term_structure": "Backwardation",
-   "main_contract": "RU2705",
-   "second_contract": "RU2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": 30.18,
-   "iv_prev": 29.11,
-   "iv_delta": 1.07,
-   "iv_series": [
-    30.18,
-    30.17,
-    29.88,
-    28.91,
-    28.63,
-    28.91,
-    29.79,
-    28.58,
-    25.17,
-    26.19,
-    27.39,
-    28.66,
-    28.68,
-    28.65,
-    29.11
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 30.18
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 30.17
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 29.88
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 28.91
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 28.63
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 28.91
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 29.79
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 28.58
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 25.17
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 26.19
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 27.39
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 28.66
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 28.68
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 28.65
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 29.11
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "BU0",
    "name": "沥青",
    "sector": "能源化工",
-   "latest": 4047.0,
-   "date": "2026-12-16",
-   "n_days": 3206,
-   "pctile_3y": 43.3,
-   "pctile_5y": 44.7,
-   "pctile_all": 61.5,
-   "ma20": 4235.35,
-   "ma60": 4626.083333333333,
-   "ma5": 4081.2,
-   "ma10": 4168.5,
-   "recent_high_20": 4511.0,
-   "recent_low_20": 3960.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -10.3,
-   "mom_20d": -1.9,
-   "mom_60d": -23.6,
-   "mom_250d": 36.6,
-   "ytd": 29.0,
-   "vol20": 32.5,
-   "vol_ratio": 0.78,
-   "vol_state": "正常",
-   "vol_pctile": 71.5,
-   "rv_hist": [
-    {
-     "date": "2026-03-02",
-     "rv": 34.3
-    },
-    {
-     "date": "2026-03-09",
-     "rv": 41.7
-    },
-    {
-     "date": "2026-03-16",
-     "rv": 59.2
-    },
-    {
-     "date": "2026-03-23",
-     "rv": 62.2
-    },
-    {
-     "date": "2026-03-30",
-     "rv": 65.5
-    },
-    {
-     "date": "2026-04-07",
-     "rv": 63.9
-    },
-    {
-     "date": "2026-04-14",
-     "rv": 54.5
-    },
-    {
-     "date": "2026-04-21",
-     "rv": 46.0
-    },
-    {
-     "date": "2026-04-28",
-     "rv": 44.2
-    },
-    {
-     "date": "2026-05-08",
-     "rv": 40.7
-    },
-    {
-     "date": "2026-05-15",
-     "rv": 24.2
-    },
-    {
-     "date": "2026-05-22",
-     "rv": 26.4
-    },
-    {
-     "date": "2026-05-29",
-     "rv": 27.1
-    },
-    {
-     "date": "2026-06-05",
-     "rv": 27.7
-    },
-    {
-     "date": "2026-06-12",
-     "rv": 31.1
-    },
-    {
-     "date": "2026-06-22",
-     "rv": 38.6
-    },
-    {
-     "date": "2026-06-29",
-     "rv": 38.8
-    },
-    {
-     "date": "2026-07-06",
-     "rv": 37.9
-    },
-    {
-     "date": "2026-07-13",
-     "rv": 32.5
-    },
-    {
-     "date": "2026-07-20",
-     "rv": 32.9
-    },
-    {
-     "date": "2026-07-27",
-     "rv": 34.1
-    },
-    {
-     "date": "2026-08-03",
-     "rv": 33.3
-    },
-    {
-     "date": "2026-08-10",
-     "rv": 35.3
-    },
-    {
-     "date": "2026-08-17",
-     "rv": 27.1
-    },
-    {
-     "date": "2026-08-24",
-     "rv": 23.1
-    },
-    {
-     "date": "2026-08-31",
-     "rv": 26.5
-    },
-    {
-     "date": "2026-09-07",
-     "rv": 26.9
-    },
-    {
-     "date": "2026-09-14",
-     "rv": 26.3
-    },
-    {
-     "date": "2026-09-21",
-     "rv": 29.4
-    },
-    {
-     "date": "2026-09-29",
-     "rv": 43.9
-    },
-    {
-     "date": "2026-10-13",
-     "rv": 63.3
-    },
-    {
-     "date": "2026-10-20",
-     "rv": 75.7
-    },
-    {
-     "date": "2026-10-27",
-     "rv": 77.7
-    },
-    {
-     "date": "2026-11-03",
-     "rv": 71.4
-    },
-    {
-     "date": "2026-11-10",
-     "rv": 63.0
-    },
-    {
-     "date": "2026-11-17",
-     "rv": 50.5
-    },
-    {
-     "date": "2026-11-24",
-     "rv": 47.0
-    },
-    {
-     "date": "2026-12-01",
-     "rv": 45.9
-    },
-    {
-     "date": "2026-12-08",
-     "rv": 34.8
-    },
-    {
-     "date": "2026-12-15",
-     "rv": 31.5
-    }
-   ],
-   "volume_ratio": 1.35,
-   "vol_5_20": 1.07,
-   "hold_chg_5": -5.7,
-   "hold_chg_20": 13.2,
-   "flow_quad": "多头离场",
-   "last_rollover": "2026-03-16",
-   "rollover_recent": false,
-   "ar1": 0.924,
-   "ar1_pct": 47.9,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.051,
-   "slow_phase": "稳定",
-   "skew": -0.09,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.953,
-    0.958,
-    0.976,
-    0.969,
-    0.959,
-    0.948,
-    0.854,
-    0.783,
-    0.883,
-    0.949,
-    0.937,
-    0.927,
-    0.935,
-    0.971,
-    0.986,
-    0.962,
-    0.938,
-    0.895,
-    0.899,
-    0.919
-   ],
-   "term_spread_pct": 1.23,
-   "term_structure": "Backwardation",
-   "main_contract": "BU2702",
-   "second_contract": "BU2703",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "企稳",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "V0",
    "name": "PVC",
    "sector": "能源化工",
-   "latest": 5118.0,
-   "date": "2026-12-16",
-   "n_days": 4261,
-   "pctile_3y": 38.3,
-   "pctile_5y": 15.0,
-   "pctile_all": 10.0,
-   "ma20": 5001.05,
-   "ma60": 4973.9,
-   "ma5": 5015.6,
-   "ma10": 5041.1,
-   "recent_high_20": 5149.0,
-   "recent_low_20": 4769.0,
-   "above_ma20": true,
-   "above_ma60": true,
-   "mom_10d": -0.6,
-   "mom_20d": 5.5,
-   "mom_60d": 5.6,
-   "mom_250d": 13.7,
-   "ytd": 7.4,
-   "vol20": 24.4,
-   "vol_ratio": 0.83,
-   "vol_state": "正常",
-   "vol_pctile": 79.0,
-   "rv_hist": [
-    {
-     "date": "2026-03-02",
-     "rv": 21.9
-    },
-    {
-     "date": "2026-03-09",
-     "rv": 28.9
-    },
-    {
-     "date": "2026-03-16",
-     "rv": 38.5
-    },
-    {
-     "date": "2026-03-23",
-     "rv": 44.1
-    },
-    {
-     "date": "2026-03-30",
-     "rv": 52.5
-    },
-    {
-     "date": "2026-04-07",
-     "rv": 53.1
-    },
-    {
-     "date": "2026-04-14",
-     "rv": 47.5
-    },
-    {
-     "date": "2026-04-21",
-     "rv": 38.3
-    },
-    {
-     "date": "2026-04-28",
-     "rv": 34.8
-    },
-    {
-     "date": "2026-05-08",
-     "rv": 29.1
-    },
-    {
-     "date": "2026-05-15",
-     "rv": 24.2
-    },
-    {
-     "date": "2026-05-22",
-     "rv": 26.0
-    },
-    {
-     "date": "2026-05-29",
-     "rv": 23.6
-    },
-    {
-     "date": "2026-06-05",
-     "rv": 23.5
-    },
-    {
-     "date": "2026-06-12",
-     "rv": 19.0
-    },
-    {
-     "date": "2026-06-22",
-     "rv": 16.8
-    },
-    {
-     "date": "2026-06-29",
-     "rv": 16.3
-    },
-    {
-     "date": "2026-07-06",
-     "rv": 17.2
-    },
-    {
-     "date": "2026-07-13",
-     "rv": 17.8
-    },
-    {
-     "date": "2026-07-20",
-     "rv": 30.8
-    },
-    {
-     "date": "2026-07-27",
-     "rv": 32.4
-    },
-    {
-     "date": "2026-08-03",
-     "rv": 31.4
-    },
-    {
-     "date": "2026-08-10",
-     "rv": 31.4
-    },
-    {
-     "date": "2026-08-17",
-     "rv": 19.0
-    },
-    {
-     "date": "2026-08-24",
-     "rv": 18.4
-    },
-    {
-     "date": "2026-08-31",
-     "rv": 27.0
-    },
-    {
-     "date": "2026-09-07",
-     "rv": 33.3
-    },
-    {
-     "date": "2026-09-14",
-     "rv": 33.9
-    },
-    {
-     "date": "2026-09-21",
-     "rv": 34.4
-    },
-    {
-     "date": "2026-09-29",
-     "rv": 27.6
-    },
-    {
-     "date": "2026-10-13",
-     "rv": 21.8
-    },
-    {
-     "date": "2026-10-20",
-     "rv": 23.3
-    },
-    {
-     "date": "2026-10-27",
-     "rv": 19.6
-    },
-    {
-     "date": "2026-11-03",
-     "rv": 22.5
-    },
-    {
-     "date": "2026-11-10",
-     "rv": 23.2
-    },
-    {
-     "date": "2026-11-17",
-     "rv": 25.5
-    },
-    {
-     "date": "2026-11-24",
-     "rv": 24.8
-    },
-    {
-     "date": "2026-12-01",
-     "rv": 26.9
-    },
-    {
-     "date": "2026-12-08",
-     "rv": 24.0
-    },
-    {
-     "date": "2026-12-15",
-     "rv": 24.6
-    }
-   ],
-   "volume_ratio": 0.48,
-   "vol_5_20": 0.72,
-   "hold_chg_5": 1.1,
-   "hold_chg_20": -5.5,
-   "flow_quad": "多头进攻",
-   "last_rollover": "2024-12-23",
-   "rollover_recent": false,
-   "ar1": 0.875,
-   "ar1_pct": 24.7,
-   "ar1_trend": "持平",
-   "ar1_delta": 0.02,
-   "slow_phase": "稳定",
-   "skew": 0.55,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.928,
-    0.958,
-    0.943,
-    0.931,
-    0.916,
-    0.91,
-    0.928,
-    0.953,
-    0.97,
-    0.968,
-    0.949,
-    0.92,
-    0.749,
-    0.919,
-    0.909,
-    0.928,
-    0.946,
-    0.907,
-    0.857,
-    0.874
-   ],
-   "term_spread_pct": 3.19,
-   "term_structure": "Backwardation",
-   "main_contract": "V2705",
-   "second_contract": "V2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "EG0",
    "name": "乙二醇",
    "sector": "能源化工",
-   "latest": 4780.0,
-   "date": "2026-12-16",
-   "n_days": 1944,
-   "pctile_3y": 46.4,
-   "pctile_5y": 44.4,
-   "pctile_all": 41.0,
-   "ma20": 5096.0,
-   "ma60": 5183.883333333333,
-   "ma5": 4938.6,
-   "ma10": 5110.2,
-   "recent_high_20": 5426.0,
-   "recent_low_20": 4741.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -9.7,
-   "mom_20d": -2.4,
-   "mom_60d": -21.7,
-   "mom_250d": 24.9,
-   "ytd": 28.1,
-   "vol20": 34.8,
-   "vol_ratio": 0.79,
-   "vol_state": "正常",
-   "vol_pctile": 82.3,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 28.0
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 30.2
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 46.9
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 47.3
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 63.3
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 69.2
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 79.9
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 80.5
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 69.0
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 62.7
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 35.7
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 34.2
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 32.7
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 30.4
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 26.6
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 32.8
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 32.5
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 35.2
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 32.8
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 33.1
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 33.3
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 29.9
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 40.8
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 38.5
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 39.2
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 41.4
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 42.0
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 44.4
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 45.0
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 60.1
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 55.5
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 56.5
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 57.9
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 46.9
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 47.6
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 46.7
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 42.3
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 44.2
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 36.8
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 35.3
-    }
-   ],
-   "volume_ratio": 0.3,
-   "vol_5_20": 0.62,
-   "hold_chg_5": -4.1,
-   "hold_chg_20": 55.5,
-   "flow_quad": "多头离场",
-   "last_rollover": "2026-09-22",
-   "rollover_recent": false,
-   "ar1": 0.856,
-   "ar1_pct": 18.5,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.06,
-   "slow_phase": "稳定",
-   "skew": -0.86,
-   "skew_label": "左偏(偏空动能)",
-   "ar1_hist": [
-    0.755,
-    0.956,
-    0.97,
-    0.961,
-    0.956,
-    0.931,
-    0.813,
-    0.844,
-    0.918,
-    0.957,
-    0.944,
-    0.947,
-    0.964,
-    0.977,
-    0.966,
-    0.93,
-    0.912,
-    0.891,
-    0.903,
-    0.89
-   ],
-   "term_spread_pct": -2.87,
-   "term_structure": "Contango",
-   "main_contract": "EG2702",
-   "second_contract": "EG2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "EB0",
    "name": "苯乙烯",
    "sector": "能源化工",
-   "latest": 8588.0,
-   "date": "2026-12-16",
-   "n_days": 1750,
-   "pctile_3y": 48.7,
-   "pctile_5y": 45.6,
-   "pctile_all": 60.2,
-   "ma20": 8532.45,
-   "ma60": 9418.233333333334,
-   "ma5": 8592.0,
-   "ma10": 8643.9,
-   "recent_high_20": 8874.0,
-   "recent_low_20": 8190.0,
-   "above_ma20": true,
-   "above_ma60": false,
-   "mom_10d": -1.8,
-   "mom_20d": 1.6,
-   "mom_60d": -15.7,
-   "mom_250d": 30.6,
-   "ytd": 27.4,
-   "vol20": 26.6,
-   "vol_ratio": 0.7,
-   "vol_state": "正常",
-   "vol_pctile": 51.0,
-   "rv_hist": [
-    {
-     "date": "2026-03-03",
-     "rv": 36.8
-    },
-    {
-     "date": "2026-03-10",
-     "rv": 43.7
-    },
-    {
-     "date": "2026-03-17",
-     "rv": 40.1
-    },
-    {
-     "date": "2026-03-24",
-     "rv": 58.3
-    },
-    {
-     "date": "2026-03-31",
-     "rv": 59.3
-    },
-    {
-     "date": "2026-04-08",
-     "rv": 65.7
-    },
-    {
-     "date": "2026-04-15",
-     "rv": 66.5
-    },
-    {
-     "date": "2026-04-22",
-     "rv": 50.1
-    },
-    {
-     "date": "2026-04-29",
-     "rv": 45.3
-    },
-    {
-     "date": "2026-05-11",
-     "rv": 32.8
-    },
-    {
-     "date": "2026-05-18",
-     "rv": 34.1
-    },
-    {
-     "date": "2026-05-25",
-     "rv": 35.1
-    },
-    {
-     "date": "2026-06-01",
-     "rv": 34.1
-    },
-    {
-     "date": "2026-06-08",
-     "rv": 26.2
-    },
-    {
-     "date": "2026-06-15",
-     "rv": 28.4
-    },
-    {
-     "date": "2026-06-23",
-     "rv": 27.9
-    },
-    {
-     "date": "2026-06-30",
-     "rv": 30.0
-    },
-    {
-     "date": "2026-07-07",
-     "rv": 30.2
-    },
-    {
-     "date": "2026-07-14",
-     "rv": 35.7
-    },
-    {
-     "date": "2026-07-21",
-     "rv": 36.5
-    },
-    {
-     "date": "2026-07-28",
-     "rv": 40.1
-    },
-    {
-     "date": "2026-08-04",
-     "rv": 40.7
-    },
-    {
-     "date": "2026-08-11",
-     "rv": 39.0
-    },
-    {
-     "date": "2026-08-18",
-     "rv": 34.9
-    },
-    {
-     "date": "2026-08-25",
-     "rv": 27.6
-    },
-    {
-     "date": "2026-09-01",
-     "rv": 34.7
-    },
-    {
-     "date": "2026-09-08",
-     "rv": 28.3
-    },
-    {
-     "date": "2026-09-15",
-     "rv": 31.8
-    },
-    {
-     "date": "2026-09-22",
-     "rv": 38.2
-    },
-    {
-     "date": "2026-09-30",
-     "rv": 35.0
-    },
-    {
-     "date": "2026-10-14",
-     "rv": 45.3
-    },
-    {
-     "date": "2026-10-21",
-     "rv": 44.1
-    },
-    {
-     "date": "2026-10-28",
-     "rv": 41.3
-    },
-    {
-     "date": "2026-11-04",
-     "rv": 44.3
-    },
-    {
-     "date": "2026-11-11",
-     "rv": 39.2
-    },
-    {
-     "date": "2026-11-18",
-     "rv": 45.0
-    },
-    {
-     "date": "2026-11-25",
-     "rv": 43.3
-    },
-    {
-     "date": "2026-12-02",
-     "rv": 41.5
-    },
-    {
-     "date": "2026-12-09",
-     "rv": 34.6
-    },
-    {
-     "date": "2026-12-16",
-     "rv": 26.6
-    }
-   ],
-   "volume_ratio": 0.65,
-   "vol_5_20": 0.82,
-   "hold_chg_5": -11.0,
-   "hold_chg_20": 0.1,
-   "flow_quad": "多头离场",
-   "last_rollover": "2026-10-26",
-   "rollover_recent": false,
-   "ar1": 0.958,
-   "ar1_pct": 72.9,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.009,
-   "slow_phase": "临界逼近",
-   "skew": 0.26,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.979,
-    0.981,
-    0.977,
-    0.971,
-    0.961,
-    0.917,
-    0.888,
-    0.954,
-    0.984,
-    0.975,
-    0.963,
-    0.943,
-    0.941,
-    0.973,
-    0.955,
-    0.962,
-    0.963,
-    0.926,
-    0.949,
-    0.958
-   ],
-   "term_spread_pct": -1.99,
-   "term_structure": "Contango",
-   "main_contract": "EB2702",
-   "second_contract": "EB2701",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "企稳",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "M0",
    "name": "豆粕",
    "sector": "农产品",
-   "latest": 2852.0,
-   "date": "2026-12-16",
-   "n_days": 5343,
-   "pctile_3y": 18.1,
-   "pctile_5y": 14.8,
-   "pctile_all": 31.9,
-   "ma20": 3076.55,
-   "ma60": 3198.4166666666665,
-   "ma5": 2880.6,
-   "ma10": 3007.8,
-   "recent_high_20": 3240.0,
-   "recent_low_20": 2844.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -12.0,
-   "mom_20d": -7.6,
-   "mom_60d": -15.7,
-   "mom_250d": 0.7,
-   "ytd": 3.6,
-   "vol20": 29.1,
-   "vol_ratio": 1.8,
-   "vol_state": "放大",
-   "vol_pctile": 84.9,
-   "rv_hist": [
-    {
-     "date": "2026-02-26",
-     "rv": 12.9
-    },
-    {
-     "date": "2026-03-05",
-     "rv": 11.4
-    },
-    {
-     "date": "2026-03-12",
-     "rv": 18.2
-    },
-    {
-     "date": "2026-03-19",
-     "rv": 21.7
-    },
-    {
-     "date": "2026-03-26",
-     "rv": 22.9
-    },
-    {
-     "date": "2026-04-02",
-     "rv": 26.0
-    },
-    {
-     "date": "2026-04-10",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-04-17",
-     "rv": 15.7
-    },
-    {
-     "date": "2026-04-24",
-     "rv": 15.6
-    },
-    {
-     "date": "2026-05-06",
-     "rv": 9.5
-    },
-    {
-     "date": "2026-05-13",
-     "rv": 10.5
-    },
-    {
-     "date": "2026-05-20",
-     "rv": 13.3
-    },
-    {
-     "date": "2026-05-27",
-     "rv": 12.1
-    },
-    {
-     "date": "2026-06-03",
-     "rv": 12.2
-    },
-    {
-     "date": "2026-06-10",
-     "rv": 12.0
-    },
-    {
-     "date": "2026-06-17",
-     "rv": 8.8
-    },
-    {
-     "date": "2026-06-25",
-     "rv": 8.4
-    },
-    {
-     "date": "2026-07-02",
-     "rv": 8.9
-    },
-    {
-     "date": "2026-07-09",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-07-16",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-07-23",
-     "rv": 12.1
-    },
-    {
-     "date": "2026-07-30",
-     "rv": 17.3
-    },
-    {
-     "date": "2026-08-06",
-     "rv": 17.4
-    },
-    {
-     "date": "2026-08-13",
-     "rv": 17.5
-    },
-    {
-     "date": "2026-08-20",
-     "rv": 17.0
-    },
-    {
-     "date": "2026-08-27",
-     "rv": 13.7
-    },
-    {
-     "date": "2026-09-03",
-     "rv": 12.3
-    },
-    {
-     "date": "2026-09-10",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-09-17",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-09-24",
-     "rv": 16.3
-    },
-    {
-     "date": "2026-10-09",
-     "rv": 17.6
-    },
-    {
-     "date": "2026-10-16",
-     "rv": 18.3
-    },
-    {
-     "date": "2026-10-23",
-     "rv": 14.7
-    },
-    {
-     "date": "2026-10-30",
-     "rv": 13.7
-    },
-    {
-     "date": "2026-11-06",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-11-13",
-     "rv": 14.3
-    },
-    {
-     "date": "2026-11-20",
-     "rv": 14.2
-    },
-    {
-     "date": "2026-11-27",
-     "rv": 15.9
-    },
-    {
-     "date": "2026-12-04",
-     "rv": 14.6
-    },
-    {
-     "date": "2026-12-11",
-     "rv": 29.1
-    }
-   ],
-   "volume_ratio": 1.13,
-   "vol_5_20": 1.05,
-   "hold_chg_5": -0.2,
-   "hold_chg_20": -0.7,
-   "flow_quad": "多头离场",
-   "last_rollover": "2024-11-15",
-   "rollover_recent": false,
-   "ar1": 0.963,
-   "ar1_pct": 80.7,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.015,
-   "slow_phase": "相变进行中",
-   "skew": -2.16,
-   "skew_label": "左偏(偏空动能)",
-   "ar1_hist": [
-    0.847,
-    0.964,
-    0.961,
-    0.965,
-    0.957,
-    0.911,
-    0.734,
-    0.793,
-    0.836,
-    0.882,
-    0.938,
-    0.959,
-    0.972,
-    0.982,
-    0.974,
-    0.961,
-    0.956,
-    0.954,
-    0.969,
-    0.949
-   ],
-   "term_spread_pct": -6.77,
-   "term_structure": "Contango",
-   "main_contract": "M2705",
-   "second_contract": "M2703",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "走强",
-   "iv_atm": 13.1,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": "新浪反推"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "Y0",
    "name": "豆油",
    "sector": "农产品",
-   "latest": 8186.0,
-   "date": "2026-12-16",
-   "n_days": 5086,
-   "pctile_3y": 51.7,
-   "pctile_5y": 26.3,
-   "pctile_all": 34.8,
-   "ma20": 8366.9,
-   "ma60": 8711.6,
-   "ma5": 8291.2,
-   "ma10": 8314.6,
-   "recent_high_20": 8489.0,
-   "recent_low_20": 8186.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -3.3,
-   "mom_20d": -4.0,
-   "mom_60d": -8.3,
-   "mom_250d": 1.4,
-   "ytd": 4.2,
-   "vol20": 14.7,
-   "vol_ratio": 1.14,
-   "vol_state": "正常",
-   "vol_pctile": 33.1,
-   "rv_hist": [
-    {
-     "date": "2026-03-02",
-     "rv": 13.7
-    },
-    {
-     "date": "2026-03-09",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-03-16",
-     "rv": 16.9
-    },
-    {
-     "date": "2026-03-23",
-     "rv": 18.3
-    },
-    {
-     "date": "2026-03-30",
-     "rv": 19.6
-    },
-    {
-     "date": "2026-04-07",
-     "rv": 16.7
-    },
-    {
-     "date": "2026-04-14",
-     "rv": 16.9
-    },
-    {
-     "date": "2026-04-21",
-     "rv": 16.0
-    },
-    {
-     "date": "2026-04-28",
-     "rv": 14.6
-    },
-    {
-     "date": "2026-05-08",
-     "rv": 15.0
-    },
-    {
-     "date": "2026-05-15",
-     "rv": 10.3
-    },
-    {
-     "date": "2026-05-22",
-     "rv": 11.3
-    },
-    {
-     "date": "2026-05-29",
-     "rv": 11.8
-    },
-    {
-     "date": "2026-06-05",
-     "rv": 11.4
-    },
-    {
-     "date": "2026-06-12",
-     "rv": 11.1
-    },
-    {
-     "date": "2026-06-22",
-     "rv": 8.9
-    },
-    {
-     "date": "2026-06-29",
-     "rv": 8.7
-    },
-    {
-     "date": "2026-07-06",
-     "rv": 8.3
-    },
-    {
-     "date": "2026-07-13",
-     "rv": 8.4
-    },
-    {
-     "date": "2026-07-20",
-     "rv": 8.7
-    },
-    {
-     "date": "2026-07-27",
-     "rv": 12.3
-    },
-    {
-     "date": "2026-08-03",
-     "rv": 11.6
-    },
-    {
-     "date": "2026-08-10",
-     "rv": 10.9
-    },
-    {
-     "date": "2026-08-17",
-     "rv": 10.8
-    },
-    {
-     "date": "2026-08-24",
-     "rv": 8.4
-    },
-    {
-     "date": "2026-08-31",
-     "rv": 9.4
-    },
-    {
-     "date": "2026-09-07",
-     "rv": 9.1
-    },
-    {
-     "date": "2026-09-14",
-     "rv": 10.7
-    },
-    {
-     "date": "2026-09-21",
-     "rv": 11.3
-    },
-    {
-     "date": "2026-09-29",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-10-13",
-     "rv": 11.6
-    },
-    {
-     "date": "2026-10-20",
-     "rv": 13.5
-    },
-    {
-     "date": "2026-10-27",
-     "rv": 15.7
-    },
-    {
-     "date": "2026-11-03",
-     "rv": 17.2
-    },
-    {
-     "date": "2026-11-10",
-     "rv": 17.0
-    },
-    {
-     "date": "2026-11-17",
-     "rv": 17.2
-    },
-    {
-     "date": "2026-11-24",
-     "rv": 14.2
-    },
-    {
-     "date": "2026-12-01",
-     "rv": 12.6
-    },
-    {
-     "date": "2026-12-08",
-     "rv": 14.0
-    },
-    {
-     "date": "2026-12-15",
-     "rv": 14.8
-    }
-   ],
-   "volume_ratio": 1.6,
-   "vol_5_20": 1.28,
-   "hold_chg_5": 4.1,
-   "hold_chg_20": 4.7,
-   "flow_quad": "空头进攻",
-   "last_rollover": "2024-12-04",
-   "rollover_recent": false,
-   "ar1": 0.954,
-   "ar1_pct": 69.0,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.025,
-   "slow_phase": "临界逼近",
-   "skew": -0.09,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.937,
-    0.958,
-    0.963,
-    0.944,
-    0.92,
-    0.896,
-    0.628,
-    0.75,
-    0.811,
-    0.842,
-    0.813,
-    0.825,
-    0.905,
-    0.972,
-    0.974,
-    0.971,
-    0.962,
-    0.903,
-    0.91,
-    0.947
-   ],
-   "term_spread_pct": -2.47,
-   "term_structure": "Contango",
-   "main_contract": "Y2705",
-   "second_contract": "Y2701",
-   "intraday_vol_state": "放量",
-   "intraday_price_state": "走弱",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "P0",
    "name": "棕榈油",
    "sector": "农产品",
-   "latest": 9058.0,
-   "date": "2026-12-16",
-   "n_days": 4654,
-   "pctile_3y": 61.0,
-   "pctile_5y": 42.7,
-   "pctile_all": 57.9,
-   "ma20": 8691.4,
-   "ma60": 9144.666666666666,
-   "ma5": 8921.4,
-   "ma10": 8863.9,
-   "recent_high_20": 9089.0,
-   "recent_low_20": 8216.0,
-   "above_ma20": true,
-   "above_ma60": false,
-   "mom_10d": -0.3,
-   "mom_20d": 5.3,
-   "mom_60d": -9.3,
-   "mom_250d": 4.5,
-   "ytd": 6.7,
-   "vol20": 31.0,
-   "vol_ratio": 1.5,
-   "vol_state": "正常",
-   "vol_pctile": 81.0,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 18.6
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 17.2
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 26.3
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 32.2
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 32.2
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 29.1
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 25.5
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 22.9
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 20.9
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 13.9
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 15.1
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 13.3
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 15.1
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 18.0
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 17.6
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 16.4
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 17.7
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 16.0
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 17.7
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 19.7
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 18.9
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 20.1
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 18.4
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 14.9
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 14.9
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 12.3
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 14.2
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 14.3
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 13.9
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 17.4
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 17.6
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 20.9
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 23.3
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 23.7
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 25.1
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 23.8
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 30.6
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 32.6
-    }
-   ],
-   "volume_ratio": 1.49,
-   "vol_5_20": 1.25,
-   "hold_chg_5": 1.4,
-   "hold_chg_20": 5.5,
-   "flow_quad": "多头进攻",
-   "last_rollover": "2024-12-13",
-   "rollover_recent": false,
-   "ar1": 0.957,
-   "ar1_pct": 69.8,
-   "ar1_trend": "持平",
-   "ar1_delta": 0.011,
-   "slow_phase": "临界逼近",
-   "skew": 0.51,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.934,
-    0.954,
-    0.955,
-    0.941,
-    0.931,
-    0.92,
-    0.707,
-    0.805,
-    0.864,
-    0.891,
-    0.818,
-    0.782,
-    0.927,
-    0.969,
-    0.968,
-    0.951,
-    0.946,
-    0.969,
-    0.982,
-    0.964
-   ],
-   "term_spread_pct": -1.65,
-   "term_structure": "Contango",
-   "main_contract": "P2705",
-   "second_contract": "P2709",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "SR0",
    "name": "白糖",
    "sector": "农产品",
-   "latest": 5152.0,
-   "date": "2026-12-16",
-   "n_days": 5084,
-   "pctile_3y": 6.5,
-   "pctile_5y": 5.8,
-   "pctile_all": 49.5,
-   "ma20": 5149.9,
-   "ma60": 5257.5,
-   "ma5": 5174.8,
-   "ma10": 5164.8,
-   "recent_high_20": 5217.0,
-   "recent_low_20": 5029.0,
-   "above_ma20": true,
-   "above_ma60": false,
-   "mom_10d": -0.4,
-   "mom_20d": 0.6,
-   "mom_60d": -3.7,
-   "mom_250d": -3.3,
-   "ytd": -2.0,
-   "vol20": 12.8,
-   "vol_ratio": 1.26,
-   "vol_state": "正常",
-   "vol_pctile": 38.2,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 9.1
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 9.3
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 8.2
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 10.5
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 11.0
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 11.3
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 10.9
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 10.3
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 9.8
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 9.0
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 7.7
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 7.6
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 7.6
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 8.1
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 8.4
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 7.8
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 8.8
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 9.2
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 9.2
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 9.6
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 9.4
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 8.9
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 8.8
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 12.9
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 12.2
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 11.8
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 11.5
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 8.5
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 8.8
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 9.0
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 12.3
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 12.4
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 12.7
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 8.4
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 6.1
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 6.9
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 10.7
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 11.5
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 12.5
-    }
-   ],
-   "volume_ratio": 0.99,
-   "vol_5_20": 0.99,
-   "hold_chg_5": -3.3,
-   "hold_chg_20": -25.4,
-   "flow_quad": "多头离场",
-   "last_rollover": "2024-12-11",
-   "rollover_recent": false,
-   "ar1": 0.955,
-   "ar1_pct": 72.0,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.004,
-   "slow_phase": "临界逼近",
-   "skew": 0.79,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.87,
-    0.922,
-    0.945,
-    0.936,
-    0.916,
-    0.895,
-    0.806,
-    0.881,
-    0.905,
-    0.929,
-    0.958,
-    0.945,
-    0.932,
-    0.951,
-    0.959,
-    0.958,
-    0.941,
-    0.924,
-    0.961,
-    0.958
-   ],
-   "term_spread_pct": 0.41,
-   "term_structure": "平坦",
-   "main_contract": "SR2705",
-   "second_contract": "SR2703",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "走强",
-   "iv_atm": 10.69,
-   "iv_prev": 11.72,
-   "iv_delta": -1.03,
-   "iv_series": [
-    10.69,
-    10.64,
-    10.84,
-    10.88,
-    11.22,
-    10.19,
-    11.24,
-    11.22,
-    10.24,
-    10.98,
-    11.59,
-    11.06,
-    10.4,
-    11.45,
-    11.72
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 10.69
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 10.64
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 10.84
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 10.88
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 11.22
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 10.19
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 11.24
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 11.22
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 10.24
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 10.98
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 11.59
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 11.06
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 10.4
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 11.45
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 11.72
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "CF0",
    "name": "棉花",
    "sector": "农产品",
-   "latest": 15320.0,
-   "date": "2026-12-16",
-   "n_days": 5341,
-   "pctile_3y": 59.5,
-   "pctile_5y": 29.8,
-   "pctile_all": 22.0,
-   "ma20": 15452.0,
-   "ma60": 15567.416666666666,
-   "ma5": 15282.0,
-   "ma10": 15381.5,
-   "recent_high_20": 15725.0,
-   "recent_low_20": 15140.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -2.6,
-   "mom_20d": -1.1,
-   "mom_60d": -4.6,
-   "mom_250d": 11.1,
-   "ytd": 4.5,
-   "vol20": 11.7,
-   "vol_ratio": 0.88,
-   "vol_state": "正常",
-   "vol_pctile": 30.0,
-   "rv_hist": [
-    {
-     "date": "2026-03-02",
-     "rv": 18.7
-    },
-    {
-     "date": "2026-03-09",
-     "rv": 14.9
-    },
-    {
-     "date": "2026-03-16",
-     "rv": 15.2
-    },
-    {
-     "date": "2026-03-23",
-     "rv": 16.3
-    },
-    {
-     "date": "2026-03-30",
-     "rv": 9.3
-    },
-    {
-     "date": "2026-04-07",
-     "rv": 9.6
-    },
-    {
-     "date": "2026-04-14",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-04-21",
-     "rv": 13.8
-    },
-    {
-     "date": "2026-04-28",
-     "rv": 14.9
-    },
-    {
-     "date": "2026-05-08",
-     "rv": 17.2
-    },
-    {
-     "date": "2026-05-15",
-     "rv": 16.4
-    },
-    {
-     "date": "2026-05-22",
-     "rv": 15.2
-    },
-    {
-     "date": "2026-05-29",
-     "rv": 13.8
-    },
-    {
-     "date": "2026-06-05",
-     "rv": 13.6
-    },
-    {
-     "date": "2026-06-12",
-     "rv": 11.4
-    },
-    {
-     "date": "2026-06-22",
-     "rv": 11.9
-    },
-    {
-     "date": "2026-06-29",
-     "rv": 15.1
-    },
-    {
-     "date": "2026-07-06",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-07-13",
-     "rv": 14.9
-    },
-    {
-     "date": "2026-07-20",
-     "rv": 16.2
-    },
-    {
-     "date": "2026-07-27",
-     "rv": 12.5
-    },
-    {
-     "date": "2026-08-03",
-     "rv": 12.1
-    },
-    {
-     "date": "2026-08-10",
-     "rv": 11.5
-    },
-    {
-     "date": "2026-08-17",
-     "rv": 14.5
-    },
-    {
-     "date": "2026-08-24",
-     "rv": 14.4
-    },
-    {
-     "date": "2026-08-31",
-     "rv": 14.0
-    },
-    {
-     "date": "2026-09-07",
-     "rv": 15.1
-    },
-    {
-     "date": "2026-09-14",
-     "rv": 10.8
-    },
-    {
-     "date": "2026-09-21",
-     "rv": 11.1
-    },
-    {
-     "date": "2026-09-29",
-     "rv": 11.2
-    },
-    {
-     "date": "2026-10-13",
-     "rv": 12.1
-    },
-    {
-     "date": "2026-10-20",
-     "rv": 11.7
-    },
-    {
-     "date": "2026-10-27",
-     "rv": 13.6
-    },
-    {
-     "date": "2026-11-03",
-     "rv": 12.6
-    },
-    {
-     "date": "2026-11-10",
-     "rv": 12.5
-    },
-    {
-     "date": "2026-11-17",
-     "rv": 12.0
-    },
-    {
-     "date": "2026-11-24",
-     "rv": 7.4
-    },
-    {
-     "date": "2026-12-01",
-     "rv": 6.6
-    },
-    {
-     "date": "2026-12-08",
-     "rv": 7.5
-    },
-    {
-     "date": "2026-12-15",
-     "rv": 11.7
-    }
-   ],
-   "volume_ratio": 0.88,
-   "vol_5_20": 1.18,
-   "hold_chg_5": 0.0,
-   "hold_chg_20": 1.0,
-   "flow_quad": "观望",
-   "last_rollover": "2026-08-12",
-   "rollover_recent": false,
-   "ar1": 0.882,
-   "ar1_pct": 30.4,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.003,
-   "slow_phase": "稳定",
-   "skew": -1.13,
-   "skew_label": "左偏(偏空动能)",
-   "ar1_hist": [
-    0.961,
-    0.943,
-    0.923,
-    0.939,
-    0.968,
-    0.963,
-    0.954,
-    0.943,
-    0.879,
-    0.832,
-    0.8,
-    0.849,
-    0.953,
-    0.952,
-    0.957,
-    0.967,
-    0.972,
-    0.983,
-    0.974,
-    0.887
-   ],
-   "term_spread_pct": -2.3,
-   "term_structure": "Contango",
-   "main_contract": "CF2705",
-   "second_contract": "CF2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": 10.76,
-   "iv_prev": 11.27,
-   "iv_delta": -0.51,
-   "iv_series": [
-    10.76,
-    11.18,
-    11.23,
-    10.71,
-    10.39,
-    11.2,
-    10.96,
-    10.97,
-    11.03,
-    10.98,
-    10.6,
-    11.09,
-    10.87,
-    10.35,
-    11.27
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 10.76
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 11.18
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 11.23
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 10.71
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 10.39
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 11.2
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 10.96
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 10.97
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 11.03
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 10.98
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 10.6
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 11.09
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 10.87
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 10.35
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 11.27
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "C0",
    "name": "玉米",
    "sector": "农产品",
-   "latest": 2158.0,
-   "date": "2026-12-16",
-   "n_days": 5337,
-   "pctile_3y": 15.2,
-   "pctile_5y": 7.7,
-   "pctile_all": 53.3,
-   "ma20": 2158.8,
-   "ma60": 2185.4333333333334,
-   "ma5": 2152.8,
-   "ma10": 2151.8,
-   "recent_high_20": 2182.0,
-   "recent_low_20": 2135.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -0.5,
-   "mom_20d": -1.4,
-   "mom_60d": -2.3,
-   "mom_250d": -5.6,
-   "ytd": -3.0,
-   "vol20": 7.7,
-   "vol_ratio": 0.82,
-   "vol_state": "正常",
-   "vol_pctile": 21.0,
-   "rv_hist": [
-    {
-     "date": "2026-02-27",
-     "rv": 7.2
-    },
-    {
-     "date": "2026-03-06",
-     "rv": 7.3
-    },
-    {
-     "date": "2026-03-13",
-     "rv": 7.6
-    },
-    {
-     "date": "2026-03-20",
-     "rv": 6.5
-    },
-    {
-     "date": "2026-03-27",
-     "rv": 8.8
-    },
-    {
-     "date": "2026-04-03",
-     "rv": 8.5
-    },
-    {
-     "date": "2026-04-13",
-     "rv": 9.1
-    },
-    {
-     "date": "2026-04-20",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-04-27",
-     "rv": 8.0
-    },
-    {
-     "date": "2026-05-07",
-     "rv": 9.1
-    },
-    {
-     "date": "2026-05-14",
-     "rv": 9.3
-    },
-    {
-     "date": "2026-05-21",
-     "rv": 9.3
-    },
-    {
-     "date": "2026-05-28",
-     "rv": 8.5
-    },
-    {
-     "date": "2026-06-04",
-     "rv": 8.3
-    },
-    {
-     "date": "2026-06-11",
-     "rv": 8.8
-    },
-    {
-     "date": "2026-06-18",
-     "rv": 8.6
-    },
-    {
-     "date": "2026-06-26",
-     "rv": 10.1
-    },
-    {
-     "date": "2026-07-03",
-     "rv": 10.0
-    },
-    {
-     "date": "2026-07-10",
-     "rv": 10.1
-    },
-    {
-     "date": "2026-07-17",
-     "rv": 9.3
-    },
-    {
-     "date": "2026-07-24",
-     "rv": 7.6
-    },
-    {
-     "date": "2026-07-31",
-     "rv": 6.3
-    },
-    {
-     "date": "2026-08-07",
-     "rv": 5.3
-    },
-    {
-     "date": "2026-08-14",
-     "rv": 7.6
-    },
-    {
-     "date": "2026-08-21",
-     "rv": 11.6
-    },
-    {
-     "date": "2026-08-28",
-     "rv": 11.9
-    },
-    {
-     "date": "2026-09-04",
-     "rv": 11.9
-    },
-    {
-     "date": "2026-09-11",
-     "rv": 11.6
-    },
-    {
-     "date": "2026-09-18",
-     "rv": 10.2
-    },
-    {
-     "date": "2026-09-28",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-10-12",
-     "rv": 10.5
-    },
-    {
-     "date": "2026-10-19",
-     "rv": 11.5
-    },
-    {
-     "date": "2026-10-26",
-     "rv": 10.8
-    },
-    {
-     "date": "2026-11-02",
-     "rv": 10.7
-    },
-    {
-     "date": "2026-11-09",
-     "rv": 8.9
-    },
-    {
-     "date": "2026-11-16",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-11-23",
-     "rv": 8.6
-    },
-    {
-     "date": "2026-11-30",
-     "rv": 8.4
-    },
-    {
-     "date": "2026-12-07",
-     "rv": 9.2
-    },
-    {
-     "date": "2026-12-14",
-     "rv": 8.1
-    }
-   ],
-   "volume_ratio": 0.9,
-   "vol_5_20": 1.13,
-   "hold_chg_5": -8.4,
-   "hold_chg_20": 9.0,
-   "flow_quad": "空头回补",
-   "last_rollover": "2026-10-14",
-   "rollover_recent": false,
-   "ar1": 0.885,
-   "ar1_pct": 29.0,
-   "ar1_trend": "持平",
-   "ar1_delta": 0.012,
-   "slow_phase": "稳定",
-   "skew": -0.5,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.943,
-    0.979,
-    0.976,
-    0.966,
-    0.97,
-    0.933,
-    0.915,
-    0.932,
-    0.939,
-    0.948,
-    0.928,
-    0.922,
-    0.922,
-    0.905,
-    0.911,
-    0.947,
-    0.936,
-    0.934,
-    0.948,
-    0.912
-   ],
-   "term_spread_pct": -1.91,
-   "term_structure": "Contango",
-   "main_contract": "C2703",
-   "second_contract": "C2705",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "企稳",
-   "iv_atm": 8.11,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": "新浪反推"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "LH0",
    "name": "生猪",
    "sector": "农产品",
-   "latest": 8805.0,
-   "date": "2026-12-16",
-   "n_days": 1439,
-   "pctile_3y": 0.0,
-   "pctile_5y": 0.0,
-   "pctile_all": 0.0,
-   "ma20": 9247.5,
-   "ma60": 9808.666666666666,
-   "ma5": 8957.0,
-   "ma10": 9030.0,
-   "recent_high_20": 9700.0,
-   "recent_low_20": 8805.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -7.0,
-   "mom_20d": -3.9,
-   "mom_60d": -21.6,
-   "mom_250d": -21.3,
-   "ytd": -24.5,
-   "vol20": 26.3,
-   "vol_ratio": 0.79,
-   "vol_state": "正常",
-   "vol_pctile": 54.6,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 21.8
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 22.2
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 15.0
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 18.5
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 17.0
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 18.6
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 72.4
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 71.8
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 70.8
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 71.4
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 21.5
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 21.7
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 50.1
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 48.7
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 49.6
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 49.1
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 25.1
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 22.5
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 24.6
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 24.6
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 20.2
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 39.5
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 37.4
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 36.4
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 35.8
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 18.3
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 16.8
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 16.9
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 26.5
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 31.9
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 37.8
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 31.1
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 31.9
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 30.7
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 30.3
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 27.9
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 28.7
-    }
-   ],
-   "volume_ratio": 1.03,
-   "vol_5_20": 1.03,
-   "hold_chg_5": 5.5,
-   "hold_chg_20": 34.1,
-   "flow_quad": "空头进攻",
-   "last_rollover": "2024-12-16",
-   "rollover_recent": false,
-   "ar1": 0.965,
-   "ar1_pct": 76.1,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.086,
-   "slow_phase": "临界逼近",
-   "skew": 0.74,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.816,
-    0.857,
-    0.962,
-    0.986,
-    0.947,
-    0.944,
-    0.932,
-    0.925,
-    0.937,
-    0.9,
-    0.898,
-    0.885,
-    0.836,
-    0.888,
-    0.903,
-    0.93,
-    0.954,
-    0.984,
-    0.984,
-    0.977
-   ],
-   "term_spread_pct": -10.24,
-   "term_structure": "Contango",
-   "main_contract": "LH2703",
-   "second_contract": "LH2705",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "走弱",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "AP0",
    "name": "苹果",
    "sector": "农产品",
-   "latest": 4781.0,
-   "date": "2026-12-16",
-   "n_days": 2174,
-   "pctile_3y": 0.4,
-   "pctile_5y": 0.4,
-   "pctile_all": 0.3,
-   "ma20": 5399.4,
-   "ma60": 5981.816666666667,
-   "ma5": 4822.2,
-   "ma10": 4917.8,
-   "recent_high_20": 6282.0,
-   "recent_low_20": 4759.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -11.0,
-   "mom_20d": -20.4,
-   "mom_60d": -35.3,
-   "mom_250d": -50.2,
-   "ytd": -49.9,
-   "vol20": 62.7,
-   "vol_ratio": 1.88,
-   "vol_state": "放大",
-   "vol_pctile": 96.3,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 14.2
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 19.9
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 25.9
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 27.4
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 37.7
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 34.0
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 59.8
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 60.0
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 53.9
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 54.2
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 18.1
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 18.5
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 16.0
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 16.5
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 21.2
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 21.3
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 22.7
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 20.6
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 17.0
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 16.9
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 14.3
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 13.4
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 10.9
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 10.1
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 13.3
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 25.8
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 26.2
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 26.1
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 25.6
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 13.0
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 27.9
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 33.3
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 35.1
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 48.3
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 44.9
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 45.5
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 51.4
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 61.7
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 60.2
-    }
-   ],
-   "volume_ratio": 1.21,
-   "vol_5_20": 1.25,
-   "hold_chg_5": 4.9,
-   "hold_chg_20": 28.4,
-   "flow_quad": "空头进攻",
-   "last_rollover": "2026-04-13",
-   "rollover_recent": false,
-   "ar1": 0.967,
-   "ar1_pct": 81.6,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.107,
-   "slow_phase": "相变进行中",
-   "skew": -0.61,
-   "skew_label": "左偏(偏空动能)",
-   "ar1_hist": [
-    0.883,
-    0.931,
-    0.89,
-    0.915,
-    0.967,
-    0.978,
-    0.982,
-    0.977,
-    0.93,
-    0.698,
-    0.627,
-    0.749,
-    0.807,
-    0.808,
-    0.91,
-    0.963,
-    0.988,
-    0.985,
-    0.976,
-    0.969
-   ],
-   "term_spread_pct": -6.73,
-   "term_structure": "Contango",
-   "main_contract": "AP2705",
-   "second_contract": "AP2703",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "走弱",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "JD0",
    "name": "鸡蛋",
    "sector": "农产品",
-   "latest": 2821.0,
-   "date": "2026-12-16",
-   "n_days": 3187,
-   "pctile_3y": 2.8,
-   "pctile_5y": 2.8,
-   "pctile_all": 8.5,
-   "ma20": 3050.8,
-   "ma60": 3354.733333333333,
-   "ma5": 2808.4,
-   "ma10": 2924.9,
-   "recent_high_20": 3211.0,
-   "recent_low_20": 2761.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -10.1,
-   "mom_20d": -12.4,
-   "mom_60d": -25.2,
-   "mom_250d": -10.1,
-   "ytd": -5.7,
-   "vol20": 39.7,
-   "vol_ratio": 1.04,
-   "vol_state": "正常",
-   "vol_pctile": 85.3,
-   "rv_hist": [
-    {
-     "date": "2026-02-27",
-     "rv": 33.8
-    },
-    {
-     "date": "2026-03-06",
-     "rv": 36.2
-    },
-    {
-     "date": "2026-03-13",
-     "rv": 34.2
-    },
-    {
-     "date": "2026-03-20",
-     "rv": 21.0
-    },
-    {
-     "date": "2026-03-27",
-     "rv": 23.1
-    },
-    {
-     "date": "2026-04-03",
-     "rv": 28.7
-    },
-    {
-     "date": "2026-04-13",
-     "rv": 28.8
-    },
-    {
-     "date": "2026-04-20",
-     "rv": 29.9
-    },
-    {
-     "date": "2026-04-27",
-     "rv": 27.7
-    },
-    {
-     "date": "2026-05-07",
-     "rv": 88.6
-    },
-    {
-     "date": "2026-05-14",
-     "rv": 89.1
-    },
-    {
-     "date": "2026-05-21",
-     "rv": 88.2
-    },
-    {
-     "date": "2026-05-28",
-     "rv": 89.4
-    },
-    {
-     "date": "2026-06-04",
-     "rv": 28.0
-    },
-    {
-     "date": "2026-06-11",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-06-18",
-     "rv": 31.3
-    },
-    {
-     "date": "2026-06-26",
-     "rv": 31.3
-    },
-    {
-     "date": "2026-07-03",
-     "rv": 27.3
-    },
-    {
-     "date": "2026-07-10",
-     "rv": 27.2
-    },
-    {
-     "date": "2026-07-17",
-     "rv": 29.4
-    },
-    {
-     "date": "2026-07-24",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-07-31",
-     "rv": 28.1
-    },
-    {
-     "date": "2026-08-07",
-     "rv": 30.1
-    },
-    {
-     "date": "2026-08-14",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-08-21",
-     "rv": 27.1
-    },
-    {
-     "date": "2026-08-28",
-     "rv": 24.8
-    },
-    {
-     "date": "2026-09-04",
-     "rv": 20.8
-    },
-    {
-     "date": "2026-09-11",
-     "rv": 19.5
-    },
-    {
-     "date": "2026-09-18",
-     "rv": 19.7
-    },
-    {
-     "date": "2026-09-28",
-     "rv": 20.5
-    },
-    {
-     "date": "2026-10-12",
-     "rv": 22.9
-    },
-    {
-     "date": "2026-10-19",
-     "rv": 25.2
-    },
-    {
-     "date": "2026-10-26",
-     "rv": 27.0
-    },
-    {
-     "date": "2026-11-02",
-     "rv": 32.7
-    },
-    {
-     "date": "2026-11-09",
-     "rv": 30.7
-    },
-    {
-     "date": "2026-11-16",
-     "rv": 40.6
-    },
-    {
-     "date": "2026-11-23",
-     "rv": 38.6
-    },
-    {
-     "date": "2026-11-30",
-     "rv": 33.9
-    },
-    {
-     "date": "2026-12-07",
-     "rv": 33.9
-    },
-    {
-     "date": "2026-12-14",
-     "rv": 40.4
-    }
-   ],
-   "volume_ratio": 0.78,
-   "vol_5_20": 0.72,
-   "hold_chg_5": 2.5,
-   "hold_chg_20": 21.6,
-   "flow_quad": "多头进攻",
-   "last_rollover": "2026-07-10",
-   "rollover_recent": false,
-   "ar1": 0.967,
-   "ar1_pct": 84.3,
-   "ar1_trend": "持平",
-   "ar1_delta": -0.004,
-   "slow_phase": "临界逼近",
-   "skew": -2.18,
-   "skew_label": "左偏(偏空动能)",
-   "ar1_hist": [
-    0.902,
-    0.964,
-    0.969,
-    0.95,
-    0.938,
-    0.927,
-    0.968,
-    0.978,
-    0.977,
-    0.969,
-    0.896,
-    0.949,
-    0.972,
-    0.977,
-    0.978,
-    0.95,
-    0.965,
-    0.966,
-    0.96,
-    0.97
-   ],
-   "term_spread_pct": 1.47,
-   "term_structure": "Backwardation",
-   "main_contract": "JD2702",
-   "second_contract": "JD2703",
-   "intraday_vol_state": "量平",
-   "intraday_price_state": "走弱",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "RM0",
    "name": "菜粕",
    "sector": "农产品",
-   "latest": 2163.0,
-   "date": "2026-12-16",
-   "n_days": 3386,
-   "pctile_3y": 1.8,
-   "pctile_5y": 0.7,
-   "pctile_all": 17.6,
-   "ma20": 2240.35,
-   "ma60": 2273.75,
-   "ma5": 2193.0,
-   "ma10": 2226.8,
-   "recent_high_20": 2327.0,
-   "recent_low_20": 2163.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -6.1,
-   "mom_20d": -2.9,
-   "mom_60d": -5.7,
-   "mom_250d": -9.7,
-   "ytd": -8.4,
-   "vol20": 17.7,
-   "vol_ratio": 0.86,
-   "vol_state": "正常",
-   "vol_pctile": 24.5,
-   "rv_hist": [
-    {
-     "date": "2026-03-02",
-     "rv": 14.6
-    },
-    {
-     "date": "2026-03-09",
-     "rv": 16.1
-    },
-    {
-     "date": "2026-03-16",
-     "rv": 28.2
-    },
-    {
-     "date": "2026-03-23",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-03-30",
-     "rv": 30.1
-    },
-    {
-     "date": "2026-04-07",
-     "rv": 28.1
-    },
-    {
-     "date": "2026-04-14",
-     "rv": 22.5
-    },
-    {
-     "date": "2026-04-21",
-     "rv": 22.3
-    },
-    {
-     "date": "2026-04-28",
-     "rv": 22.9
-    },
-    {
-     "date": "2026-05-08",
-     "rv": 21.3
-    },
-    {
-     "date": "2026-05-15",
-     "rv": 15.6
-    },
-    {
-     "date": "2026-05-22",
-     "rv": 18.1
-    },
-    {
-     "date": "2026-05-29",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-06-05",
-     "rv": 16.3
-    },
-    {
-     "date": "2026-06-12",
-     "rv": 15.3
-    },
-    {
-     "date": "2026-06-22",
-     "rv": 11.6
-    },
-    {
-     "date": "2026-06-29",
-     "rv": 15.5
-    },
-    {
-     "date": "2026-07-06",
-     "rv": 17.3
-    },
-    {
-     "date": "2026-07-13",
-     "rv": 18.7
-    },
-    {
-     "date": "2026-07-20",
-     "rv": 20.1
-    },
-    {
-     "date": "2026-07-27",
-     "rv": 26.1
-    },
-    {
-     "date": "2026-08-03",
-     "rv": 26.3
-    },
-    {
-     "date": "2026-08-10",
-     "rv": 31.5
-    },
-    {
-     "date": "2026-08-17",
-     "rv": 30.3
-    },
-    {
-     "date": "2026-08-24",
-     "rv": 25.4
-    },
-    {
-     "date": "2026-08-31",
-     "rv": 26.5
-    },
-    {
-     "date": "2026-09-07",
-     "rv": 19.3
-    },
-    {
-     "date": "2026-09-14",
-     "rv": 22.0
-    },
-    {
-     "date": "2026-09-21",
-     "rv": 26.1
-    },
-    {
-     "date": "2026-09-29",
-     "rv": 24.4
-    },
-    {
-     "date": "2026-10-13",
-     "rv": 23.8
-    },
-    {
-     "date": "2026-10-20",
-     "rv": 27.1
-    },
-    {
-     "date": "2026-10-27",
-     "rv": 19.6
-    },
-    {
-     "date": "2026-11-03",
-     "rv": 18.7
-    },
-    {
-     "date": "2026-11-10",
-     "rv": 19.4
-    },
-    {
-     "date": "2026-11-17",
-     "rv": 13.9
-    },
-    {
-     "date": "2026-11-24",
-     "rv": 15.0
-    },
-    {
-     "date": "2026-12-01",
-     "rv": 18.8
-    },
-    {
-     "date": "2026-12-08",
-     "rv": 18.6
-    },
-    {
-     "date": "2026-12-15",
-     "rv": 18.0
-    }
-   ],
-   "volume_ratio": 0.94,
-   "vol_5_20": 0.87,
-   "hold_chg_5": 3.7,
-   "hold_chg_20": 3.6,
-   "flow_quad": "空头进攻",
-   "last_rollover": "2026-04-13",
-   "rollover_recent": false,
-   "ar1": 0.911,
-   "ar1_pct": 53.5,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.043,
-   "slow_phase": "稳定",
-   "skew": 0.23,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.925,
-    0.902,
-    0.917,
-    0.913,
-    0.905,
-    0.892,
-    0.877,
-    0.909,
-    0.885,
-    0.885,
-    0.829,
-    0.781,
-    0.834,
-    0.835,
-    0.841,
-    0.85,
-    0.869,
-    0.896,
-    0.886,
-    0.881
-   ],
-   "term_spread_pct": -2.17,
-   "term_structure": "Contango",
-   "main_contract": "RM2703",
-   "second_contract": "RM2705",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "走弱",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "OI0",
    "name": "菜油",
    "sector": "农产品",
-   "latest": 9205.0,
-   "date": "2026-12-16",
-   "n_days": 4744,
-   "pctile_3y": 51.9,
-   "pctile_5y": 24.9,
-   "pctile_all": 37.7,
-   "ma20": 9867.4,
-   "ma60": 10069.016666666666,
-   "ma5": 9432.8,
-   "ma10": 9714.2,
-   "recent_high_20": 10337.0,
-   "recent_low_20": 9205.0,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -11.0,
-   "mom_20d": -7.5,
-   "mom_60d": -8.7,
-   "mom_250d": -4.3,
-   "ytd": 1.8,
-   "vol20": 24.0,
-   "vol_ratio": 1.33,
-   "vol_state": "正常",
-   "vol_pctile": 81.8,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 20.2
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 16.5
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 19.3
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 19.7
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 20.1
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 20.3
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 17.3
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 16.3
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 15.6
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 14.4
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 10.1
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 13.2
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 14.4
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 15.9
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 23.2
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 21.6
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 21.3
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 21.8
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 14.3
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 13.9
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 14.5
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 17.4
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 17.9
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 17.8
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 18.8
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 15.9
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 14.7
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 15.1
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 13.0
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 15.7
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 15.3
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 12.6
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 12.9
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 14.8
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 16.8
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 16.9
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 18.5
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 15.4
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 22.5
-    }
-   ],
-   "volume_ratio": 0.66,
-   "vol_5_20": 0.54,
-   "hold_chg_5": -8.4,
-   "hold_chg_20": 6.2,
-   "flow_quad": "多头离场",
-   "last_rollover": "2024-12-03",
-   "rollover_recent": false,
-   "ar1": 0.903,
-   "ar1_pct": 40.3,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.071,
-   "slow_phase": "稳定",
-   "skew": -0.78,
-   "skew_label": "左偏(偏空动能)",
-   "ar1_hist": [
-    0.869,
-    0.927,
-    0.948,
-    0.937,
-    0.931,
-    0.908,
-    0.785,
-    0.852,
-    0.849,
-    0.818,
-    0.803,
-    0.825,
-    0.915,
-    0.937,
-    0.898,
-    0.829,
-    0.816,
-    0.82,
-    0.848,
-    0.81
-   ],
-   "term_spread_pct": 0.89,
-   "term_structure": "Backwardation",
-   "main_contract": "OI2703",
-   "second_contract": "OI2705",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "走弱",
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "LC0",
    "name": "碳酸锂",
    "sector": "新能源",
-   "latest": 89220.0,
-   "date": "2026-12-16",
-   "n_days": 826,
-   "pctile_3y": 20.7,
-   "pctile_5y": 17.8,
-   "pctile_all": 17.8,
-   "ma20": 85674.0,
-   "ma60": 97276.0,
-   "ma5": 85252.0,
-   "ma10": 85022.0,
-   "recent_high_20": 91500.0,
-   "recent_low_20": 81520.0,
-   "above_ma20": true,
-   "above_ma60": false,
-   "mom_10d": 3.9,
-   "mom_20d": -2.5,
-   "mom_60d": -30.9,
-   "mom_250d": -4.8,
-   "ytd": -31.4,
-   "vol20": 41.5,
-   "vol_ratio": 0.69,
-   "vol_state": "压缩",
-   "vol_pctile": 53.7,
-   "rv_hist": [
-    {
-     "date": "2026-03-02",
-     "rv": 105.6
-    },
-    {
-     "date": "2026-03-09",
-     "rv": 96.1
-    },
-    {
-     "date": "2026-03-16",
-     "rv": 72.3
-    },
-    {
-     "date": "2026-03-23",
-     "rv": 70.0
-    },
-    {
-     "date": "2026-03-30",
-     "rv": 69.5
-    },
-    {
-     "date": "2026-04-07",
-     "rv": 60.2
-    },
-    {
-     "date": "2026-04-14",
-     "rv": 59.2
-    },
-    {
-     "date": "2026-04-21",
-     "rv": 55.1
-    },
-    {
-     "date": "2026-04-28",
-     "rv": 47.3
-    },
-    {
-     "date": "2026-05-08",
-     "rv": 40.0
-    },
-    {
-     "date": "2026-05-15",
-     "rv": 41.3
-    },
-    {
-     "date": "2026-05-22",
-     "rv": 43.9
-    },
-    {
-     "date": "2026-05-29",
-     "rv": 47.1
-    },
-    {
-     "date": "2026-06-05",
-     "rv": 44.1
-    },
-    {
-     "date": "2026-06-12",
-     "rv": 43.0
-    },
-    {
-     "date": "2026-06-22",
-     "rv": 42.7
-    },
-    {
-     "date": "2026-06-29",
-     "rv": 50.0
-    },
-    {
-     "date": "2026-07-06",
-     "rv": 52.7
-    },
-    {
-     "date": "2026-07-13",
-     "rv": 50.8
-    },
-    {
-     "date": "2026-07-20",
-     "rv": 48.5
-    },
-    {
-     "date": "2026-07-27",
-     "rv": 38.6
-    },
-    {
-     "date": "2026-08-03",
-     "rv": 34.5
-    },
-    {
-     "date": "2026-08-10",
-     "rv": 38.5
-    },
-    {
-     "date": "2026-08-17",
-     "rv": 35.8
-    },
-    {
-     "date": "2026-08-24",
-     "rv": 39.3
-    },
-    {
-     "date": "2026-08-31",
-     "rv": 40.0
-    },
-    {
-     "date": "2026-09-07",
-     "rv": 44.2
-    },
-    {
-     "date": "2026-09-14",
-     "rv": 44.5
-    },
-    {
-     "date": "2026-09-21",
-     "rv": 47.7
-    },
-    {
-     "date": "2026-09-29",
-     "rv": 42.5
-    },
-    {
-     "date": "2026-10-13",
-     "rv": 53.1
-    },
-    {
-     "date": "2026-10-20",
-     "rv": 57.8
-    },
-    {
-     "date": "2026-10-27",
-     "rv": 57.1
-    },
-    {
-     "date": "2026-11-03",
-     "rv": 59.2
-    },
-    {
-     "date": "2026-11-10",
-     "rv": 57.2
-    },
-    {
-     "date": "2026-11-17",
-     "rv": 57.3
-    },
-    {
-     "date": "2026-11-24",
-     "rv": 51.2
-    },
-    {
-     "date": "2026-12-01",
-     "rv": 51.7
-    },
-    {
-     "date": "2026-12-08",
-     "rv": 44.9
-    },
-    {
-     "date": "2026-12-15",
-     "rv": 37.7
-    }
-   ],
-   "volume_ratio": 1.24,
-   "vol_5_20": 0.79,
-   "hold_chg_5": -4.7,
-   "hold_chg_20": -9.8,
-   "flow_quad": "空头回补",
-   "last_rollover": "2025-11-26",
-   "rollover_recent": false,
-   "ar1": 0.974,
-   "ar1_pct": 70.1,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.067,
-   "slow_phase": "蓄势",
-   "skew": -0.35,
-   "skew_label": "对称",
-   "ar1_hist": [
-    0.961,
-    0.926,
-    0.829,
-    0.707,
-    0.828,
-    0.934,
-    0.949,
-    0.94,
-    0.935,
-    0.935,
-    0.959,
-    0.95,
-    0.918,
-    0.872,
-    0.927,
-    0.953,
-    0.98,
-    0.988,
-    0.988,
-    0.983
-   ],
-   "term_spread_pct": -1.31,
-   "term_structure": "Contango",
-   "main_contract": "LC2705",
-   "second_contract": "LC2701",
-   "intraday_vol_state": "缩量",
-   "intraday_price_state": "企稳",
-   "iv_atm": 43.69,
-   "iv_prev": 63.89,
-   "iv_delta": -20.2,
-   "iv_series": [
-    43.69,
-    42.27,
-    42.45,
-    42.7,
-    40.1,
-    41.8,
-    43.34,
-    46.07,
-    50.85,
-    57.19,
-    60.65,
-    63.42,
-    66.72,
-    61.27,
-    63.89
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 43.69
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 42.27
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 42.45
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 42.7
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 40.1
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 41.8
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 43.34
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 46.07
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 50.85
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 57.19
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 60.65
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 63.42
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 66.72
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 61.27
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 63.89
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "SI0",
    "name": "工业硅",
    "sector": "新能源",
-   "latest": 8415.0,
-   "date": "2026-12-16",
-   "n_days": 965,
-   "pctile_3y": 18.1,
-   "pctile_5y": 11.6,
-   "pctile_all": 11.6,
-   "ma20": 8394.75,
-   "ma60": 8525.416666666666,
-   "ma5": 8326.0,
-   "ma10": 8370.0,
-   "recent_high_20": 8575.0,
-   "recent_low_20": 8220.0,
-   "above_ma20": true,
-   "above_ma60": false,
-   "mom_10d": -1.4,
-   "mom_20d": -2.0,
-   "mom_60d": -0.4,
-   "mom_250d": -5.6,
-   "ytd": -3.6,
-   "vol20": 19.4,
-   "vol_ratio": 1.04,
-   "vol_state": "正常",
-   "vol_pctile": 42.1,
-   "rv_hist": [
-    {
-     "date": "2026-03-03",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-03-10",
-     "rv": 20.8
-    },
-    {
-     "date": "2026-03-17",
-     "rv": 18.4
-    },
-    {
-     "date": "2026-03-24",
-     "rv": 21.8
-    },
-    {
-     "date": "2026-03-31",
-     "rv": 23.5
-    },
-    {
-     "date": "2026-04-08",
-     "rv": 18.0
-    },
-    {
-     "date": "2026-04-15",
-     "rv": 19.2
-    },
-    {
-     "date": "2026-04-22",
-     "rv": 15.1
-    },
-    {
-     "date": "2026-04-29",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-05-11",
-     "rv": 11.7
-    },
-    {
-     "date": "2026-05-18",
-     "rv": 19.2
-    },
-    {
-     "date": "2026-05-25",
-     "rv": 19.4
-    },
-    {
-     "date": "2026-06-01",
-     "rv": 20.0
-    },
-    {
-     "date": "2026-06-08",
-     "rv": 17.8
-    },
-    {
-     "date": "2026-06-15",
-     "rv": 16.6
-    },
-    {
-     "date": "2026-06-23",
-     "rv": 16.1
-    },
-    {
-     "date": "2026-06-30",
-     "rv": 15.1
-    },
-    {
-     "date": "2026-07-07",
-     "rv": 14.9
-    },
-    {
-     "date": "2026-07-14",
-     "rv": 13.7
-    },
-    {
-     "date": "2026-07-21",
-     "rv": 14.6
-    },
-    {
-     "date": "2026-07-28",
-     "rv": 14.7
-    },
-    {
-     "date": "2026-08-04",
-     "rv": 16.3
-    },
-    {
-     "date": "2026-08-11",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-08-18",
-     "rv": 13.9
-    },
-    {
-     "date": "2026-08-25",
-     "rv": 13.6
-    },
-    {
-     "date": "2026-09-01",
-     "rv": 12.7
-    },
-    {
-     "date": "2026-09-08",
-     "rv": 16.1
-    },
-    {
-     "date": "2026-09-15",
-     "rv": 16.3
-    },
-    {
-     "date": "2026-09-22",
-     "rv": 15.3
-    },
-    {
-     "date": "2026-09-30",
-     "rv": 15.6
-    },
-    {
-     "date": "2026-10-14",
-     "rv": 12.7
-    },
-    {
-     "date": "2026-10-21",
-     "rv": 23.2
-    },
-    {
-     "date": "2026-10-28",
-     "rv": 23.3
-    },
-    {
-     "date": "2026-11-04",
-     "rv": 23.6
-    },
-    {
-     "date": "2026-11-11",
-     "rv": 23.2
-    },
-    {
-     "date": "2026-11-18",
-     "rv": 10.0
-    },
-    {
-     "date": "2026-11-25",
-     "rv": 15.5
-    },
-    {
-     "date": "2026-12-02",
-     "rv": 15.9
-    },
-    {
-     "date": "2026-12-09",
-     "rv": 16.5
-    },
-    {
-     "date": "2026-12-16",
-     "rv": 19.4
-    }
-   ],
-   "volume_ratio": 2.23,
-   "vol_5_20": 1.0,
-   "hold_chg_5": 2.7,
-   "hold_chg_20": 60.0,
-   "flow_quad": "多头进攻",
-   "last_rollover": "2026-11-23",
-   "rollover_recent": true,
-   "ar1": 0.771,
-   "ar1_pct": 6.6,
-   "ar1_trend": "回落(惯性减弱)",
-   "ar1_delta": -0.154,
-   "slow_phase": "稳定",
-   "skew": 0.96,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.85,
-    0.799,
-    0.782,
-    0.874,
-    0.866,
-    0.884,
-    0.884,
-    0.882,
-    0.899,
-    0.884,
-    0.906,
-    0.895,
-    0.917,
-    0.934,
-    0.932,
-    0.933,
-    0.845,
-    0.739,
-    0.768,
-    0.746
-   ],
-   "term_spread_pct": -0.06,
-   "term_structure": "平坦",
-   "main_contract": "SI2702",
-   "second_contract": "SI2703",
-   "intraday_vol_state": "放量",
-   "intraday_price_state": "企稳",
-   "iv_atm": 16.64,
-   "iv_prev": 20.12,
-   "iv_delta": -3.48,
-   "iv_series": [
-    16.64,
-    16.35,
-    15.57,
-    15.18,
-    14.88,
-    15.0,
-    15.43,
-    15.72,
-    18.05,
-    19.18,
-    19.3,
-    20.4,
-    21.13,
-    19.11,
-    20.12
-   ],
-   "iv_hist": [
-    {
-     "date": "2026-12-16",
-     "iv": 16.64
-    },
-    {
-     "date": "2026-12-15",
-     "iv": 16.35
-    },
-    {
-     "date": "2026-12-14",
-     "iv": 15.57
-    },
-    {
-     "date": "2026-12-11",
-     "iv": 15.18
-    },
-    {
-     "date": "2026-12-10",
-     "iv": 14.88
-    },
-    {
-     "date": "2026-12-09",
-     "iv": 15.0
-    },
-    {
-     "date": "2026-12-08",
-     "iv": 15.43
-    },
-    {
-     "date": "2026-12-07",
-     "iv": 15.72
-    },
-    {
-     "date": "2026-12-04",
-     "iv": 18.05
-    },
-    {
-     "date": "2026-12-03",
-     "iv": 19.18
-    },
-    {
-     "date": "2026-12-02",
-     "iv": 19.3
-    },
-    {
-     "date": "2026-12-01",
-     "iv": 20.4
-    },
-    {
-     "date": "2026-11-30",
-     "iv": 21.13
-    },
-    {
-     "date": "2026-11-27",
-     "iv": 19.11
-    },
-    {
-     "date": "2026-11-26",
-     "iv": 20.12
-    }
-   ],
-   "iv_source": "交易所官方"
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'st"
   },
   {
    "sym": "sh000300",
    "name": "沪深300",
    "sector": "股票指数",
-   "latest": 3995.203,
-   "date": "2026-12-16",
-   "n_days": 6053,
-   "pctile_3y": 44.0,
-   "pctile_5y": 43.4,
-   "pctile_all": 62.8,
-   "ma20": 4002.8527000000004,
-   "ma60": 4127.750383333334,
-   "ma5": 3998.2966,
-   "ma10": 4006.1007000000004,
-   "recent_high_20": 4114.317,
-   "recent_low_20": 3898.236,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -2.0,
-   "mom_20d": 0.3,
-   "mom_60d": -10.2,
-   "mom_250d": -12.1,
-   "ytd": -15.3,
-   "vol20": 18.6,
-   "vol_ratio": 1.04,
-   "vol_state": "正常",
-   "vol_pctile": 49.1,
-   "rv_hist": [
-    {
-     "date": "2026-02-26",
-     "rv": 14.0
-    },
-    {
-     "date": "2026-03-05",
-     "rv": 16.0
-    },
-    {
-     "date": "2026-03-12",
-     "rv": 13.9
-    },
-    {
-     "date": "2026-03-19",
-     "rv": 13.7
-    },
-    {
-     "date": "2026-03-26",
-     "rv": 18.7
-    },
-    {
-     "date": "2026-04-02",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-04-10",
-     "rv": 23.2
-    },
-    {
-     "date": "2026-04-17",
-     "rv": 22.8
-    },
-    {
-     "date": "2026-04-24",
-     "rv": 17.4
-    },
-    {
-     "date": "2026-05-06",
-     "rv": 16.0
-    },
-    {
-     "date": "2026-05-13",
-     "rv": 10.7
-    },
-    {
-     "date": "2026-05-20",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-05-27",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-06-03",
-     "rv": 16.0
-    },
-    {
-     "date": "2026-06-10",
-     "rv": 18.9
-    },
-    {
-     "date": "2026-06-17",
-     "rv": 20.5
-    },
-    {
-     "date": "2026-06-25",
-     "rv": 23.2
-    },
-    {
-     "date": "2026-07-02",
-     "rv": 27.7
-    },
-    {
-     "date": "2026-07-09",
-     "rv": 26.6
-    },
-    {
-     "date": "2026-07-16",
-     "rv": 28.1
-    },
-    {
-     "date": "2026-07-23",
-     "rv": 30.0
-    },
-    {
-     "date": "2026-07-30",
-     "rv": 28.4
-    },
-    {
-     "date": "2026-08-06",
-     "rv": 27.7
-    },
-    {
-     "date": "2026-08-13",
-     "rv": 24.6
-    },
-    {
-     "date": "2026-08-20",
-     "rv": 20.5
-    },
-    {
-     "date": "2026-08-27",
-     "rv": 16.8
-    },
-    {
-     "date": "2026-09-03",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-09-10",
-     "rv": 15.2
-    },
-    {
-     "date": "2026-09-17",
-     "rv": 10.5
-    },
-    {
-     "date": "2026-09-24",
-     "rv": 11.3
-    },
-    {
-     "date": "2026-10-09",
-     "rv": 13.1
-    },
-    {
-     "date": "2026-10-16",
-     "rv": 13.5
-    },
-    {
-     "date": "2026-10-23",
-     "rv": 16.0
-    },
-    {
-     "date": "2026-10-30",
-     "rv": 15.2
-    },
-    {
-     "date": "2026-11-06",
-     "rv": 17.5
-    },
-    {
-     "date": "2026-11-13",
-     "rv": 17.0
-    },
-    {
-     "date": "2026-11-20",
-     "rv": 14.4
-    },
-    {
-     "date": "2026-11-27",
-     "rv": 20.2
-    },
-    {
-     "date": "2026-12-04",
-     "rv": 18.9
-    },
-    {
-     "date": "2026-12-11",
-     "rv": 18.9
-    }
-   ],
-   "volume_ratio": 0.73,
-   "vol_5_20": 0.93,
-   "hold_chg_5": 4.3,
-   "hold_chg_20": -29.2,
-   "flow_quad": "空头进攻",
-   "hold_src": "IF0(股指期货持仓)",
-   "last_rollover": null,
-   "rollover_recent": false,
-   "ar1": 0.97,
-   "ar1_pct": 80.7,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.108,
-   "slow_phase": "临界逼近",
-   "skew": 1.26,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.867,
-    0.779,
-    0.873,
-    0.861,
-    0.885,
-    0.938,
-    0.95,
-    0.94,
-    0.871,
-    0.678,
-    0.798,
-    0.845,
-    0.846,
-    0.873,
-    0.83,
-    0.939,
-    0.981,
-    0.984,
-    0.983,
-    0.974
-   ],
-   "term_spread_pct": null,
-   "term_structure": null,
-   "main_contract": null,
-   "second_contract": null,
-   "intraday_vol_state": null,
-   "intraday_price_state": null,
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'fi"
   },
   {
    "sym": "sh000016",
    "name": "上证50",
    "sector": "股票指数",
-   "latest": 2777.63,
-   "date": "2026-12-16",
-   "n_days": 5575,
-   "pctile_3y": 60.3,
-   "pctile_5y": 49.6,
-   "pctile_all": 51.5,
-   "ma20": 2803.1375500000004,
-   "ma60": 2796.5158333333334,
-   "ma5": 2794.7205999999996,
-   "ma10": 2809.4892,
-   "recent_high_20": 2850.913,
-   "recent_low_20": 2751.85,
-   "above_ma20": false,
-   "above_ma60": false,
-   "mom_10d": -2.2,
-   "mom_20d": 0.5,
-   "mom_60d": -2.4,
-   "mom_250d": -6.6,
-   "ytd": -10.4,
-   "vol20": 12.8,
-   "vol_ratio": 0.84,
-   "vol_state": "正常",
-   "vol_pctile": 18.2,
-   "rv_hist": [
-    {
-     "date": "2026-03-03",
-     "rv": 15.6
-    },
-    {
-     "date": "2026-03-10",
-     "rv": 12.9
-    },
-    {
-     "date": "2026-03-17",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-03-24",
-     "rv": 15.8
-    },
-    {
-     "date": "2026-03-31",
-     "rv": 16.4
-    },
-    {
-     "date": "2026-04-08",
-     "rv": 20.2
-    },
-    {
-     "date": "2026-04-15",
-     "rv": 20.7
-    },
-    {
-     "date": "2026-04-22",
-     "rv": 15.3
-    },
-    {
-     "date": "2026-04-29",
-     "rv": 14.2
-    },
-    {
-     "date": "2026-05-11",
-     "rv": 10.1
-    },
-    {
-     "date": "2026-05-18",
-     "rv": 12.7
-    },
-    {
-     "date": "2026-05-25",
-     "rv": 13.9
-    },
-    {
-     "date": "2026-06-01",
-     "rv": 14.8
-    },
-    {
-     "date": "2026-06-08",
-     "rv": 13.8
-    },
-    {
-     "date": "2026-06-15",
-     "rv": 15.3
-    },
-    {
-     "date": "2026-06-23",
-     "rv": 20.3
-    },
-    {
-     "date": "2026-06-30",
-     "rv": 23.9
-    },
-    {
-     "date": "2026-07-07",
-     "rv": 25.0
-    },
-    {
-     "date": "2026-07-14",
-     "rv": 26.9
-    },
-    {
-     "date": "2026-07-21",
-     "rv": 28.6
-    },
-    {
-     "date": "2026-07-28",
-     "rv": 25.3
-    },
-    {
-     "date": "2026-08-04",
-     "rv": 23.4
-    },
-    {
-     "date": "2026-08-11",
-     "rv": 21.5
-    },
-    {
-     "date": "2026-08-18",
-     "rv": 12.2
-    },
-    {
-     "date": "2026-08-25",
-     "rv": 12.6
-    },
-    {
-     "date": "2026-09-01",
-     "rv": 12.7
-    },
-    {
-     "date": "2026-09-08",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-09-15",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-09-22",
-     "rv": 9.9
-    },
-    {
-     "date": "2026-09-30",
-     "rv": 10.7
-    },
-    {
-     "date": "2026-10-14",
-     "rv": 11.1
-    },
-    {
-     "date": "2026-10-21",
-     "rv": 10.7
-    },
-    {
-     "date": "2026-10-28",
-     "rv": 10.6
-    },
-    {
-     "date": "2026-11-04",
-     "rv": 11.0
-    },
-    {
-     "date": "2026-11-11",
-     "rv": 10.5
-    },
-    {
-     "date": "2026-11-18",
-     "rv": 10.1
-    },
-    {
-     "date": "2026-11-25",
-     "rv": 9.4
-    },
-    {
-     "date": "2026-12-02",
-     "rv": 12.7
-    },
-    {
-     "date": "2026-12-09",
-     "rv": 12.2
-    },
-    {
-     "date": "2026-12-16",
-     "rv": 12.8
-    }
-   ],
-   "volume_ratio": 0.62,
-   "vol_5_20": 0.89,
-   "hold_chg_5": -4.9,
-   "hold_chg_20": -24.1,
-   "flow_quad": "多头离场",
-   "hold_src": "IH0(股指期货持仓)",
-   "last_rollover": null,
-   "rollover_recent": false,
-   "ar1": 0.874,
-   "ar1_pct": 18.8,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.323,
-   "slow_phase": "稳定",
-   "skew": 1.23,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.876,
-    0.886,
-    0.95,
-    0.951,
-    0.938,
-    0.931,
-    0.891,
-    0.88,
-    0.812,
-    0.735,
-    0.701,
-    0.553,
-    0.583,
-    0.419,
-    0.638,
-    0.843,
-    0.952,
-    0.96,
-    0.961,
-    0.901
-   ],
-   "term_spread_pct": null,
-   "term_structure": null,
-   "main_contract": null,
-   "second_contract": null,
-   "intraday_vol_state": null,
-   "intraday_price_state": null,
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'fi"
   },
   {
    "sym": "sh000905",
    "name": "中证500",
    "sector": "股票指数",
-   "latest": 6562.118,
-   "date": "2026-12-16",
-   "n_days": 5332,
-   "pctile_3y": 46.1,
-   "pctile_5y": 46.1,
-   "pctile_all": 54.1,
-   "ma20": 6364.016,
-   "ma60": 6735.210133333332,
-   "ma5": 6537.941,
-   "ma10": 6507.1542,
-   "recent_high_20": 6594.307,
-   "recent_low_20": 5863.336,
-   "above_ma20": true,
-   "above_ma60": false,
-   "mom_10d": -0.2,
-   "mom_20d": 4.5,
-   "mom_60d": -13.2,
-   "mom_250d": -6.4,
-   "ytd": -14.2,
-   "vol20": 41.4,
-   "vol_ratio": 1.42,
-   "vol_state": "正常",
-   "vol_pctile": 88.8,
-   "rv_hist": [
-    {
-     "date": "2026-02-27",
-     "rv": 26.4
-    },
-    {
-     "date": "2026-03-06",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-03-13",
-     "rv": 22.7
-    },
-    {
-     "date": "2026-03-20",
-     "rv": 24.5
-    },
-    {
-     "date": "2026-03-27",
-     "rv": 29.5
-    },
-    {
-     "date": "2026-04-03",
-     "rv": 27.5
-    },
-    {
-     "date": "2026-04-13",
-     "rv": 32.9
-    },
-    {
-     "date": "2026-04-20",
-     "rv": 30.7
-    },
-    {
-     "date": "2026-04-27",
-     "rv": 24.0
-    },
-    {
-     "date": "2026-05-07",
-     "rv": 22.7
-    },
-    {
-     "date": "2026-05-14",
-     "rv": 21.0
-    },
-    {
-     "date": "2026-05-21",
-     "rv": 23.3
-    },
-    {
-     "date": "2026-05-28",
-     "rv": 24.6
-    },
-    {
-     "date": "2026-06-04",
-     "rv": 22.7
-    },
-    {
-     "date": "2026-06-11",
-     "rv": 24.8
-    },
-    {
-     "date": "2026-06-18",
-     "rv": 27.3
-    },
-    {
-     "date": "2026-06-26",
-     "rv": 30.2
-    },
-    {
-     "date": "2026-07-03",
-     "rv": 33.0
-    },
-    {
-     "date": "2026-07-10",
-     "rv": 31.9
-    },
-    {
-     "date": "2026-07-17",
-     "rv": 38.4
-    },
-    {
-     "date": "2026-07-24",
-     "rv": 41.1
-    },
-    {
-     "date": "2026-07-31",
-     "rv": 43.0
-    },
-    {
-     "date": "2026-08-07",
-     "rv": 44.4
-    },
-    {
-     "date": "2026-08-14",
-     "rv": 34.7
-    },
-    {
-     "date": "2026-08-21",
-     "rv": 33.6
-    },
-    {
-     "date": "2026-08-28",
-     "rv": 28.0
-    },
-    {
-     "date": "2026-09-04",
-     "rv": 25.2
-    },
-    {
-     "date": "2026-09-11",
-     "rv": 25.7
-    },
-    {
-     "date": "2026-09-18",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-09-28",
-     "rv": 20.0
-    },
-    {
-     "date": "2026-10-12",
-     "rv": 21.3
-    },
-    {
-     "date": "2026-10-19",
-     "rv": 22.2
-    },
-    {
-     "date": "2026-10-26",
-     "rv": 23.4
-    },
-    {
-     "date": "2026-11-02",
-     "rv": 29.2
-    },
-    {
-     "date": "2026-11-09",
-     "rv": 34.9
-    },
-    {
-     "date": "2026-11-16",
-     "rv": 35.6
-    },
-    {
-     "date": "2026-11-23",
-     "rv": 36.2
-    },
-    {
-     "date": "2026-11-30",
-     "rv": 45.5
-    },
-    {
-     "date": "2026-12-07",
-     "rv": 42.4
-    },
-    {
-     "date": "2026-12-14",
-     "rv": 41.4
-    }
-   ],
-   "volume_ratio": 0.87,
-   "vol_5_20": 1.01,
-   "hold_chg_5": 1.8,
-   "hold_chg_20": -25.1,
-   "flow_quad": "多头进攻",
-   "hold_src": "IC0(股指期货持仓)",
-   "last_rollover": null,
-   "rollover_recent": false,
-   "ar1": 0.962,
-   "ar1_pct": 71.0,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.068,
-   "slow_phase": "临界逼近",
-   "skew": 0.93,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.979,
-    0.96,
-    0.91,
-    0.905,
-    0.896,
-    0.933,
-    0.94,
-    0.937,
-    0.894,
-    0.835,
-    0.923,
-    0.93,
-    0.924,
-    0.932,
-    0.848,
-    0.908,
-    0.97,
-    0.976,
-    0.975,
-    0.964
-   ],
-   "term_spread_pct": null,
-   "term_structure": null,
-   "main_contract": null,
-   "second_contract": null,
-   "intraday_vol_state": null,
-   "intraday_price_state": null,
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'fi"
   },
   {
    "sym": "sh000852",
    "name": "中证1000",
    "sector": "股票指数",
-   "latest": 6192.537,
-   "date": "2026-12-16",
-   "n_days": 2959,
-   "pctile_3y": 40.7,
-   "pctile_5y": 40.7,
-   "pctile_all": 18.8,
-   "ma20": 6027.010550000001,
-   "ma60": 6560.5702833333335,
-   "ma5": 6177.179,
-   "ma10": 6154.2916,
-   "recent_high_20": 6315.791,
-   "recent_low_20": 5531.838,
-   "above_ma20": true,
-   "above_ma60": false,
-   "mom_10d": -1.4,
-   "mom_20d": 2.3,
-   "mom_60d": -16.7,
-   "mom_250d": -14.6,
-   "ytd": -20.1,
-   "vol20": 48.7,
-   "vol_ratio": 1.6,
-   "vol_state": "放大",
-   "vol_pctile": 94.4,
-   "rv_hist": [
-    {
-     "date": "2026-02-25",
-     "rv": 23.6
-    },
-    {
-     "date": "2026-03-04",
-     "rv": 26.7
-    },
-    {
-     "date": "2026-03-11",
-     "rv": 22.3
-    },
-    {
-     "date": "2026-03-18",
-     "rv": 22.5
-    },
-    {
-     "date": "2026-03-25",
-     "rv": 30.6
-    },
-    {
-     "date": "2026-04-01",
-     "rv": 29.6
-    },
-    {
-     "date": "2026-04-09",
-     "rv": 34.0
-    },
-    {
-     "date": "2026-04-16",
-     "rv": 33.7
-    },
-    {
-     "date": "2026-04-23",
-     "rv": 24.8
-    },
-    {
-     "date": "2026-04-30",
-     "rv": 23.0
-    },
-    {
-     "date": "2026-05-12",
-     "rv": 16.5
-    },
-    {
-     "date": "2026-05-19",
-     "rv": 18.9
-    },
-    {
-     "date": "2026-05-26",
-     "rv": 23.6
-    },
-    {
-     "date": "2026-06-02",
-     "rv": 25.7
-    },
-    {
-     "date": "2026-06-09",
-     "rv": 27.6
-    },
-    {
-     "date": "2026-06-16",
-     "rv": 30.5
-    },
-    {
-     "date": "2026-06-24",
-     "rv": 28.0
-    },
-    {
-     "date": "2026-07-01",
-     "rv": 28.0
-    },
-    {
-     "date": "2026-07-08",
-     "rv": 28.5
-    },
-    {
-     "date": "2026-07-15",
-     "rv": 31.2
-    },
-    {
-     "date": "2026-07-22",
-     "rv": 40.0
-    },
-    {
-     "date": "2026-07-29",
-     "rv": 41.7
-    },
-    {
-     "date": "2026-08-05",
-     "rv": 46.5
-    },
-    {
-     "date": "2026-08-12",
-     "rv": 42.3
-    },
-    {
-     "date": "2026-08-19",
-     "rv": 36.5
-    },
-    {
-     "date": "2026-08-26",
-     "rv": 31.6
-    },
-    {
-     "date": "2026-09-02",
-     "rv": 27.5
-    },
-    {
-     "date": "2026-09-09",
-     "rv": 27.0
-    },
-    {
-     "date": "2026-09-16",
-     "rv": 19.1
-    },
-    {
-     "date": "2026-09-23",
-     "rv": 19.5
-    },
-    {
-     "date": "2026-10-08",
-     "rv": 23.3
-    },
-    {
-     "date": "2026-10-15",
-     "rv": 24.8
-    },
-    {
-     "date": "2026-10-22",
-     "rv": 24.6
-    },
-    {
-     "date": "2026-10-29",
-     "rv": 29.3
-    },
-    {
-     "date": "2026-11-05",
-     "rv": 37.4
-    },
-    {
-     "date": "2026-11-12",
-     "rv": 36.9
-    },
-    {
-     "date": "2026-11-19",
-     "rv": 38.2
-    },
-    {
-     "date": "2026-11-26",
-     "rv": 40.8
-    },
-    {
-     "date": "2026-12-03",
-     "rv": 48.5
-    },
-    {
-     "date": "2026-12-10",
-     "rv": 50.9
-    }
-   ],
-   "volume_ratio": 0.85,
-   "vol_5_20": 0.97,
-   "hold_chg_5": -5.7,
-   "hold_chg_20": -33.8,
-   "flow_quad": "空头回补",
-   "hold_src": "IM0(股指期货持仓)",
-   "last_rollover": null,
-   "rollover_recent": false,
-   "ar1": 0.965,
-   "ar1_pct": 75.9,
-   "ar1_trend": "上升(惯性增强)",
-   "ar1_delta": 0.034,
-   "slow_phase": "相变进行中",
-   "skew": 0.72,
-   "skew_label": "右偏(偏多动能)",
-   "ar1_hist": [
-    0.977,
-    0.965,
-    0.912,
-    0.875,
-    0.885,
-    0.92,
-    0.94,
-    0.938,
-    0.937,
-    0.85,
-    0.931,
-    0.963,
-    0.957,
-    0.958,
-    0.944,
-    0.849,
-    0.929,
-    0.964,
-    0.976,
-    0.973
-   ],
-   "term_spread_pct": null,
-   "term_structure": null,
-   "main_contract": null,
-   "second_contract": null,
-   "intraday_vol_state": null,
-   "intraday_price_state": null,
-   "iv_atm": null,
-   "iv_prev": null,
-   "iv_delta": null,
-   "iv_series": [],
-   "iv_hist": [],
-   "iv_source": null
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'fi"
   }
  ]
 }
