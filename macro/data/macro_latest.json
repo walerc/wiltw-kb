@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "indicators": {
   "us_ism_pmi": {
    "value": 55.4,
@@ -27,7 +27,8 @@
    "region": "CN",
    "driver": "growth",
    "freq": "monthly",
-   "lag": "同步"
+   "lag": "同步",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_yield_curve": {
    "value": 0.18,
@@ -36,7 +37,8 @@
    "region": "US",
    "driver": "growth",
    "freq": "daily",
-   "lag": "领先"
+   "lag": "领先",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_cpi": {
    "value": 3.73,
@@ -90,11 +92,12 @@
    "region": "CN",
    "driver": "liquidity",
    "freq": "monthly",
-   "lag": "领先"
+   "lag": "领先",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_10y": {
-   "value": 4.9,
-   "date": "2026-12-16",
+   "value": 4.99,
+   "date": "2026-12-17",
    "name": "美国10Y国债收益率",
    "region": "US",
    "driver": "liquidity",
@@ -102,8 +105,8 @@
    "lag": "领先"
   },
   "cn_10y": {
-   "value": 1.4908,
-   "date": "2026-12-17",
+   "value": 1.5054,
+   "date": "2026-12-18",
    "name": "中国10Y国债收益率",
    "region": "CN",
    "driver": "liquidity",
@@ -117,11 +120,12 @@
    "region": "US",
    "driver": "liquidity",
    "freq": "daily",
-   "lag": "领先"
+   "lag": "领先",
+   "error": "本次拉取失败，沿用上次值"
   },
   "vix": {
-   "value": 23.77,
-   "date": "2026-12-16",
+   "value": 20.38,
+   "date": "2026-12-17",
    "name": "VIX恐慌指数",
    "region": "US",
    "driver": "risk_appetite",
@@ -129,8 +133,8 @@
    "lag": "同步偏领先"
   },
   "us_hy_oas": {
-   "value": 3.89,
-   "date": "2026-12-16",
+   "value": 3.71,
+   "date": "2026-12-17",
    "name": "美国高收益债OAS利差",
    "region": "US",
    "driver": "risk_appetite",
@@ -138,8 +142,8 @@
    "lag": "领先"
   },
   "cn_margin": {
-   "value": 22006.03499061,
-   "date": "2026-12-16",
+   "value": 22039.68259512,
+   "date": "2026-12-17",
    "name": "A股融资融券余额",
    "region": "CN",
    "driver": "risk_appetite",
@@ -147,8 +151,8 @@
    "lag": "同步"
   },
   "usdcny": {
-   "value": 6.7087,
-   "date": "2026-12-17",
+   "value": 6.706,
+   "date": "2026-12-18",
    "name": "美元兑人民币中间价",
    "region": "CN",
    "driver": "fx",
@@ -166,8 +170,8 @@
    "note": "原ICE DXY停更，改用FRED DTWEXBGS美联储广义贸易加权美元指数(2006=100)，趋势一致但数值基线不同(原DXY~102)"
   },
   "sh_index": {
-   "value": 3616.042,
-   "date": "2026-12-17",
+   "value": 3619.74,
+   "date": "2026-12-18",
    "name": "上证指数",
    "region": "CN",
    "driver": "asset",
@@ -175,8 +179,8 @@
    "lag": "同步"
   },
   "sp500": {
-   "value": 6974.0801,
-   "date": "2026-12-16",
+   "value": 7196.6001,
+   "date": "2026-12-17",
    "name": "标普500",
    "region": "US",
    "driver": "asset",
@@ -184,8 +188,8 @@
    "lag": "同步"
   },
   "nanhua": {
-   "value": 2039.27,
-   "date": "2026-12-17",
+   "value": 2033.83,
+   "date": "2026-12-18",
    "name": "南华商品指数",
    "region": "CN",
    "driver": "asset",
@@ -200,11 +204,12 @@
    "driver": "asset",
    "freq": "monthly",
    "lag": "同步",
-   "note": "原RJ/CRB(Thomson Reuters)停更，改用世界银行所有商品价格指数(2016=100)，趋势一致数值基线不同"
+   "note": "原RJ/CRB(Thomson Reuters)停更，改用世界银行所有商品价格指数(2016=100)，趋势一致数值基线不同",
+   "error": "本次拉取失败，沿用上次值"
   },
   "gold": {
-   "value": 3694.65,
-   "date": "2026-12-17",
+   "value": 3658.02,
+   "date": "2026-12-18",
    "name": "伦敦现货黄金",
    "region": "Global",
    "driver": "asset",
@@ -228,7 +233,8 @@
    "region": "CN",
    "driver": "asset",
    "freq": "daily",
-   "lag": "同步"
+   "lag": "同步",
+   "error": "本次拉取失败，沿用上次值"
   },
   "cn_inventory": {
    "value": 12.0,
@@ -237,11 +243,12 @@
    "region": "CN",
    "driver": "cycle",
    "freq": "monthly",
-   "lag": "滞后"
+   "lag": "滞后",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_sofr": {
-   "value": 4.18,
-   "date": "2026-12-16",
+   "value": 4.17,
+   "date": "2026-12-17",
    "name": "美国SOFR利率",
    "region": "US",
    "driver": "liquidity_stress",
@@ -255,7 +262,8 @@
    "region": "US",
    "driver": "liquidity_stress",
    "freq": "daily",
-   "lag": "领先"
+   "lag": "领先",
+   "error": "本次拉取失败，沿用上次值"
   },
   "eu_pmi": {
    "value": 50.6,
@@ -274,7 +282,8 @@
    "region": "EU",
    "driver": "inflation",
    "freq": "monthly",
-   "lag": "滞后"
+   "lag": "滞后",
+   "error": "本次拉取失败，沿用上次值"
   },
   "eur_usd": {
    "value": 1.079,
@@ -283,7 +292,8 @@
    "region": "EU",
    "driver": "fx",
    "freq": "daily",
-   "lag": "同步"
+   "lag": "同步",
+   "error": "本次拉取失败，沿用上次值"
   },
   "de_10y": {
    "value": 3.2955,
@@ -311,7 +321,8 @@
    "region": "JP",
    "driver": "fx",
    "freq": "daily",
-   "lag": "同步"
+   "lag": "同步",
+   "error": "本次拉取失败，沿用上次值"
   },
   "jp_10y": {
    "value": 2.64,
@@ -323,8 +334,8 @@
    "lag": "领先"
   },
   "us_on_rrp": {
-   "value": 19.502,
-   "date": "2026-12-17",
+   "value": 0.468,
+   "date": "2026-12-18",
    "name": "美国隔夜逆回购利率(ON RRP)",
    "region": "US",
    "driver": "liquidity_stress",
@@ -333,7 +344,7 @@
   },
   "us_ffr_cap": {
    "value": 4.25,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "name": "美国联邦基金目标利率上限",
    "region": "US",
    "driver": "liquidity_stress",
