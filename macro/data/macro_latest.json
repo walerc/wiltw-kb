@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "indicators": {
   "us_ism_pmi": {
    "value": 55.4,
@@ -96,8 +96,8 @@
    "error": "本次拉取失败，沿用上次值"
   },
   "us_10y": {
-   "value": 4.99,
-   "date": "2026-12-17",
+   "value": 4.98,
+   "date": "2026-12-18",
    "name": "美国10Y国债收益率",
    "region": "US",
    "driver": "liquidity",
@@ -167,7 +167,8 @@
    "driver": "fx",
    "freq": "daily",
    "lag": "同步",
-   "note": "原ICE DXY停更，改用FRED DTWEXBGS美联储广义贸易加权美元指数(2006=100)，趋势一致但数值基线不同(原DXY~102)"
+   "note": "原ICE DXY停更，改用FRED DTWEXBGS美联储广义贸易加权美元指数(2006=100)，趋势一致但数值基线不同(原DXY~102)",
+   "error": "本次拉取失败，沿用上次值"
   },
   "sh_index": {
    "value": 3619.74,
@@ -179,8 +180,8 @@
    "lag": "同步"
   },
   "sp500": {
-   "value": 7196.6001,
-   "date": "2026-12-17",
+   "value": 7301.3301,
+   "date": "2026-12-18",
    "name": "标普500",
    "region": "US",
    "driver": "asset",
@@ -253,17 +254,17 @@
    "region": "US",
    "driver": "liquidity_stress",
    "freq": "daily",
-   "lag": "领先"
+   "lag": "领先",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_effr": {
    "value": 4.14,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "name": "美国有效联邦基金利率(EFFR)",
    "region": "US",
    "driver": "liquidity_stress",
    "freq": "daily",
-   "lag": "领先",
-   "error": "本次拉取失败，沿用上次值"
+   "lag": "领先"
   },
   "eu_pmi": {
    "value": 50.6,
@@ -340,11 +341,12 @@
    "region": "US",
    "driver": "liquidity_stress",
    "freq": "daily",
-   "lag": "领先"
+   "lag": "领先",
+   "error": "本次拉取失败，沿用上次值"
   },
   "us_ffr_cap": {
    "value": 4.25,
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "name": "美国联邦基金目标利率上限",
    "region": "US",
    "driver": "liquidity_stress",
