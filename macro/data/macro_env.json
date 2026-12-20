@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "drivers": {
   "growth": {
    "us_ism": 55.4,
@@ -57,7 +57,7 @@
    "score": -1,
    "radar": 25,
    "direction": "利空",
-   "trajectory": "VIX 20.38 ↓ 利差 3.71 ↑",
+   "trajectory": " 利差 3.71 ↑",
    "trend": "恶化"
   }
  },
@@ -74,9 +74,9 @@
   ]
  },
  "trade": {
-  "trade_balance": 7910.310288,
+  "trade_balance": 7909.209853,
   "cn_pmi": 49.4,
-  "divergence": "衰退式顺差：贸易顺差7910亿元但PMI 49.4收缩 = 内需疲弱(进口萎缩)主导的被动顺差，外需链商品正向、内需链商品负向",
+  "divergence": "衰退式顺差：贸易顺差7909亿元但PMI 49.4收缩 = 内需疲弱(进口萎缩)主导的被动顺差，外需链商品正向、内需链商品负向",
   "structure": "外需强内需弱",
   "signals": [
    "⚠️衰退式顺差(顺差大+PMI弱)"
@@ -88,20 +88,14 @@
     "type": "risk",
     "signal": "高收益债利差3月走阔 0.91pp",
     "level": "风险偏好恶化"
-   },
-   {
-    "type": "risk",
-    "signal": "VIX 3月上行 4.7 点",
-    "level": "恐慌升温前兆"
    }
   ],
   "lead_signals": [
-   "信用利差走阔",
-   "VIX上行"
+   "信用利差走阔"
   ],
-  "n_lead": 2,
-  "phase_warning": true,
-  "phase_level": "相变预警"
+  "n_lead": 1,
+  "phase_warning": false,
+  "phase_level": "单信号提示"
  },
  "regime": {
   "quadrant": "过热",
@@ -128,7 +122,9 @@
    "ppi": 5.3,
    "phase": "主动补库存",
    "asset": "需求+补库双驱动",
-   "direction": "利多商品"
+   "direction": "利多商品",
+   "trajectory": "库存 12.0 ↑ PPI 5.3",
+   "trend": "补库加速"
   },
   "monthly": {
    "note": "月度景气=四驱动状态机，见 drivers/regime"
@@ -177,5 +173,5 @@
    "note": "利差倒挂3.47%(资本流出压力) vs 人民币实际升值 = 经常账户顺差/结汇主导，资本流出压力被对冲。美元强(美加息)+欧日通胀回升→全球流动性边际收紧；中国独自宽松，中美利差倒挂。核心风险：日元套息逆转(日本继续加息+美降息预期收窄利差)。"
   }
  },
- "summary": "growth[扩张(偏顺风)]；inflation[再通胀(利多商品)]；liquidity[中性]；risk_appetite[risk-off 前兆(边际恶化)]；⚠️ 相变预警触发"
+ "summary": "growth[扩张(偏顺风)]；inflation[再通胀(利多商品)]；liquidity[中性]；risk_appetite[risk-off 前兆(边际恶化)]"
 }
