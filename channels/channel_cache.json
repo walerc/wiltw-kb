@@ -9512,5 +9512,911 @@
         }
       }
     }
+  },
+  "000001": {
+    "_close": 3603.057,
+    "_date": "2026-12-22",
+    "short": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 20,
+      "n_bars": 20,
+      "slope_per_day": 2.729,
+      "r_squared": 0.095,
+      "se": 51.16,
+      "current": {
+        "close": 3603.06,
+        "center": 3642.95,
+        "upper": 3719.69,
+        "lower": 3566.21,
+        "width_pct": 4.2,
+        "position_pct": 24.0,
+        "zone": "下1/3 (接近下轨，加仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 3645.68,
+          "upper": 3722.42,
+          "lower": 3568.94
+        },
+        "D+3": {
+          "center": 3651.14,
+          "upper": 3727.88,
+          "lower": 3574.4
+        },
+        "D+5(≈W+1)": {
+          "center": 3656.6,
+          "upper": 3733.33,
+          "lower": 3579.86
+        },
+        "D+10(≈W+2)": {
+          "center": 3670.24,
+          "upper": 3746.98,
+          "lower": 3593.5
+        },
+        "D+20(≈W+4)": {
+          "center": 3697.53,
+          "upper": 3774.27,
+          "lower": 3620.79
+        },
+        "D+40(≈2M)": {
+          "center": 3752.11,
+          "upper": 3828.85,
+          "lower": 3675.37
+        }
+      }
+    },
+    "medium": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 60,
+      "n_bars": 60,
+      "slope_per_day": -4.2182,
+      "r_squared": 0.557,
+      "se": 66.23,
+      "current": {
+        "close": 3603.06,
+        "center": 3548.47,
+        "upper": 3647.81,
+        "lower": 3449.13,
+        "width_pct": 5.6,
+        "position_pct": 77.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 3544.26,
+          "upper": 3643.59,
+          "lower": 3444.92
+        },
+        "D+3": {
+          "center": 3535.82,
+          "upper": 3635.16,
+          "lower": 3436.48
+        },
+        "D+5(≈W+1)": {
+          "center": 3527.38,
+          "upper": 3626.72,
+          "lower": 3428.04
+        },
+        "D+10(≈W+2)": {
+          "center": 3506.29,
+          "upper": 3605.63,
+          "lower": 3406.95
+        },
+        "D+20(≈W+4)": {
+          "center": 3464.11,
+          "upper": 3563.45,
+          "lower": 3364.77
+        },
+        "D+40(≈2M)": {
+          "center": 3379.75,
+          "upper": 3479.09,
+          "lower": 3280.41
+        }
+      }
+    },
+    "long": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 150,
+      "n_bars": 150,
+      "slope_per_day": -3.7538,
+      "r_squared": 0.83,
+      "se": 74.11,
+      "current": {
+        "close": 3603.06,
+        "center": 3574.6,
+        "upper": 3685.76,
+        "lower": 3463.44,
+        "width_pct": 6.2,
+        "position_pct": 63.0,
+        "zone": "中1/3 (通道中枢，观望区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 3570.85,
+          "upper": 3682.01,
+          "lower": 3459.69
+        },
+        "D+3": {
+          "center": 3563.34,
+          "upper": 3674.5,
+          "lower": 3452.18
+        },
+        "D+5(≈W+1)": {
+          "center": 3555.84,
+          "upper": 3666.99,
+          "lower": 3444.68
+        },
+        "D+10(≈W+2)": {
+          "center": 3537.07,
+          "upper": 3648.23,
+          "lower": 3425.91
+        },
+        "D+20(≈W+4)": {
+          "center": 3499.53,
+          "upper": 3610.69,
+          "lower": 3388.37
+        },
+        "D+40(≈2M)": {
+          "center": 3424.45,
+          "upper": 3535.61,
+          "lower": 3313.29
+        }
+      }
+    }
+  },
+  "399106": {
+    "_close": 2065.296,
+    "_date": "2026-12-21",
+    "short": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 20,
+      "n_bars": 20,
+      "slope_per_day": 4.1788,
+      "r_squared": 0.197,
+      "se": 51.23,
+      "current": {
+        "close": 2065.3,
+        "center": 2070.54,
+        "upper": 2147.38,
+        "lower": 1993.7,
+        "width_pct": 7.4,
+        "position_pct": 47.0,
+        "zone": "中1/3 (通道中枢，观望区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 2074.72,
+          "upper": 2151.56,
+          "lower": 1997.88
+        },
+        "D+3": {
+          "center": 2083.08,
+          "upper": 2159.92,
+          "lower": 2006.24
+        },
+        "D+5(≈W+1)": {
+          "center": 2091.43,
+          "upper": 2168.27,
+          "lower": 2014.59
+        },
+        "D+10(≈W+2)": {
+          "center": 2112.33,
+          "upper": 2189.17,
+          "lower": 2035.49
+        },
+        "D+20(≈W+4)": {
+          "center": 2154.12,
+          "upper": 2230.96,
+          "lower": 2077.28
+        },
+        "D+40(≈2M)": {
+          "center": 2237.69,
+          "upper": 2314.53,
+          "lower": 2160.85
+        }
+      }
+    },
+    "medium": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 60,
+      "n_bars": 60,
+      "slope_per_day": -7.6154,
+      "r_squared": 0.71,
+      "se": 85.72,
+      "current": {
+        "close": 2065.3,
+        "center": 1927.75,
+        "upper": 2056.33,
+        "lower": 1799.17,
+        "width_pct": 13.3,
+        "position_pct": 103.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 1920.14,
+          "upper": 2048.72,
+          "lower": 1791.56
+        },
+        "D+3": {
+          "center": 1904.91,
+          "upper": 2033.49,
+          "lower": 1776.33
+        },
+        "D+5(≈W+1)": {
+          "center": 1889.68,
+          "upper": 2018.26,
+          "lower": 1761.1
+        },
+        "D+10(≈W+2)": {
+          "center": 1851.6,
+          "upper": 1980.18,
+          "lower": 1723.02
+        },
+        "D+20(≈W+4)": {
+          "center": 1775.45,
+          "upper": 1904.03,
+          "lower": 1646.87
+        },
+        "D+40(≈2M)": {
+          "center": 1623.14,
+          "upper": 1751.72,
+          "lower": 1494.56
+        }
+      }
+    },
+    "long": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 150,
+      "n_bars": 150,
+      "slope_per_day": -6.2288,
+      "r_squared": 0.892,
+      "se": 94.38,
+      "current": {
+        "close": 2065.3,
+        "center": 1981.32,
+        "upper": 2122.89,
+        "lower": 1839.76,
+        "width_pct": 14.3,
+        "position_pct": 80.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 1975.09,
+          "upper": 2116.66,
+          "lower": 1833.53
+        },
+        "D+3": {
+          "center": 1962.64,
+          "upper": 2104.2,
+          "lower": 1821.07
+        },
+        "D+5(≈W+1)": {
+          "center": 1950.18,
+          "upper": 2091.74,
+          "lower": 1808.61
+        },
+        "D+10(≈W+2)": {
+          "center": 1919.03,
+          "upper": 2060.6,
+          "lower": 1777.47
+        },
+        "D+20(≈W+4)": {
+          "center": 1856.75,
+          "upper": 1998.31,
+          "lower": 1715.18
+        },
+        "D+40(≈2M)": {
+          "center": 1732.17,
+          "upper": 1873.73,
+          "lower": 1590.61
+        }
+      }
+    }
+  },
+  "000300": {
+    "_close": 3956.549,
+    "_date": "2026-12-22",
+    "short": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 20,
+      "n_bars": 20,
+      "slope_per_day": -1.7032,
+      "r_squared": 0.035,
+      "se": 54.63,
+      "current": {
+        "close": 3956.55,
+        "center": 3989.96,
+        "upper": 4071.9,
+        "lower": 3908.02,
+        "width_pct": 4.1,
+        "position_pct": 30.0,
+        "zone": "下1/3 (接近下轨，加仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 3988.26,
+          "upper": 4070.2,
+          "lower": 3906.31
+        },
+        "D+3": {
+          "center": 3984.85,
+          "upper": 4066.79,
+          "lower": 3902.91
+        },
+        "D+5(≈W+1)": {
+          "center": 3981.44,
+          "upper": 4063.39,
+          "lower": 3899.5
+        },
+        "D+10(≈W+2)": {
+          "center": 3972.93,
+          "upper": 4054.87,
+          "lower": 3890.98
+        },
+        "D+20(≈W+4)": {
+          "center": 3955.89,
+          "upper": 4037.84,
+          "lower": 3873.95
+        },
+        "D+40(≈2M)": {
+          "center": 3921.83,
+          "upper": 4003.77,
+          "lower": 3839.89
+        }
+      }
+    },
+    "medium": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 60,
+      "n_bars": 60,
+      "slope_per_day": -6.5947,
+      "r_squared": 0.621,
+      "se": 90.84,
+      "current": {
+        "close": 3956.55,
+        "center": 3898.87,
+        "upper": 4035.13,
+        "lower": 3762.61,
+        "width_pct": 7.0,
+        "position_pct": 71.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 3892.28,
+          "upper": 4028.53,
+          "lower": 3756.02
+        },
+        "D+3": {
+          "center": 3879.09,
+          "upper": 4015.34,
+          "lower": 3742.83
+        },
+        "D+5(≈W+1)": {
+          "center": 3865.9,
+          "upper": 4002.15,
+          "lower": 3729.64
+        },
+        "D+10(≈W+2)": {
+          "center": 3832.92,
+          "upper": 3969.18,
+          "lower": 3696.67
+        },
+        "D+20(≈W+4)": {
+          "center": 3766.98,
+          "upper": 3903.23,
+          "lower": 3630.72
+        },
+        "D+40(≈2M)": {
+          "center": 3635.08,
+          "upper": 3771.34,
+          "lower": 3498.83
+        }
+      }
+    },
+    "long": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 150,
+      "n_bars": 150,
+      "slope_per_day": -7.5441,
+      "r_squared": 0.906,
+      "se": 105.86,
+      "current": {
+        "close": 3956.55,
+        "center": 3910.14,
+        "upper": 4068.93,
+        "lower": 3751.35,
+        "width_pct": 8.1,
+        "position_pct": 65.0,
+        "zone": "中1/3 (通道中枢，观望区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 3902.6,
+          "upper": 4061.39,
+          "lower": 3743.8
+        },
+        "D+3": {
+          "center": 3887.51,
+          "upper": 4046.3,
+          "lower": 3728.72
+        },
+        "D+5(≈W+1)": {
+          "center": 3872.42,
+          "upper": 4031.21,
+          "lower": 3713.63
+        },
+        "D+10(≈W+2)": {
+          "center": 3834.7,
+          "upper": 3993.49,
+          "lower": 3675.91
+        },
+        "D+20(≈W+4)": {
+          "center": 3759.26,
+          "upper": 3918.05,
+          "lower": 3600.47
+        },
+        "D+40(≈2M)": {
+          "center": 3608.38,
+          "upper": 3767.17,
+          "lower": 3449.58
+        }
+      }
+    }
+  },
+  "000016": {
+    "_close": 2765.178,
+    "_date": "2026-12-22",
+    "short": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 20,
+      "n_bars": 20,
+      "slope_per_day": -2.2269,
+      "r_squared": 0.17,
+      "se": 29.88,
+      "current": {
+        "close": 2765.18,
+        "center": 2781.49,
+        "upper": 2826.32,
+        "lower": 2736.67,
+        "width_pct": 3.2,
+        "position_pct": 32.0,
+        "zone": "下1/3 (接近下轨，加仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 2779.27,
+          "upper": 2824.09,
+          "lower": 2734.44
+        },
+        "D+3": {
+          "center": 2774.81,
+          "upper": 2819.64,
+          "lower": 2729.99
+        },
+        "D+5(≈W+1)": {
+          "center": 2770.36,
+          "upper": 2815.18,
+          "lower": 2725.53
+        },
+        "D+10(≈W+2)": {
+          "center": 2759.22,
+          "upper": 2804.05,
+          "lower": 2714.4
+        },
+        "D+20(≈W+4)": {
+          "center": 2736.95,
+          "upper": 2781.78,
+          "lower": 2692.13
+        },
+        "D+40(≈2M)": {
+          "center": 2692.42,
+          "upper": 2737.24,
+          "lower": 2647.59
+        }
+      }
+    },
+    "medium": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 60,
+      "n_bars": 60,
+      "slope_per_day": -0.1538,
+      "r_squared": 0.006,
+      "se": 35.1,
+      "current": {
+        "close": 2765.18,
+        "center": 2785.8,
+        "upper": 2838.45,
+        "lower": 2733.14,
+        "width_pct": 3.8,
+        "position_pct": 30.0,
+        "zone": "下1/3 (接近下轨，加仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 2785.65,
+          "upper": 2838.3,
+          "lower": 2732.99
+        },
+        "D+3": {
+          "center": 2785.34,
+          "upper": 2837.99,
+          "lower": 2732.68
+        },
+        "D+5(≈W+1)": {
+          "center": 2785.03,
+          "upper": 2837.69,
+          "lower": 2732.38
+        },
+        "D+10(≈W+2)": {
+          "center": 2784.26,
+          "upper": 2836.92,
+          "lower": 2731.61
+        },
+        "D+20(≈W+4)": {
+          "center": 2782.72,
+          "upper": 2835.38,
+          "lower": 2730.07
+        },
+        "D+40(≈2M)": {
+          "center": 2779.65,
+          "upper": 2832.3,
+          "lower": 2726.99
+        }
+      }
+    },
+    "long": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 150,
+      "n_bars": 150,
+      "slope_per_day": -1.3379,
+      "r_squared": 0.612,
+      "se": 46.43,
+      "current": {
+        "close": 2765.18,
+        "center": 2768.57,
+        "upper": 2838.22,
+        "lower": 2698.93,
+        "width_pct": 5.0,
+        "position_pct": 48.0,
+        "zone": "中1/3 (通道中枢，观望区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 2767.23,
+          "upper": 2836.88,
+          "lower": 2697.59
+        },
+        "D+3": {
+          "center": 2764.56,
+          "upper": 2834.2,
+          "lower": 2694.91
+        },
+        "D+5(≈W+1)": {
+          "center": 2761.88,
+          "upper": 2831.53,
+          "lower": 2692.24
+        },
+        "D+10(≈W+2)": {
+          "center": 2755.19,
+          "upper": 2824.84,
+          "lower": 2685.55
+        },
+        "D+20(≈W+4)": {
+          "center": 2741.81,
+          "upper": 2811.46,
+          "lower": 2672.17
+        },
+        "D+40(≈2M)": {
+          "center": 2715.06,
+          "upper": 2784.7,
+          "lower": 2645.41
+        }
+      }
+    }
+  },
+  "000905": {
+    "_close": 6485.177,
+    "_date": "2026-12-22",
+    "short": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 20,
+      "n_bars": 20,
+      "slope_per_day": 19.8186,
+      "r_squared": 0.321,
+      "se": 175.06,
+      "current": {
+        "close": 6485.18,
+        "center": 6630.87,
+        "upper": 6893.46,
+        "lower": 6368.28,
+        "width_pct": 7.9,
+        "position_pct": 22.0,
+        "zone": "下1/3 (接近下轨，加仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 6650.69,
+          "upper": 6913.28,
+          "lower": 6388.1
+        },
+        "D+3": {
+          "center": 6690.33,
+          "upper": 6952.92,
+          "lower": 6427.74
+        },
+        "D+5(≈W+1)": {
+          "center": 6729.97,
+          "upper": 6992.55,
+          "lower": 6467.38
+        },
+        "D+10(≈W+2)": {
+          "center": 6829.06,
+          "upper": 7091.65,
+          "lower": 6566.47
+        },
+        "D+20(≈W+4)": {
+          "center": 7027.24,
+          "upper": 7289.83,
+          "lower": 6764.65
+        },
+        "D+40(≈2M)": {
+          "center": 7423.62,
+          "upper": 7686.21,
+          "lower": 7161.03
+        }
+      }
+    },
+    "medium": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 60,
+      "n_bars": 60,
+      "slope_per_day": -16.8962,
+      "r_squared": 0.492,
+      "se": 302.28,
+      "current": {
+        "close": 6485.18,
+        "center": 6154.81,
+        "upper": 6608.24,
+        "lower": 5701.39,
+        "width_pct": 14.7,
+        "position_pct": 86.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 6137.92,
+          "upper": 6591.34,
+          "lower": 5684.5
+        },
+        "D+3": {
+          "center": 6104.13,
+          "upper": 6557.55,
+          "lower": 5650.7
+        },
+        "D+5(≈W+1)": {
+          "center": 6070.33,
+          "upper": 6523.75,
+          "lower": 5616.91
+        },
+        "D+10(≈W+2)": {
+          "center": 5985.85,
+          "upper": 6439.27,
+          "lower": 5532.43
+        },
+        "D+20(≈W+4)": {
+          "center": 5816.89,
+          "upper": 6270.31,
+          "lower": 5363.47
+        },
+        "D+40(≈2M)": {
+          "center": 5478.97,
+          "upper": 5932.39,
+          "lower": 5025.54
+        }
+      }
+    },
+    "long": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 150,
+      "n_bars": 150,
+      "slope_per_day": -17.6244,
+      "r_squared": 0.839,
+      "se": 337.11,
+      "current": {
+        "close": 6485.18,
+        "center": 6213.61,
+        "upper": 6719.28,
+        "lower": 5707.95,
+        "width_pct": 16.3,
+        "position_pct": 77.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 6195.99,
+          "upper": 6701.66,
+          "lower": 5690.32
+        },
+        "D+3": {
+          "center": 6160.74,
+          "upper": 6666.41,
+          "lower": 5655.07
+        },
+        "D+5(≈W+1)": {
+          "center": 6125.49,
+          "upper": 6631.16,
+          "lower": 5619.83
+        },
+        "D+10(≈W+2)": {
+          "center": 6037.37,
+          "upper": 6543.04,
+          "lower": 5531.7
+        },
+        "D+20(≈W+4)": {
+          "center": 5861.13,
+          "upper": 6366.79,
+          "lower": 5355.46
+        },
+        "D+40(≈2M)": {
+          "center": 5508.64,
+          "upper": 6014.3,
+          "lower": 5002.97
+        }
+      }
+    }
+  },
+  "000852": {
+    "_close": 6132.673,
+    "_date": "2026-12-22",
+    "short": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 20,
+      "n_bars": 20,
+      "slope_per_day": 18.1142,
+      "r_squared": 0.255,
+      "se": 188.14,
+      "current": {
+        "close": 6132.67,
+        "center": 6275.41,
+        "upper": 6557.61,
+        "lower": 5993.2,
+        "width_pct": 9.0,
+        "position_pct": 25.0,
+        "zone": "下1/3 (接近下轨，加仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 6293.52,
+          "upper": 6575.72,
+          "lower": 6011.32
+        },
+        "D+3": {
+          "center": 6329.75,
+          "upper": 6611.95,
+          "lower": 6047.54
+        },
+        "D+5(≈W+1)": {
+          "center": 6365.98,
+          "upper": 6648.18,
+          "lower": 6083.77
+        },
+        "D+10(≈W+2)": {
+          "center": 6456.55,
+          "upper": 6738.75,
+          "lower": 6174.34
+        },
+        "D+20(≈W+4)": {
+          "center": 6637.69,
+          "upper": 6919.89,
+          "lower": 6355.49
+        },
+        "D+40(≈2M)": {
+          "center": 6999.97,
+          "upper": 7282.18,
+          "lower": 6717.77
+        }
+      }
+    },
+    "medium": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 60,
+      "n_bars": 60,
+      "slope_per_day": -23.1192,
+      "r_squared": 0.648,
+      "se": 300.09,
+      "current": {
+        "close": 6132.67,
+        "center": 5780.8,
+        "upper": 6230.93,
+        "lower": 5330.67,
+        "width_pct": 15.6,
+        "position_pct": 89.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 5757.68,
+          "upper": 6207.81,
+          "lower": 5307.55
+        },
+        "D+3": {
+          "center": 5711.44,
+          "upper": 6161.58,
+          "lower": 5261.31
+        },
+        "D+5(≈W+1)": {
+          "center": 5665.21,
+          "upper": 6115.34,
+          "lower": 5215.08
+        },
+        "D+10(≈W+2)": {
+          "center": 5549.61,
+          "upper": 5999.74,
+          "lower": 5099.48
+        },
+        "D+20(≈W+4)": {
+          "center": 5318.42,
+          "upper": 5768.55,
+          "lower": 4868.29
+        },
+        "D+40(≈2M)": {
+          "center": 4856.03,
+          "upper": 5306.16,
+          "lower": 4405.9
+        }
+      }
+    },
+    "long": {
+      "method": "Raff回归(收盘价)",
+      "lookback": 150,
+      "n_bars": 150,
+      "slope_per_day": -19.2107,
+      "r_squared": 0.838,
+      "se": 368.66,
+      "current": {
+        "close": 6132.67,
+        "center": 5927.8,
+        "upper": 6480.79,
+        "lower": 5374.8,
+        "width_pct": 18.7,
+        "position_pct": 69.0,
+        "zone": "上1/3 (接近上轨，减仓观察区)"
+      },
+      "projection": {
+        "D+1": {
+          "center": 5908.59,
+          "upper": 6461.58,
+          "lower": 5355.59
+        },
+        "D+3": {
+          "center": 5870.16,
+          "upper": 6423.16,
+          "lower": 5317.17
+        },
+        "D+5(≈W+1)": {
+          "center": 5831.74,
+          "upper": 6384.74,
+          "lower": 5278.75
+        },
+        "D+10(≈W+2)": {
+          "center": 5735.69,
+          "upper": 6288.69,
+          "lower": 5182.69
+        },
+        "D+20(≈W+4)": {
+          "center": 5543.58,
+          "upper": 6096.58,
+          "lower": 4990.59
+        },
+        "D+40(≈2M)": {
+          "center": 5159.37,
+          "upper": 5712.37,
+          "lower": 4606.37
+        }
+      }
+    }
   }
 }
