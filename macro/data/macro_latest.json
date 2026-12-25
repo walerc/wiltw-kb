@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "indicators": {
   "us_ism_pmi": {
    "value": 55.4,
@@ -102,8 +102,8 @@
    "lag": "领先"
   },
   "cn_10y": {
-   "value": 1.5367,
-   "date": "2026-12-24",
+   "value": 1.5497,
+   "date": "2026-12-25",
    "name": "中国10Y国债收益率",
    "region": "CN",
    "driver": "liquidity",
@@ -138,8 +138,8 @@
    "lag": "领先"
   },
   "cn_margin": {
-   "value": 21852.77790206,
-   "date": "2026-12-23",
+   "value": 21845.34922345,
+   "date": "2026-12-24",
    "name": "A股融资融券余额",
    "region": "CN",
    "driver": "risk_appetite",
@@ -147,8 +147,8 @@
    "lag": "同步"
   },
   "usdcny": {
-   "value": 6.704,
-   "date": "2026-12-24",
+   "value": 6.700399999999999,
+   "date": "2026-12-25",
    "name": "美元兑人民币中间价",
    "region": "CN",
    "driver": "fx",
@@ -166,8 +166,8 @@
    "note": "原ICE DXY停更，改用FRED DTWEXBGS美联储广义贸易加权美元指数(2006=100)，趋势一致但数值基线不同(原DXY~102)"
   },
   "sh_index": {
-   "value": 3583.724,
-   "date": "2026-12-24",
+   "value": 3557.737,
+   "date": "2026-12-25",
    "name": "上证指数",
    "region": "CN",
    "driver": "asset",
@@ -175,8 +175,8 @@
    "lag": "同步"
   },
   "sp500": {
-   "value": 7378.4399,
-   "date": "2026-12-23",
+   "value": 7430.9302,
+   "date": "2026-12-24",
    "name": "标普500",
    "region": "US",
    "driver": "asset",
@@ -184,8 +184,8 @@
    "lag": "同步"
   },
   "nanhua": {
-   "value": 2027.4,
-   "date": "2026-12-24",
+   "value": 2019.52,
+   "date": "2026-12-25",
    "name": "南华商品指数",
    "region": "CN",
    "driver": "asset",
@@ -222,8 +222,8 @@
    "error": "本次拉取失败，沿用上次值"
   },
   "cn_3m": {
-   "value": 0.9631,
-   "date": "2026-12-24",
+   "value": 0.9586,
+   "date": "2026-12-25",
    "name": "中国3月国债收益率",
    "region": "CN",
    "driver": "asset",
@@ -323,7 +323,7 @@
    "lag": "领先"
   },
   "us_on_rrp": {
-   "value": 0.85,
+   "value": 4.0,
    "date": "2026-12-24",
    "name": "美国隔夜逆回购利率(ON RRP)",
    "region": "US",
@@ -333,7 +333,7 @@
   },
   "us_ffr_cap": {
    "value": 4.25,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "name": "美国联邦基金目标利率上限",
    "region": "US",
    "driver": "liquidity_stress",
