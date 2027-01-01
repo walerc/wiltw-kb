@@ -1,7 +1,71 @@
 {
  "date": "20261231",
- "generated": "2026-12-31 17:31:28",
+ "generated": "2027-01-01 17:31:42",
  "divergence": [
+  {
+   "sym": "TA0",
+   "name": "PTA",
+   "family": {
+    "net": -9590,
+    "date": "20261231",
+    "contract": "TA703+TA705"
+   },
+   "institution": {
+    "net": 42645,
+    "date": "20261231",
+    "contract": "TA703+TA705"
+   },
+   "foreign": {
+    "net": 125228,
+    "date": "20261231",
+    "contract": "TA703+TA705"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": true,
+    "institution_adding": false,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": true,
+    "foreign_adding": true,
+    "converging": true
+   },
+   "level": "中等收割"
+  },
+  {
+   "sym": "RU0",
+   "name": "橡胶",
+   "family": {
+    "net": -203,
+    "date": "20261231",
+    "contract": "ru2705+ru2709"
+   },
+   "institution": {
+    "net": 17100,
+    "date": "20261231",
+    "contract": "ru2705+ru2709"
+   },
+   "foreign": {
+    "net": -393,
+    "date": "20261231",
+    "contract": "ru2705+ru2709"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": true,
+    "institution_adding": true,
+    "converging": true
+   },
+   "div_foreign": {
+    "opposite": false,
+    "family_adding": true,
+    "foreign_adding": false,
+    "converging": false
+   },
+   "level": "中等收割"
+  },
   {
    "sym": "LH0",
    "name": "生猪",
@@ -23,6 +87,38 @@
     "converging": false
    },
    "div_foreign": null,
+   "level": "方向背离"
+  },
+  {
+   "sym": "MA0",
+   "name": "甲醇",
+   "family": {
+    "net": -25282,
+    "date": "20261231",
+    "contract": "MA703+MA705"
+   },
+   "institution": {
+    "net": 97370,
+    "date": "20261231",
+    "contract": "MA703+MA702"
+   },
+   "foreign": {
+    "net": 64428,
+    "date": "20261231",
+    "contract": "MA703+MA702"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": false,
+    "institution_adding": false,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": false,
+    "foreign_adding": false,
+    "converging": false
+   },
    "level": "方向背离"
   },
   {
@@ -58,38 +154,6 @@
    "level": "方向背离"
   },
   {
-   "sym": "MA0",
-   "name": "甲醇",
-   "family": {
-    "net": -18676,
-    "date": "20261231",
-    "contract": "MA703+MA702"
-   },
-   "institution": {
-    "net": 97370,
-    "date": "20261231",
-    "contract": "MA703+MA702"
-   },
-   "foreign": {
-    "net": 64428,
-    "date": "20261231",
-    "contract": "MA703+MA702"
-   },
-   "div_institution": {
-    "opposite": true,
-    "family_adding": false,
-    "institution_adding": false,
-    "converging": false
-   },
-   "div_foreign": {
-    "opposite": true,
-    "family_adding": false,
-    "foreign_adding": false,
-    "converging": false
-   },
-   "level": "方向背离"
-  },
-  {
    "sym": "C0",
    "name": "玉米",
    "family": {
@@ -110,70 +174,6 @@
     "converging": false
    },
    "div_foreign": null,
-   "level": "方向背离"
-  },
-  {
-   "sym": "TA0",
-   "name": "PTA",
-   "family": {
-    "net": -9590,
-    "date": "20261231",
-    "contract": "TA703+TA705"
-   },
-   "institution": {
-    "net": 42645,
-    "date": "20261231",
-    "contract": "TA703+TA705"
-   },
-   "foreign": {
-    "net": 125228,
-    "date": "20261231",
-    "contract": "TA703+TA705"
-   },
-   "div_institution": {
-    "opposite": true,
-    "family_adding": false,
-    "institution_adding": false,
-    "converging": false
-   },
-   "div_foreign": {
-    "opposite": true,
-    "family_adding": false,
-    "foreign_adding": true,
-    "converging": false
-   },
-   "level": "方向背离"
-  },
-  {
-   "sym": "AO0",
-   "name": "氧化铝",
-   "family": {
-    "net": 6352,
-    "date": "20261231",
-    "contract": "ao2702+ao2703"
-   },
-   "institution": {
-    "net": -20923,
-    "date": "20261231",
-    "contract": "ao2702+ao2703"
-   },
-   "foreign": {
-    "net": -5020,
-    "date": "20261231",
-    "contract": "ao2702+ao2703"
-   },
-   "div_institution": {
-    "opposite": true,
-    "family_adding": false,
-    "institution_adding": false,
-    "converging": false
-   },
-   "div_foreign": {
-    "opposite": true,
-    "family_adding": false,
-    "foreign_adding": true,
-    "converging": false
-   },
    "level": "方向背离"
   },
   {
@@ -246,7 +246,7 @@
    "family": {
     "net": 4398,
     "date": "20261231",
-    "contract": "ag2702+ag2704"
+    "contract": "ag2704+ag2702"
    },
    "institution": {
     "net": -19692,
@@ -257,6 +257,38 @@
     "net": -6392,
     "date": "20261231",
     "contract": "ag2702+ag2704"
+   },
+   "div_institution": {
+    "opposite": true,
+    "family_adding": false,
+    "institution_adding": false,
+    "converging": false
+   },
+   "div_foreign": {
+    "opposite": true,
+    "family_adding": false,
+    "foreign_adding": true,
+    "converging": false
+   },
+   "level": "方向背离"
+  },
+  {
+   "sym": "AO0",
+   "name": "氧化铝",
+   "family": {
+    "net": 4136,
+    "date": "20261231",
+    "contract": "ao2703+ao2704"
+   },
+   "institution": {
+    "net": -20923,
+    "date": "20261231",
+    "contract": "ao2702+ao2703"
+   },
+   "foreign": {
+    "net": -5020,
+    "date": "20261231",
+    "contract": "ao2702+ao2703"
    },
    "div_institution": {
     "opposite": true,
@@ -342,7 +374,7 @@
    "family": {
     "net": -2012,
     "date": "20261231",
-    "contract": "ni2702+ni2703"
+    "contract": "ni2703+ni2702"
    },
    "institution": {
     "net": 204,
@@ -419,38 +451,6 @@
     "opposite": false,
     "family_adding": false,
     "foreign_adding": true,
-    "converging": false
-   },
-   "level": "方向背离"
-  },
-  {
-   "sym": "RU0",
-   "name": "橡胶",
-   "family": {
-    "net": -203,
-    "date": "20261231",
-    "contract": "ru2705+ru2709"
-   },
-   "institution": {
-    "net": 17100,
-    "date": "20261231",
-    "contract": "ru2705+ru2709"
-   },
-   "foreign": {
-    "net": -393,
-    "date": "20261231",
-    "contract": "ru2705+ru2709"
-   },
-   "div_institution": {
-    "opposite": true,
-    "family_adding": false,
-    "institution_adding": true,
-    "converging": false
-   },
-   "div_foreign": {
-    "opposite": false,
-    "family_adding": false,
-    "foreign_adding": false,
     "converging": false
    },
    "level": "方向背离"
